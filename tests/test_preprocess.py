@@ -203,3 +203,23 @@ def test_end_to_end_preprocessing_on_real_dataset(tmp_path: Path) -> None:
 
     loaded_pipe = joblib.load(artifacts_dir / "preprocessor.joblib")
     assert loaded_pipe is not None
+    # Confirm serialized pipeline transforms a single unseen patient cleanly (FastAPI pattern)
+    patient = pd.DataFrame(
+        [
+            {
+                "gender": "Female",
+                "age": 72.0,
+                "hypertension": 1,
+                "heart_disease": 0,
+                "ever_married": "Yes",
+                "work_type": "Private",
+                "Residence_type": "Urban",
+                "avg_glucose_level": 210.5,
+                "bmi": np.nan,
+                "smoking_status": "never smoked",
+            }
+        ]
+    )
+    transformed_patient = loaded_pipe.transform(patient)
+    assert transformed_patient.shape == (1, len(summary["transformed_features"]))
+    assert not np.isnan(transformed_patient).any()

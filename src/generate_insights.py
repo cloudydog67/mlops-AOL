@@ -87,7 +87,12 @@ def generate_figures(
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.5))
 
     bmi_missing = df["bmi"].isna().map({False: "BMI Terisi\n(n=4,909)", True: "BMI N/A\n(n=201)"})
-    bmi_rate = df.groupby(bmi_missing)["stroke"].mean() * 100
+    bmi_rate = (
+        df.groupby(bmi_missing)["stroke"]
+        .mean()
+        .reindex(["BMI Terisi\n(n=4,909)", "BMI N/A\n(n=201)"])
+        * 100
+    )
     bmi_rate.plot(kind="bar", ax=axes[0], color=["#55A868", "#C44E52"], rot=0)
     axes[0].set_title("Temuan MNAR: Stroke Rate pada BMI Terisi vs N/A", fontweight="bold")
     axes[0].set_xlabel("Status Nilai BMI")
