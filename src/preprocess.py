@@ -169,7 +169,7 @@ def run_preprocessing(
         "engineered_feature_count": int(X_train_eng.shape[1]),
         "transformed_feature_count": int(len(feature_names)),
         "transformed_features": feature_names,
-        "preprocessor_artifact": str(preprocessor_path),
+        "preprocessor_artifact": preprocessor_path.as_posix(),
     }
 
     with open(processed_dir / "preprocessing_summary.json", "w", encoding="utf-8") as f:

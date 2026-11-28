@@ -85,7 +85,7 @@ class StrokeFeatureEngineer(BaseEstimator, TransformerMixin):
         # 2. Clinical age groups
         df["age_group"] = pd.cut(
             df["age"],
-            bins=[0.0, 18.0, 40.0, 60.0, 150.0],
+            bins=[0.0, 18.0, 40.0, 60.0, float("inf")],
             labels=["child", "young_adult", "middle_aged", "senior"],
             right=False,
         ).astype(str)
@@ -93,7 +93,7 @@ class StrokeFeatureEngineer(BaseEstimator, TransformerMixin):
         # 3. Clinical blood glucose categories
         df["glucose_category"] = pd.cut(
             df["avg_glucose_level"],
-            bins=[0.0, 100.0, 126.0, 200.0, 1000.0],
+            bins=[0.0, 100.0, 126.0, 200.0, float("inf")],
             labels=["normal", "prediabetes", "high", "very_high"],
             right=False,
         ).astype(str)
@@ -101,7 +101,7 @@ class StrokeFeatureEngineer(BaseEstimator, TransformerMixin):
         # 4. WHO BMI categories (computed after median imputation)
         df["bmi_category"] = pd.cut(
             df["bmi"],
-            bins=[0.0, 18.5, 25.0, 30.0, 200.0],
+            bins=[0.0, 18.5, 25.0, 30.0, float("inf")],
             labels=["underweight", "normal", "overweight", "obese"],
             right=False,
         ).astype(str)

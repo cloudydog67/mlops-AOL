@@ -9,11 +9,17 @@ mlops-AOL/
 ├── data/
 │   ├── raw/            # Original immutable Stroke Prediction Dataset
 │   └── processed/      # Cleaned, engineered, and split datasets (train/test)
-├── src/                # Reusable pipeline scripts (validation, preprocessing, training)
-├── tests/              # Pytest unit tests for CI/CD
-├── artifacts/          # Saved fitted preprocessors / models (.joblib)
+├── src/
+│   ├── validate.py          # Pandera data validation schemas (raw & cleaned)
+│   ├── features.py          # Reusable StrokeFeatureEngineer transformer
+│   ├── preprocess.py        # Cleaning, stratified split, scaling & encoding pipeline
+│   └── generate_insights.py # EDA & preprocessing chart generator for report
+├── tests/
+│   └── test_preprocess.py   # Pytest unit tests for CI/CD
+├── artifacts/
+│   └── preprocessor.joblib  # Fitted sklearn Pipeline for Training & FastAPI
 ├── reports/
-│   └── figures/        # EDA & preprocessing plots for documentation
+│   └── figures/             # EDA & preprocessing plots for documentation
 ├── requirements.txt
 └── .gitignore
 ```

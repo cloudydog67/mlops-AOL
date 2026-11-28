@@ -42,5 +42,5 @@
     "bmi_category_overweight",
     "bmi_category_underweight"
   ],
-  "preprocessor_artifact": "artifacts\\preprocessor.joblib"
+  "preprocessor_artifact": "artifacts/preprocessor.joblib"
 }
