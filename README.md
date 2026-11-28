@@ -9,6 +9,8 @@ mlops-AOL/
 ├── data/
 │   ├── raw/            # Original immutable Stroke Prediction Dataset
 │   └── processed/      # Cleaned, engineered, and split datasets (train/test)
+├── notebooks/
+│   └── 01_preprocessing_walkthrough.ipynb  # Detailed step-by-step EDA & walkthrough
 ├── src/
 │   ├── validate.py          # Pandera data validation schemas (raw & cleaned)
 │   ├── features.py          # Reusable StrokeFeatureEngineer transformer
