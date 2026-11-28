@@ -1,28 +1,35 @@
 # ML Based Early Stroke Detection (MLOps - LB84 - Group 7)
 
-Automated early stroke risk screening pipeline built with MLOps practices (Data Validation, Preprocessing, Feature Engineering, Dataset Versioning, Experiment Tracking, CI/CD, and Monitoring).
+Automated early stroke risk screening pipeline built with MLOps practices: Data Validation (Pandera), Preprocessing & Feature Engineering (Scikit-learn), Unit Testing (Pytest), Dataset Versioning (DVC), Experiment Tracking (MLflow), CI/CD (GitHub Actions), and FastAPI Deployment.
 
 ## Project Structure
 
 ```text
 mlops-AOL/
 ├── data/
-│   ├── raw/            # Original immutable Stroke Prediction Dataset
-│   └── processed/      # Cleaned, engineered, and split datasets (train/test)
+│   ├── raw/
+│   │   └── healthcare-dataset-stroke-data.csv  # Original immutable Stroke Prediction Dataset
+│   └── processed/
+│       ├── train_cleaned.csv                   # Leakage-free cleaned + engineered train split
+│       ├── test_cleaned.csv                    # Leakage-free cleaned + engineered test split
+│       ├── train_transformed.csv               # Scaled & encoded ML-ready train split (31 features)
+│       ├── test_transformed.csv                # Scaled & encoded ML-ready test split (31 features)
+│       └── preprocessing_summary.json          # Pipeline metrics & feature manifest
 ├── notebooks/
-│   └── 01_preprocessing_walkthrough.ipynb  # Detailed step-by-step EDA & walkthrough
+│   └── 01_preprocessing_walkthrough.ipynb      # Step-by-step EDA, preprocessing & insights walkthrough
 ├── src/
-│   ├── validate.py          # Pandera data validation schemas (raw & cleaned)
-│   ├── features.py          # Reusable StrokeFeatureEngineer transformer
-│   ├── preprocess.py        # Cleaning, stratified split, scaling & encoding pipeline
-│   └── generate_insights.py # EDA & preprocessing chart generator for report
+│   ├── validate.py                             # Pandera data validation schemas (raw & cleaned)
+│   ├── features.py                             # Reusable StrokeFeatureEngineer transformer
+│   ├── preprocess.py                           # Cleaning, stratified split, scaling & encoding CLI
+│   └── generate_insights.py                    # Report figure generator
 ├── tests/
-│   └── test_preprocess.py   # Pytest unit tests for CI/CD
+│   └── test_preprocess.py                      # Pytest unit & integration tests (CI Step 4)
 ├── artifacts/
-│   └── preprocessor.joblib  # Fitted sklearn Pipeline for Training & FastAPI
+│   └── preprocessor.joblib                     # Fitted sklearn Pipeline for Training & FastAPI
 ├── reports/
-│   └── figures/             # EDA & preprocessing plots for documentation
+│   └── figures/                                # Generated EDA & preprocessing charts (PNG)
 ├── requirements.txt
+├── .gitattributes
 └── .gitignore
 ```
 
@@ -36,15 +43,49 @@ python -m venv .venv
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Validate raw data (Pandera)
+# 3. Validate raw dataset with Pandera
 python -m src.validate
 
-# 4. Run preprocessing & feature engineering pipeline
+# 4. Run full preprocessing & feature engineering pipeline
 python -m src.preprocess
 
-# 5. Generate EDA & preprocessing charts for report
+# 5. Generate EDA & preprocessing charts
 python -m src.generate_insights
 
-# 6. Run unit tests (Pytest)
+# 6. Run automated tests
 pytest -v
+```
+
+## Preprocessing Overview
+
+| Stage | What It Does | Output |
+|---|---|---|
+| **Validation (Pandera)** | Checks schema, types, value ranges, unique IDs, and `0/1` target labels | Validated `5,110` raw rows |
+| **Cleaning** | Drops `id` & single `gender="Other"` row; clips `bmi` to `[12, 60]`; retains all `201` missing `bmi` rows (MNAR) | `5,109` rows (`249/249` strokes preserved) |
+| **Stratified Split** | `80/20` stratified split (`random_state=42`) *before* fitting any imputer or scaler | `4,087` train (`4.87%`) / `1,022` test (`4.89%`) |
+| **Feature Engineering** | Train-only median BMI imputation (`28.1`) + 5 clinical features (`comorbidity_count`, `age_group`, `glucose_category`, `bmi_category`, `age_glucose_interaction`) | `15` engineered features, `0` nulls |
+| **Transformation** | `RobustScaler` on numeric features + `OneHotEncoder(drop="if_binary", handle_unknown="ignore")` on categoricals | `31` numeric features + `artifacts/preprocessor.joblib` |
+
+## Using the Preprocessor in Training & FastAPI
+
+```python
+import joblib
+import pandas as pd
+
+preprocessor = joblib.load("artifacts/preprocessor.joblib")
+
+patient = pd.DataFrame([{
+    "gender": "Female",
+    "age": 72.0,
+    "hypertension": 1,
+    "heart_disease": 0,
+    "ever_married": "Yes",
+    "work_type": "Private",
+    "Residence_type": "Urban",
+    "avg_glucose_level": 215.4,
+    "bmi": None,  # Automatically imputed with train median (28.1)
+    "smoking_status": "formerly smoked",
+}])
+
+X_ready = preprocessor.transform(patient)  # shape: (1, 31), zero NaNs
 ```

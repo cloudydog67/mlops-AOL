@@ -3,11 +3,13 @@
 Produces:
 - data/processed/train_cleaned.csv & test_cleaned.csv (human-readable engineered features)
 - data/processed/train_transformed.csv & test_transformed.csv (scaled + encoded ML-ready splits)
+- data/processed/preprocessing_summary.json (run metadata & feature list)
 - artifacts/preprocessor.joblib (fitted sklearn Pipeline reusable by Training and FastAPI)
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import logging
 from pathlib import Path
@@ -34,16 +36,17 @@ logger = logging.getLogger(__name__)
 
 
 def clean_raw_dataframe(df: pd.DataFrame) -> pd.DataFrame:
-    """Perform row/column-level cleaning that does not depend on dataset statistics.
+    """Perform stateless row/column cleaning prior to train/test splitting.
 
     Steps:
     1. Drop non-predictive identifier column (`id`).
-    2. Ensure `bmi` is numeric (converting string 'N/A' to NaN).
-    3. Remove exact duplicate rows (safety check).
+    2. Coerce `bmi` to numeric (turning string 'N/A' into NaN).
+    3. Drop exact duplicate rows (safety check).
     4. Remove the single rare `gender == 'Other'` row (n=1) so train/test
        stratification and binary encoding stay consistent.
-    5. Clip extreme `bmi` outliers to the medically plausible range [12.0, 60.0].
-       (`avg_glucose_level` high values are medically valid diabetic readings, so kept.)
+    5. Clip extreme `bmi` outliers to [12.0, 60.0] while keeping NaNs for
+       train-only median imputation. High `avg_glucose_level` values are
+       clinically valid diabetic readings and are retained.
     """
     cleaned = df.copy()
 
@@ -52,18 +55,14 @@ def clean_raw_dataframe(df: pd.DataFrame) -> pd.DataFrame:
 
     cleaned["bmi"] = pd.to_numeric(cleaned["bmi"], errors="coerce")
     cleaned = cleaned.drop_duplicates()
-
-    # Remove single 'Other' gender record (id=56156)
     cleaned = cleaned[cleaned["gender"] != "Other"].reset_index(drop=True)
-
-    # Cap extreme BMI outliers (e.g. 97.6, 92.0) while preserving NaNs for train-only imputation
     cleaned["bmi"] = cleaned["bmi"].clip(lower=BMI_MIN_CLIP, upper=BMI_MAX_CLIP)
 
     return cleaned
 
 
 def build_preprocessing_pipeline() -> Pipeline:
-    """Create the full Scikit-learn preprocessing pipeline (Feature Engineering + Scaling/Encoding)."""
+    """Create the reusable Scikit-learn preprocessing pipeline."""
     column_transformer = ColumnTransformer(
         transformers=[
             ("num", RobustScaler(), NUMERIC_FEATURES),
@@ -101,14 +100,14 @@ def run_preprocessing(
     processed_dir.mkdir(parents=True, exist_ok=True)
     artifacts_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. Load & Validate Raw Data with Pandera
+    # 1. Load & Validate Raw Data (Pandera)
     raw_df = pd.read_csv(raw_csv_path, na_values=["N/A", "NA", ""])
     raw_df = validate_raw_data(raw_df)
 
-    # 2. Row/Column Cleaning (before split: stateless operations only)
+    # 2. Stateless Row/Column Cleaning
     cleaned_df = clean_raw_dataframe(raw_df)
 
-    # 3. Stratified Train / Test Split BEFORE fitting imputers/scalers (prevents data leakage!)
+    # 3. Stratified Train/Test Split BEFORE fitting imputers or scalers (no data leakage)
     X = cleaned_df.drop(columns=[TARGET_COL])
     y = cleaned_df[TARGET_COL].astype(int)
 
@@ -120,28 +119,26 @@ def run_preprocessing(
         stratify=y,
     )
 
-    # 4. Fit Feature Engineer ONLY on training data, then transform both splits
-    fe = StrokeFeatureEngineer()
-    X_train_eng = fe.fit_transform(X_train_raw)
+    # 4. Fit Full Pipeline ONCE on X_train_raw, then extract both engineered & transformed splits
+    pipeline = build_preprocessing_pipeline()
+    X_train_trans = pipeline.fit_transform(X_train_raw)
+    X_test_trans = pipeline.transform(X_test_raw)
+
+    fe: StrokeFeatureEngineer = pipeline.named_steps["feature_engineering"]
+    X_train_eng = fe.transform(X_train_raw)
     X_test_eng = fe.transform(X_test_raw)
 
-    # Validate cleaned + engineered splits with Pandera (verifies 0 nulls & valid ranges)
-    train_cleaned = X_train_eng.copy()
-    train_cleaned[TARGET_COL] = y_train.values
+    # 5. Validate cleaned + engineered splits with Pandera (verifies 0 nulls & valid ranges)
+    train_cleaned = X_train_eng.assign(**{TARGET_COL: y_train.values})
     train_cleaned = validate_cleaned_data(train_cleaned)
 
-    test_cleaned = X_test_eng.copy()
-    test_cleaned[TARGET_COL] = y_test.values
+    test_cleaned = X_test_eng.assign(**{TARGET_COL: y_test.values})
     test_cleaned = validate_cleaned_data(test_cleaned)
 
     train_cleaned.to_csv(processed_dir / "train_cleaned.csv", index=False)
     test_cleaned.to_csv(processed_dir / "test_cleaned.csv", index=False)
 
-    # 5. Fit Full Reusable Pipeline (Feature Engineering + RobustScaler + OneHotEncoder) on X_train_raw
-    pipeline = build_preprocessing_pipeline()
-    X_train_trans = pipeline.fit_transform(X_train_raw)
-    X_test_trans = pipeline.transform(X_test_raw)
-
+    # 6. Save scaled & encoded ML-ready splits
     feature_names = list(pipeline.named_steps["column_transform"].get_feature_names_out())
 
     train_transformed = pd.DataFrame(X_train_trans, columns=feature_names)
@@ -153,7 +150,7 @@ def run_preprocessing(
     train_transformed.to_csv(processed_dir / "train_transformed.csv", index=False)
     test_transformed.to_csv(processed_dir / "test_transformed.csv", index=False)
 
-    # 6. Save fitted pipeline artifact for Model Training & FastAPI inference
+    # 7. Save serialized pipeline artifact for Model Training & FastAPI inference
     preprocessor_path = artifacts_dir / "preprocessor.joblib"
     joblib.dump(pipeline, preprocessor_path)
 
@@ -175,11 +172,56 @@ def run_preprocessing(
     with open(processed_dir / "preprocessing_summary.json", "w", encoding="utf-8") as f:
         json.dump(summary, f, indent=2)
 
-    logger.info("Preprocessing complete! Summary saved to %s", processed_dir / "preprocessing_summary.json")
+    logger.info(
+        "Preprocessing complete! Summary saved to %s",
+        (processed_dir / "preprocessing_summary.json").as_posix(),
+    )
     return summary
+
+
+def _parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Run Stroke Prediction preprocessing pipeline.")
+    parser.add_argument(
+        "--raw",
+        type=Path,
+        default=Path("data/raw/healthcare-dataset-stroke-data.csv"),
+        help="Path to raw stroke CSV.",
+    )
+    parser.add_argument(
+        "--processed-dir",
+        type=Path,
+        default=Path("data/processed"),
+        help="Output directory for processed CSVs and summary JSON.",
+    )
+    parser.add_argument(
+        "--artifacts-dir",
+        type=Path,
+        default=Path("artifacts"),
+        help="Output directory for serialized preprocessor artifact.",
+    )
+    parser.add_argument(
+        "--test-size",
+        type=float,
+        default=0.2,
+        help="Fraction of dataset reserved for test split.",
+    )
+    parser.add_argument(
+        "--random-state",
+        type=int,
+        default=42,
+        help="Random seed for reproducible stratified splitting.",
+    )
+    return parser.parse_args()
 
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
-    result = run_preprocessing()
+    args = _parse_args()
+    result = run_preprocessing(
+        raw_csv_path=args.raw,
+        processed_dir=args.processed_dir,
+        artifacts_dir=args.artifacts_dir,
+        test_size=args.test_size,
+        random_state=args.random_state,
+    )
     print(json.dumps(result, indent=2))

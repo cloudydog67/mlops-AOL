@@ -1,4 +1,4 @@
-"""Unit tests for Data Validation (Pandera) and Preprocessing Pipeline (Pytest).
+"""Unit tests for Data Validation (Pandera), Feature Engineering, and Preprocessing (Pytest).
 
 Matches Section II Step 4 (Code Testing with Pytest) of the Group 7 MLOps pipeline.
 """
@@ -17,8 +17,8 @@ try:
 except ImportError:  # pragma: no cover
     from pandera.errors import SchemaError as SchemaErrors
 
+from src.features import StrokeFeatureEngineer
 from src.preprocess import (
-    StrokeFeatureEngineer,
     build_preprocessing_pipeline,
     clean_raw_dataframe,
     run_preprocessing,
@@ -118,6 +118,17 @@ def test_raw_schema_rejects_duplicate_ids(sample_raw_df: pd.DataFrame) -> None:
         validate_raw_data(bad_df)
 
 
+def test_cleaned_schema_rejects_null_bmi(sample_raw_df: pd.DataFrame) -> None:
+    cleaned = clean_raw_dataframe(sample_raw_df)
+    fe = StrokeFeatureEngineer()
+    eng = fe.fit_transform(cleaned.drop(columns=["stroke"]))
+    eng["stroke"] = cleaned["stroke"].values
+    eng.loc[0, "bmi"] = np.nan
+
+    with pytest.raises(SchemaErrors):
+        validate_cleaned_data(eng)
+
+
 def test_clean_raw_dataframe_drops_id_and_other_gender(sample_raw_df: pd.DataFrame) -> None:
     cleaned = clean_raw_dataframe(sample_raw_df)
     assert "id" not in cleaned.columns
@@ -142,22 +153,46 @@ def test_feature_engineer_imputes_bmi_and_creates_features(sample_raw_df: pd.Dat
     assert eng.loc[2, "age_group"] == "child"
     assert eng.loc[2, "bmi_category"] == "underweight"
 
-    full = eng.copy()
-    full["stroke"] = y.values
-    validate_cleaned_data(full)
+    validate_cleaned_data(eng.assign(stroke=y.values))
 
 
-def test_pipeline_no_nans_and_single_row_inference(sample_raw_df: pd.DataFrame) -> None:
+def test_feature_engineer_handles_extreme_unseen_values(sample_raw_df: pd.DataFrame) -> None:
+    cleaned = clean_raw_dataframe(sample_raw_df)
+    fe = StrokeFeatureEngineer().fit(cleaned.drop(columns=["stroke"]))
+
+    extreme_patient = pd.DataFrame(
+        [
+            {
+                "gender": "Male",
+                "age": 125.0,
+                "hypertension": 1,
+                "heart_disease": 1,
+                "ever_married": "Yes",
+                "work_type": "Private",
+                "Residence_type": "Urban",
+                "avg_glucose_level": 500.0,
+                "bmi": 120.0,
+                "smoking_status": "smokes",
+            }
+        ]
+    )
+    out = fe.transform(extreme_patient)
+    assert out.loc[0, "bmi"] == 60.0
+    assert out.loc[0, "age_group"] == "senior"
+    assert out.loc[0, "glucose_category"] == "very_high"
+    assert out.loc[0, "bmi_category"] == "obese"
+
+
+def test_pipeline_no_nans_and_unseen_category_safe(sample_raw_df: pd.DataFrame) -> None:
     cleaned = clean_raw_dataframe(sample_raw_df)
     X = cleaned.drop(columns=["stroke"])
 
     pipe = build_preprocessing_pipeline()
     X_trans = pipe.fit_transform(X)
-
     assert not np.isnan(X_trans).any()
 
-    # Simulate FastAPI single-patient prediction input with missing BMI
-    single_patient = pd.DataFrame(
+    # Known categories -> zero warnings, zero NaNs
+    known_patient = pd.DataFrame(
         [
             {
                 "gender": "Male",
@@ -167,15 +202,22 @@ def test_pipeline_no_nans_and_single_row_inference(sample_raw_df: pd.DataFrame) 
                 "ever_married": "Yes",
                 "work_type": "Private",
                 "Residence_type": "Urban",
-                "avg_glucose_level": 180.0,
+                "avg_glucose_level": 210.0,
                 "bmi": np.nan,
-                "smoking_status": "smokes",
+                "smoking_status": "formerly smoked",
             }
         ]
     )
-    single_out = pipe.transform(single_patient)
-    assert single_out.shape == (1, X_trans.shape[1])
-    assert not np.isnan(single_out).any()
+    known_out = pipe.transform(known_patient)
+    assert known_out.shape == (1, X_trans.shape[1])
+    assert not np.isnan(known_out).any()
+
+    # Unseen category -> safely ignored without crashing
+    unseen_patient = known_patient.assign(smoking_status="smokes")
+    with pytest.warns(UserWarning, match="Found unknown categories"):
+        unseen_out = pipe.transform(unseen_patient)
+    assert unseen_out.shape == (1, X_trans.shape[1])
+    assert not np.isnan(unseen_out).any()
 
 
 @pytest.mark.skipif(not RAW_CSV.exists(), reason="Raw dataset CSV not present")
@@ -192,7 +234,6 @@ def test_end_to_end_preprocessing_on_real_dataset(tmp_path: Path) -> None:
     assert summary["raw_rows"] == 5110
     assert summary["cleaned_rows"] == 5109
     assert summary["train_rows"] + summary["test_rows"] == 5109
-    # Stratified split keeps stroke rate ~4.87% in both train and test
     assert abs(summary["train_stroke_rate"] - summary["test_stroke_rate"]) < 0.005
 
     train_df = pd.read_csv(processed_dir / "train_transformed.csv")
@@ -202,8 +243,6 @@ def test_end_to_end_preprocessing_on_real_dataset(tmp_path: Path) -> None:
     assert list(train_df.columns) == list(test_df.columns)
 
     loaded_pipe = joblib.load(artifacts_dir / "preprocessor.joblib")
-    assert loaded_pipe is not None
-    # Confirm serialized pipeline transforms a single unseen patient cleanly (FastAPI pattern)
     patient = pd.DataFrame(
         [
             {
