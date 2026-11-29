@@ -21,3 +21,7 @@ Thumbs.db
 
 # Environment variables
 .env
+
+#ML Flow local tracking
+mlflow.db
+mlruns/
