@@ -25,3 +25,18 @@ stages:
     metrics:
       - data/processed/preprocessing_summary.json:
           cache: false
+  train:
+    cmd: python -m src.train
+    deps:
+      - data/processed/train_transformed.csv
+      - data/processed/test_transformed.csv
+      - src/features.py
+      - src/train.py
+    outs:
+      - artifacts/model.joblib
+      - artifacts/model_meta.json
+      - reports/model_comparison.csv
+      - reports/figures/model_pr_curves.png
+    metrics:
+      - reports/metrics.json:
+          cache: false
