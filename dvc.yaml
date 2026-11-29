@@ -21,7 +21,8 @@ stages:
       - data/processed/test_cleaned.csv
       - data/processed/train_transformed.csv
       - data/processed/test_transformed.csv
-      - artifacts/preprocessor.joblib
+      - artifacts/preprocessor.joblib:
+          cache: false
     metrics:
       - data/processed/preprocessing_summary.json:
           cache: false
@@ -33,10 +34,14 @@ stages:
       - src/features.py
       - src/train.py
     outs:
-      - artifacts/model.joblib
-      - artifacts/model_meta.json
-      - reports/model_comparison.csv
-      - reports/figures/model_pr_curves.png
+      - artifacts/model.joblib:
+          cache: false
+      - artifacts/model_meta.json:
+          cache: false
+      - reports/model_comparison.csv:
+          cache: false
+      - reports/figures/model_pr_curves.png:
+          cache: false
     metrics:
       - reports/metrics.json:
           cache: false

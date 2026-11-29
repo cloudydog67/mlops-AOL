@@ -42,8 +42,8 @@ stages:
     outs:
     - path: artifacts/preprocessor.joblib
       hash: md5
-      md5: e0dbf5ba067bad03604f587cedf929b8
-      size: 5822
+      md5: 70bbcbbf38a3c025ca85207773c3c3dc
+      size: 5870
     - path: data/processed/preprocessing_summary.json
       hash: md5
       md5: 69f5bf6b667a553f33273b905d7a3aa9
@@ -64,3 +64,43 @@ stages:
       hash: md5
       md5: 2a9c7f6c64233ff902c7396263ba61d7
       size: 767233
+  train:
+    cmd: python -m src.train
+    deps:
+    - path: data/processed/test_transformed.csv
+      hash: md5
+      md5: 124be28d028a1e97b518f4914dc7dcff
+      size: 192303
+    - path: data/processed/train_transformed.csv
+      hash: md5
+      md5: 2a9c7f6c64233ff902c7396263ba61d7
+      size: 767233
+    - path: src/features.py
+      hash: md5
+      md5: 42d176cc07c0033d05f05c3c10adc7d6
+      size: 4004
+    - path: src/train.py
+      hash: md5
+      md5: 70bd980ca2fc09a8879c0ceceda15e03
+      size: 23223
+    outs:
+    - path: artifacts/model.joblib
+      hash: md5
+      md5: 4591c45d84eae115fa81a13200fe0fad
+      size: 201720
+    - path: artifacts/model_meta.json
+      hash: md5
+      md5: 3eb430e2870ddf50531538ce076e9f9f
+      size: 2791
+    - path: reports/figures/model_pr_curves.png
+      hash: md5
+      md5: 296b56979dd4cecc3a2e7de3d293d443
+      size: 187813
+    - path: reports/metrics.json
+      hash: md5
+      md5: b51d6b79f7344b7087d31f7e1b416b17
+      size: 428
+    - path: reports/model_comparison.csv
+      hash: md5
+      md5: 19c40b7fad566778d11d3b65cca0b368
+      size: 3467

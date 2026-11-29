@@ -1,0 +1,19 @@
+{
+  "best_model": "gradient_boosting",
+  "decision_threshold": 0.0571,
+  "cv_roc_auc": 0.8314,
+  "cv_pr_auc": 0.187,
+  "test_roc_auc": 0.826,
+  "test_pr_auc": 0.1846,
+  "test_brier": 0.0439,
+  "test_recall": 0.84,
+  "test_precision": 0.1489,
+  "test_f2": 0.4357,
+  "test_f1": 0.253,
+  "test_balanced_accuracy": 0.7965,
+  "test_mcc": 0.2862,
+  "test_tp": 42,
+  "test_fp": 240,
+  "test_tn": 732,
+  "test_fn": 8
+}

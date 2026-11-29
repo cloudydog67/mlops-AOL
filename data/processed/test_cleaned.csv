@@ -1,0 +1,1023 @@
+gender,age,hypertension,heart_disease,ever_married,work_type,Residence_type,avg_glucose_level,bmi,smoking_status,comorbidity_count,age_group,glucose_category,bmi_category,age_glucose_interaction,stroke
+Female,28.0,1,0,Yes,Govt_job,Rural,83.66,36.4,never smoked,1,young_adult,normal,obese,2342.48,0
+Female,3.0,0,0,No,children,Urban,93.3,19.5,Unknown,0,child,normal,normal,279.9,0
+Female,53.0,0,0,Yes,Govt_job,Rural,64.4,31.0,smokes,0,middle_aged,normal,obese,3413.2000000000003,0
+Male,35.0,0,0,Yes,Private,Rural,69.22,42.8,never smoked,0,young_adult,normal,obese,2422.7,0
+Female,58.0,0,0,Yes,Private,Rural,94.3,29.1,Unknown,0,middle_aged,normal,overweight,5469.4,0
+Female,51.0,0,0,Yes,Private,Rural,82.93,29.7,smokes,0,middle_aged,normal,overweight,4229.43,0
+Male,29.0,0,0,No,Private,Urban,59.26,35.8,smokes,0,young_adult,normal,obese,1718.54,0
+Male,71.0,0,0,Yes,Private,Rural,109.73,28.9,never smoked,0,senior,prediabetes,overweight,7790.83,0
+Female,28.0,0,0,Yes,Private,Rural,97.06,23.2,Unknown,0,young_adult,normal,normal,2717.6800000000003,0
+Female,79.0,0,0,Yes,Private,Rural,79.53,37.3,never smoked,0,senior,normal,obese,6282.87,0
+Female,23.0,0,0,No,Private,Rural,91.95,23.0,Unknown,0,young_adult,normal,normal,2114.85,0
+Male,32.0,0,0,Yes,Private,Rural,72.34,32.2,Unknown,0,young_adult,normal,obese,2314.88,0
+Male,41.0,0,0,Yes,Private,Urban,223.78,32.3,never smoked,0,middle_aged,very_high,obese,9174.98,0
+Female,3.0,0,0,No,children,Rural,97.6,25.8,Unknown,0,child,normal,overweight,292.79999999999995,0
+Female,63.0,0,0,Yes,Private,Rural,91.36,38.8,formerly smoked,0,senior,normal,obese,5755.68,0
+Male,67.0,0,0,Yes,Private,Rural,113.34,26.3,formerly smoked,0,senior,prediabetes,overweight,7593.780000000001,0
+Female,22.0,0,0,No,Govt_job,Urban,87.25,24.9,smokes,0,young_adult,normal,normal,1919.5,0
+Female,14.0,0,0,No,children,Rural,72.36,20.5,Unknown,0,child,normal,normal,1013.04,0
+Male,35.0,0,0,Yes,Private,Rural,92.82,28.6,Unknown,0,young_adult,normal,overweight,3248.7,0
+Female,82.0,0,0,Yes,Self-employed,Rural,117.75,29.8,never smoked,0,senior,prediabetes,overweight,9655.5,0
+Male,22.0,0,0,No,Private,Rural,86.53,20.8,never smoked,0,young_adult,normal,normal,1903.66,0
+Male,2.0,0,0,No,children,Rural,76.12,16.8,Unknown,0,child,normal,underweight,152.24,0
+Male,4.0,0,0,No,children,Rural,106.22,16.7,Unknown,0,child,prediabetes,underweight,424.88,0
+Male,49.0,0,0,Yes,Private,Rural,58.42,32.8,formerly smoked,0,middle_aged,normal,obese,2862.58,0
+Female,25.0,0,0,Yes,Private,Rural,69.24,26.6,never smoked,0,young_adult,normal,overweight,1730.9999999999998,0
+Female,19.0,0,0,No,Private,Urban,96.85,23.4,Unknown,0,young_adult,normal,normal,1840.1499999999999,0
+Female,57.0,0,0,Yes,Private,Urban,231.31,32.3,never smoked,0,middle_aged,very_high,obese,13184.67,0
+Female,51.0,0,0,Yes,Govt_job,Urban,127.2,22.7,never smoked,0,middle_aged,high,normal,6487.2,0
+Female,61.0,1,1,Yes,Private,Urban,237.58,28.1,formerly smoked,2,senior,very_high,overweight,14492.380000000001,0
+Female,37.0,0,0,No,Private,Urban,118.41,25.1,never smoked,0,young_adult,prediabetes,overweight,4381.17,0
+Female,73.0,0,0,Yes,Self-employed,Rural,79.69,28.1,formerly smoked,0,senior,normal,overweight,5817.37,0
+Female,26.0,0,0,Yes,Private,Rural,59.17,20.0,Unknown,0,young_adult,normal,normal,1538.42,0
+Female,16.0,0,0,No,Private,Urban,87.98,22.4,never smoked,0,child,normal,normal,1407.68,0
+Female,76.0,0,0,Yes,Private,Urban,207.28,34.9,Unknown,0,senior,very_high,obese,15753.28,1
+Male,82.0,0,0,No,Self-employed,Rural,106.43,27.0,smokes,0,senior,prediabetes,overweight,8727.26,0
+Female,28.0,0,0,No,Private,Urban,76.81,28.3,smokes,0,young_adult,normal,overweight,2150.6800000000003,0
+Male,53.0,0,0,Yes,Private,Urban,86.73,26.1,Unknown,0,middle_aged,normal,overweight,4596.6900000000005,0
+Male,72.0,0,1,Yes,Private,Urban,234.27,26.9,never smoked,1,senior,very_high,overweight,16867.440000000002,0
+Male,28.0,0,0,Yes,Private,Rural,169.49,27.2,Unknown,0,young_adult,high,overweight,4745.72,0
+Male,16.0,0,0,No,Private,Rural,122.46,18.7,never smoked,0,child,prediabetes,normal,1959.36,0
+Male,12.0,0,0,No,children,Urban,111.47,32.3,never smoked,0,child,prediabetes,obese,1337.6399999999999,0
+Female,44.0,0,0,Yes,Private,Rural,110.41,30.5,smokes,0,middle_aged,prediabetes,obese,4858.04,0
+Female,38.0,0,0,Yes,Private,Rural,183.43,38.1,formerly smoked,0,young_adult,high,obese,6970.34,0
+Female,23.0,0,0,No,Private,Rural,193.22,28.1,smokes,0,young_adult,high,overweight,4444.06,0
+Male,53.0,0,0,Yes,Govt_job,Rural,86.0,24.1,never smoked,0,middle_aged,normal,normal,4558.0,0
+Female,79.0,0,0,Yes,Private,Urban,65.59,28.1,never smoked,0,senior,normal,overweight,5181.610000000001,0
+Female,29.0,0,0,Yes,Private,Urban,81.2,23.0,Unknown,0,young_adult,normal,normal,2354.8,0
+Female,8.0,0,0,No,children,Rural,87.92,14.1,Unknown,0,child,normal,underweight,703.36,0
+Female,62.0,0,0,Yes,Self-employed,Rural,213.92,44.6,never smoked,0,senior,very_high,obese,13263.039999999999,0
+Female,42.0,0,0,Yes,Private,Rural,69.99,46.0,smokes,0,middle_aged,normal,obese,2939.58,0
+Male,2.0,0,1,No,children,Urban,62.89,29.4,Unknown,1,child,normal,overweight,125.78,0
+Male,59.0,1,0,Yes,Self-employed,Urban,182.9,34.4,smokes,1,middle_aged,high,obese,10791.1,0
+Female,52.0,0,0,Yes,Private,Urban,93.14,32.5,never smoked,0,middle_aged,normal,obese,4843.28,0
+Female,82.0,0,0,No,Self-employed,Urban,82.21,26.0,never smoked,0,senior,normal,overweight,6741.219999999999,0
+Female,40.0,1,0,Yes,Private,Rural,81.59,27.2,never smoked,1,middle_aged,normal,overweight,3263.6000000000004,0
+Female,80.0,0,0,Yes,Self-employed,Rural,90.43,34.2,never smoked,0,senior,normal,obese,7234.400000000001,0
+Male,69.0,1,0,No,Private,Urban,75.95,28.6,never smoked,1,senior,normal,overweight,5240.55,0
+Female,0.64,0,0,No,children,Urban,83.82,24.9,Unknown,0,child,normal,normal,53.6448,0
+Female,67.0,0,0,Yes,Private,Urban,227.96,32.8,Unknown,0,senior,very_high,obese,15273.32,0
+Male,32.0,1,0,No,Private,Rural,74.43,28.1,Unknown,1,young_adult,normal,overweight,2381.76,0
+Female,33.0,0,0,No,Private,Rural,106.08,32.5,formerly smoked,0,young_adult,prediabetes,obese,3500.64,0
+Female,81.0,1,0,Yes,Self-employed,Rural,74.02,25.0,never smoked,1,senior,normal,overweight,5995.62,1
+Female,27.0,0,0,Yes,Private,Urban,80.57,39.8,smokes,0,young_adult,normal,obese,2175.39,0
+Female,29.0,0,0,Yes,Self-employed,Rural,74.33,29.9,smokes,0,young_adult,normal,overweight,2155.57,0
+Female,8.0,0,0,No,children,Urban,72.81,18.2,Unknown,0,child,normal,underweight,582.48,0
+Female,79.0,0,1,Yes,Private,Rural,127.29,27.7,never smoked,1,senior,high,overweight,10055.91,1
+Female,5.0,0,0,No,children,Rural,57.8,17.6,Unknown,0,child,normal,underweight,289.0,0
+Male,45.0,0,0,Yes,Private,Rural,97.12,29.2,never smoked,0,middle_aged,normal,overweight,4370.400000000001,0
+Female,45.0,0,0,Yes,Private,Urban,100.84,21.0,never smoked,0,middle_aged,prediabetes,normal,4537.8,0
+Female,32.0,0,0,No,Private,Rural,77.16,35.2,smokes,0,young_adult,normal,obese,2469.12,0
+Male,52.0,1,0,Yes,Self-employed,Rural,192.37,49.2,never smoked,1,middle_aged,high,obese,10003.24,0
+Female,70.0,0,0,Yes,Private,Rural,69.04,35.9,formerly smoked,0,senior,normal,obese,4832.8,0
+Male,78.0,0,0,Yes,Self-employed,Rural,93.85,22.7,formerly smoked,0,senior,normal,normal,7320.299999999999,0
+Female,36.0,0,0,Yes,Private,Rural,71.32,43.9,smokes,0,young_adult,normal,obese,2567.5199999999995,0
+Female,48.0,0,0,Yes,Self-employed,Urban,99.29,31.2,never smoked,0,middle_aged,normal,obese,4765.92,0
+Female,8.0,0,0,No,children,Urban,106.51,12.3,Unknown,0,child,prediabetes,underweight,852.08,0
+Male,34.0,0,0,No,Govt_job,Urban,72.75,22.2,Unknown,0,young_adult,normal,normal,2473.5,0
+Male,40.0,0,0,Yes,Private,Rural,56.07,26.6,never smoked,0,middle_aged,normal,overweight,2242.8,0
+Male,48.0,0,0,Yes,Private,Urban,68.13,38.0,formerly smoked,0,middle_aged,normal,obese,3270.24,0
+Female,20.0,0,0,Yes,Private,Rural,92.74,20.1,Unknown,0,young_adult,normal,normal,1854.8,0
+Female,39.0,0,0,Yes,Private,Rural,84.79,35.7,never smoked,0,young_adult,normal,obese,3306.8100000000004,0
+Male,17.0,0,0,No,Private,Rural,119.58,25.0,never smoked,0,child,prediabetes,overweight,2032.86,0
+Female,41.0,0,0,Yes,Private,Urban,92.14,29.6,formerly smoked,0,middle_aged,normal,overweight,3777.7400000000002,0
+Male,64.0,1,0,Yes,Private,Rural,78.43,30.2,smokes,1,senior,normal,obese,5019.52,0
+Male,80.0,0,0,No,Self-employed,Rural,204.17,41.3,formerly smoked,0,senior,very_high,obese,16333.599999999999,0
+Female,42.0,0,0,Yes,Private,Urban,87.4,24.5,formerly smoked,0,middle_aged,normal,normal,3670.8,0
+Male,60.0,1,0,No,Private,Urban,63.95,32.2,never smoked,1,senior,normal,obese,3837.0,0
+Female,71.0,0,0,Yes,Self-employed,Urban,208.31,31.8,formerly smoked,0,senior,very_high,obese,14790.01,0
+Female,56.0,0,0,Yes,Private,Rural,112.43,54.6,never smoked,0,middle_aged,prediabetes,obese,6296.08,0
+Female,36.0,0,0,No,Private,Rural,55.58,30.0,never smoked,0,young_adult,normal,obese,2000.8799999999999,0
+Male,20.0,0,0,No,Private,Rural,70.96,28.1,Unknown,0,young_adult,normal,overweight,1419.1999999999998,0
+Female,6.0,0,0,No,children,Urban,201.25,28.1,Unknown,0,child,very_high,overweight,1207.5,0
+Male,55.0,0,1,Yes,Private,Urban,80.17,28.0,never smoked,1,middle_aged,normal,overweight,4409.35,0
+Male,5.0,0,0,No,children,Rural,92.56,18.0,Unknown,0,child,normal,underweight,462.8,0
+Female,76.0,1,0,Yes,Self-employed,Urban,78.7,27.6,formerly smoked,1,senior,normal,overweight,5981.2,0
+Female,74.0,0,0,Yes,Self-employed,Urban,88.62,28.5,formerly smoked,0,senior,normal,overweight,6557.88,0
+Female,78.0,1,1,Yes,Private,Rural,206.53,28.1,never smoked,2,senior,very_high,overweight,16109.34,0
+Male,8.0,0,0,No,children,Urban,118.66,16.1,Unknown,0,child,prediabetes,underweight,949.28,0
+Female,57.0,0,0,Yes,Govt_job,Urban,97.39,38.0,Unknown,0,middle_aged,normal,obese,5551.2300000000005,0
+Female,69.0,0,0,Yes,Self-employed,Urban,67.55,38.1,Unknown,0,senior,normal,obese,4660.95,0
+Female,48.0,0,0,Yes,Private,Rural,114.92,29.2,Unknown,0,middle_aged,prediabetes,overweight,5516.16,0
+Female,63.0,0,0,Yes,Self-employed,Urban,69.46,26.6,never smoked,0,senior,normal,overweight,4375.98,0
+Female,74.0,0,0,Yes,Private,Urban,158.9,32.4,formerly smoked,0,senior,high,obese,11758.6,0
+Female,37.0,0,0,Yes,Private,Rural,156.7,36.9,never smoked,0,young_adult,high,obese,5797.9,0
+Male,14.0,0,0,No,Never_worked,Rural,161.28,19.1,Unknown,0,child,high,normal,2257.92,0
+Female,35.0,0,0,Yes,Private,Urban,80.76,28.8,smokes,0,young_adult,normal,overweight,2826.6000000000004,0
+Male,54.0,0,0,Yes,Private,Rural,57.56,27.5,never smoked,0,middle_aged,normal,overweight,3108.2400000000002,0
+Male,61.0,0,0,Yes,Self-employed,Rural,84.43,32.4,smokes,0,senior,normal,obese,5150.2300000000005,0
+Female,17.0,0,0,No,Private,Rural,62.49,26.9,never smoked,0,child,normal,overweight,1062.33,0
+Male,31.0,0,0,No,Private,Urban,97.78,22.6,smokes,0,young_adult,normal,normal,3031.18,0
+Female,1.88,0,0,No,children,Rural,100.74,18.6,Unknown,0,child,prediabetes,normal,189.39119999999997,0
+Male,48.0,0,0,Yes,Private,Urban,78.85,43.2,never smoked,0,middle_aged,normal,obese,3784.7999999999997,0
+Male,80.0,0,0,Yes,Self-employed,Rural,196.08,31.0,formerly smoked,0,senior,high,obese,15686.400000000001,0
+Male,46.0,1,0,Yes,Self-employed,Urban,101.93,34.0,Unknown,1,middle_aged,prediabetes,obese,4688.780000000001,0
+Male,32.0,0,0,Yes,Private,Urban,97.95,40.2,smokes,0,young_adult,normal,obese,3134.4,0
+Male,28.0,0,0,No,Private,Urban,73.27,25.4,smokes,0,young_adult,normal,overweight,2051.56,0
+Female,44.0,0,0,Yes,Private,Rural,107.41,47.3,never smoked,0,middle_aged,prediabetes,obese,4726.04,0
+Female,23.0,0,0,No,Private,Rural,65.9,21.5,never smoked,0,young_adult,normal,normal,1515.7,0
+Female,63.0,0,0,Yes,Private,Urban,84.35,38.2,never smoked,0,senior,normal,obese,5314.049999999999,0
+Male,65.0,0,0,Yes,Private,Urban,88.57,29.0,smokes,0,senior,normal,overweight,5757.049999999999,0
+Female,53.0,0,0,Yes,Private,Urban,73.6,27.0,never smoked,0,middle_aged,normal,overweight,3900.7999999999997,0
+Female,37.0,0,0,Yes,Private,Rural,110.28,22.3,never smoked,0,young_adult,prediabetes,normal,4080.36,0
+Female,42.0,0,0,Yes,Private,Urban,96.01,38.7,Unknown,0,middle_aged,normal,obese,4032.42,0
+Female,17.0,0,0,No,Private,Rural,109.39,26.3,never smoked,0,child,prediabetes,overweight,1859.63,0
+Female,43.0,0,0,No,Private,Rural,101.75,26.7,smokes,0,middle_aged,prediabetes,overweight,4375.25,0
+Male,37.0,0,0,Yes,Private,Rural,91.68,32.4,formerly smoked,0,young_adult,normal,obese,3392.1600000000003,0
+Female,43.0,0,0,Yes,Private,Rural,75.05,22.9,smokes,0,middle_aged,normal,normal,3227.15,0
+Male,46.0,0,0,Yes,Self-employed,Urban,55.83,26.4,never smoked,0,middle_aged,normal,overweight,2568.18,0
+Male,47.0,0,0,Yes,Private,Urban,63.98,26.8,smokes,0,middle_aged,normal,overweight,3007.06,0
+Female,52.0,0,0,Yes,Private,Rural,68.7,16.0,Unknown,0,middle_aged,normal,underweight,3572.4,0
+Male,55.0,0,0,Yes,Private,Urban,67.02,41.1,smokes,0,middle_aged,normal,obese,3686.1,0
+Female,80.0,0,0,Yes,Private,Rural,70.31,23.2,Unknown,0,senior,normal,normal,5624.8,0
+Female,67.0,0,0,Yes,Private,Rural,66.08,36.2,never smoked,0,senior,normal,obese,4427.36,0
+Female,55.0,0,0,Yes,Private,Urban,59.36,34.1,smokes,0,middle_aged,normal,obese,3264.8,0
+Female,43.0,0,0,Yes,Self-employed,Rural,105.59,43.3,smokes,0,middle_aged,prediabetes,obese,4540.37,0
+Female,38.0,0,0,Yes,Private,Rural,101.45,28.1,formerly smoked,0,young_adult,prediabetes,overweight,3855.1,1
+Male,62.0,1,1,Yes,Private,Urban,123.95,34.8,formerly smoked,2,senior,prediabetes,obese,7684.900000000001,0
+Female,22.0,0,0,No,Private,Rural,80.72,29.3,Unknown,0,young_adult,normal,overweight,1775.84,0
+Female,13.0,0,0,No,Private,Urban,62.57,20.9,Unknown,0,child,normal,normal,813.41,0
+Female,15.0,0,0,No,children,Urban,126.96,28.7,Unknown,0,child,high,overweight,1904.3999999999999,0
+Female,77.0,0,0,Yes,Private,Urban,250.8,32.9,never smoked,0,senior,very_high,obese,19311.600000000002,0
+Female,76.0,1,0,Yes,Self-employed,Urban,78.68,23.3,never smoked,1,senior,normal,normal,5979.68,0
+Female,49.0,0,0,Yes,Self-employed,Rural,68.44,23.0,smokes,0,middle_aged,normal,normal,3353.56,0
+Male,58.0,0,0,Yes,Private,Urban,199.42,29.0,never smoked,0,middle_aged,high,overweight,11566.359999999999,0
+Female,62.0,0,0,Yes,Govt_job,Urban,67.07,24.5,never smoked,0,senior,normal,normal,4158.339999999999,0
+Female,33.0,0,0,No,Private,Urban,78.34,25.5,never smoked,0,young_adult,normal,overweight,2585.2200000000003,0
+Female,68.0,0,0,Yes,Self-employed,Rural,93.61,24.9,never smoked,0,senior,normal,normal,6365.48,0
+Male,82.0,0,0,Yes,Private,Urban,214.42,33.9,formerly smoked,0,senior,very_high,obese,17582.44,0
+Male,25.0,0,0,No,Private,Urban,116.12,20.4,smokes,0,young_adult,prediabetes,normal,2903.0,0
+Female,37.0,0,0,Yes,Govt_job,Urban,72.09,24.1,smokes,0,young_adult,normal,normal,2667.33,0
+Male,58.0,1,0,Yes,Private,Rural,106.27,28.6,never smoked,1,middle_aged,prediabetes,overweight,6163.66,0
+Female,67.0,0,0,Yes,Private,Urban,102.71,39.9,formerly smoked,0,senior,prediabetes,obese,6881.57,0
+Female,62.0,0,0,Yes,Private,Urban,60.2,27.7,formerly smoked,0,senior,normal,overweight,3732.4,0
+Female,65.0,0,0,Yes,Private,Urban,205.77,46.0,formerly smoked,0,senior,very_high,obese,13375.050000000001,1
+Female,56.0,0,0,Yes,Private,Urban,82.12,32.5,smokes,0,middle_aged,normal,obese,4598.72,0
+Male,49.0,0,0,Yes,Private,Urban,193.87,41.0,Unknown,0,middle_aged,high,obese,9499.630000000001,0
+Male,24.0,0,0,No,Private,Urban,59.28,43.2,never smoked,0,young_adult,normal,obese,1422.72,0
+Female,47.0,0,0,Yes,Govt_job,Rural,100.41,23.8,never smoked,0,middle_aged,prediabetes,normal,4719.2699999999995,0
+Male,13.0,0,0,No,children,Urban,65.51,25.9,Unknown,0,child,normal,overweight,851.6300000000001,0
+Male,55.0,0,0,Yes,Self-employed,Rural,111.36,33.6,never smoked,0,middle_aged,prediabetes,obese,6124.8,0
+Female,38.0,0,0,Yes,Private,Urban,71.06,22.6,Unknown,0,young_adult,normal,normal,2700.28,0
+Male,52.0,1,0,Yes,Govt_job,Urban,214.43,39.9,smokes,1,middle_aged,very_high,obese,11150.36,0
+Male,21.0,0,0,No,Private,Urban,56.79,20.4,Unknown,0,young_adult,normal,normal,1192.59,0
+Female,34.0,0,0,No,Govt_job,Urban,60.36,24.1,never smoked,0,young_adult,normal,normal,2052.24,0
+Female,62.0,0,0,Yes,Private,Urban,212.62,35.8,never smoked,0,senior,very_high,obese,13182.44,0
+Male,45.0,0,0,Yes,Private,Rural,64.14,29.4,never smoked,0,middle_aged,normal,overweight,2886.3,1
+Female,52.0,0,0,Yes,Private,Rural,97.05,28.0,Unknown,0,middle_aged,normal,overweight,5046.599999999999,0
+Male,72.0,0,1,Yes,Self-employed,Rural,97.53,29.4,smokes,1,senior,normal,overweight,7022.16,0
+Female,21.0,0,0,No,Private,Rural,80.84,30.7,Unknown,0,young_adult,normal,obese,1697.64,0
+Female,20.0,0,0,No,Private,Rural,112.08,23.0,never smoked,0,young_adult,prediabetes,normal,2241.6,0
+Female,45.0,0,0,Yes,Govt_job,Rural,95.24,40.2,Unknown,0,middle_aged,normal,obese,4285.8,0
+Female,78.0,0,0,Yes,Private,Rural,235.63,32.3,never smoked,0,senior,very_high,obese,18379.14,1
+Male,33.0,0,0,No,Private,Rural,77.42,26.1,Unknown,0,young_adult,normal,overweight,2554.86,0
+Male,65.0,0,0,Yes,Private,Rural,198.84,33.2,formerly smoked,0,senior,high,obese,12924.6,0
+Male,57.0,0,1,Yes,Private,Rural,62.2,31.0,formerly smoked,1,middle_aged,normal,obese,3545.4,0
+Male,75.0,0,0,Yes,Self-employed,Rural,82.35,25.3,never smoked,0,senior,normal,overweight,6176.25,0
+Male,37.0,0,0,No,Private,Urban,90.95,24.6,smokes,0,young_adult,normal,normal,3365.15,0
+Male,15.0,0,0,No,children,Urban,95.86,18.1,Unknown,0,child,normal,underweight,1437.9,0
+Female,31.0,0,0,Yes,Private,Urban,106.51,40.2,never smoked,0,young_adult,prediabetes,obese,3301.81,0
+Male,33.0,0,0,Yes,Private,Urban,90.73,32.8,smokes,0,young_adult,normal,obese,2994.09,0
+Female,52.0,0,0,Yes,Self-employed,Rural,205.0,30.1,never smoked,0,middle_aged,very_high,obese,10660.0,0
+Female,27.0,0,0,No,Private,Urban,58.39,30.4,never smoked,0,young_adult,normal,obese,1576.53,0
+Male,78.0,0,0,Yes,Private,Urban,60.22,29.7,formerly smoked,0,senior,normal,overweight,4697.16,0
+Male,44.0,1,0,Yes,Private,Rural,91.28,26.5,never smoked,1,middle_aged,normal,overweight,4016.32,0
+Female,5.0,0,0,No,children,Rural,102.04,18.5,Unknown,0,child,prediabetes,normal,510.20000000000005,0
+Female,59.0,0,0,Yes,Private,Urban,65.98,31.1,Unknown,0,middle_aged,normal,obese,3892.82,0
+Female,38.0,0,0,No,Private,Urban,218.6,47.9,formerly smoked,0,young_adult,very_high,obese,8306.8,0
+Male,78.0,0,0,Yes,Govt_job,Urban,143.47,27.6,formerly smoked,0,senior,high,overweight,11190.66,0
+Female,49.0,0,0,No,Private,Rural,65.81,32.3,Unknown,0,middle_aged,normal,obese,3224.69,0
+Male,67.0,0,0,Yes,Private,Urban,92.73,28.1,never smoked,0,senior,normal,overweight,6212.91,0
+Female,28.0,0,0,No,Private,Urban,107.74,38.5,never smoked,0,young_adult,prediabetes,obese,3016.72,0
+Female,62.0,1,0,No,Private,Rural,77.04,33.8,formerly smoked,1,senior,normal,obese,4776.4800000000005,0
+Male,63.0,0,0,Yes,Self-employed,Rural,216.38,34.5,never smoked,0,senior,very_high,obese,13631.94,0
+Female,28.0,0,0,Yes,Private,Rural,56.47,22.7,never smoked,0,young_adult,normal,normal,1581.1599999999999,0
+Male,82.0,0,1,Yes,Govt_job,Rural,103.68,25.0,never smoked,1,senior,prediabetes,overweight,8501.76,1
+Female,64.0,0,0,Yes,Private,Urban,65.63,33.5,smokes,0,senior,normal,obese,4200.32,0
+Female,76.0,1,0,Yes,Govt_job,Rural,63.28,28.2,never smoked,1,senior,normal,overweight,4809.28,0
+Male,59.0,0,0,No,Govt_job,Urban,83.6,27.5,formerly smoked,0,middle_aged,normal,overweight,4932.4,0
+Female,41.0,0,0,No,Private,Rural,94.3,41.6,Unknown,0,middle_aged,normal,obese,3866.2999999999997,0
+Female,69.0,1,0,Yes,Govt_job,Rural,103.44,43.1,formerly smoked,1,senior,prediabetes,obese,7137.36,0
+Male,53.0,1,1,Yes,Govt_job,Rural,109.51,41.9,never smoked,2,middle_aged,prediabetes,obese,5804.030000000001,0
+Female,26.0,0,0,No,Private,Urban,97.24,22.5,never smoked,0,young_adult,normal,normal,2528.24,0
+Female,16.0,0,0,No,Never_worked,Urban,102.1,27.1,never smoked,0,child,prediabetes,overweight,1633.6,0
+Female,9.0,0,0,No,children,Rural,125.09,15.4,Unknown,0,child,prediabetes,underweight,1125.81,0
+Male,9.0,0,0,No,children,Rural,65.52,33.5,Unknown,0,child,normal,obese,589.68,0
+Female,42.0,0,0,Yes,Private,Urban,74.8,50.6,Unknown,0,middle_aged,normal,obese,3141.6,0
+Male,70.0,1,0,Yes,Private,Urban,214.77,15.0,formerly smoked,1,senior,very_high,underweight,15033.900000000001,0
+Male,78.0,0,1,Yes,Private,Urban,219.84,28.1,Unknown,1,senior,very_high,overweight,17147.52,1
+Female,27.0,0,0,Yes,Self-employed,Urban,88.97,28.8,never smoked,0,young_adult,normal,overweight,2402.19,0
+Female,77.0,1,0,Yes,Self-employed,Urban,71.7,32.8,never smoked,1,senior,normal,obese,5520.900000000001,0
+Female,38.0,0,0,Yes,Private,Rural,79.83,27.9,smokes,0,young_adult,normal,overweight,3033.54,0
+Male,81.0,1,1,No,Private,Rural,220.64,30.0,never smoked,2,senior,very_high,obese,17871.84,0
+Male,35.0,0,0,Yes,Private,Rural,95.89,34.2,Unknown,0,young_adult,normal,obese,3356.15,0
+Male,81.0,0,0,Yes,Private,Rural,135.32,35.8,Unknown,0,senior,high,obese,10960.92,0
+Female,54.0,0,0,Yes,Private,Rural,65.38,25.9,Unknown,0,middle_aged,normal,overweight,3530.5199999999995,0
+Female,65.0,0,0,Yes,Private,Rural,82.83,27.8,formerly smoked,0,senior,normal,overweight,5383.95,0
+Female,45.0,0,0,Yes,Private,Rural,87.47,21.5,never smoked,0,middle_aged,normal,normal,3936.15,0
+Male,5.0,0,0,No,children,Urban,60.09,19.6,Unknown,0,child,normal,normal,300.45000000000005,0
+Male,20.0,0,0,No,Govt_job,Rural,106.97,27.9,formerly smoked,0,young_adult,prediabetes,overweight,2139.4,0
+Male,3.0,0,0,No,children,Urban,57.02,16.1,Unknown,0,child,normal,underweight,171.06,0
+Female,55.0,0,0,No,Private,Rural,83.09,18.8,never smoked,0,middle_aged,normal,normal,4569.95,0
+Female,62.0,0,0,Yes,Private,Urban,74.12,21.8,formerly smoked,0,senior,normal,normal,4595.4400000000005,0
+Female,21.0,0,0,No,Private,Urban,208.17,24.9,never smoked,0,young_adult,very_high,normal,4371.57,0
+Female,61.0,0,0,Yes,Private,Rural,93.97,39.4,Unknown,0,senior,normal,obese,5732.17,0
+Female,45.0,0,0,Yes,Private,Urban,91.04,21.1,never smoked,0,middle_aged,normal,normal,4096.8,0
+Female,5.0,0,0,No,children,Rural,73.92,17.2,Unknown,0,child,normal,underweight,369.6,0
+Female,60.0,0,0,Yes,Self-employed,Rural,103.17,32.1,formerly smoked,0,senior,prediabetes,obese,6190.2,0
+Male,47.0,0,0,Yes,Self-employed,Urban,135.19,36.0,smokes,0,middle_aged,high,obese,6353.93,0
+Male,48.0,0,0,Yes,Govt_job,Rural,124.64,26.4,smokes,0,middle_aged,prediabetes,overweight,5982.72,0
+Male,63.0,0,0,Yes,Self-employed,Urban,248.37,32.2,smokes,0,senior,very_high,obese,15647.31,0
+Female,26.0,0,0,Yes,Private,Urban,138.02,20.3,smokes,0,young_adult,high,normal,3588.5200000000004,0
+Male,81.0,1,1,Yes,Private,Urban,250.89,28.1,smokes,2,senior,very_high,overweight,20322.09,1
+Female,31.0,0,0,Yes,Govt_job,Rural,55.27,32.5,formerly smoked,0,young_adult,normal,obese,1713.3700000000001,0
+Female,72.0,0,0,Yes,Private,Rural,97.92,26.9,smokes,0,senior,normal,overweight,7050.24,1
+Male,65.0,0,0,Yes,Self-employed,Urban,66.69,21.5,never smoked,0,senior,normal,normal,4334.849999999999,0
+Male,46.0,0,0,No,Private,Urban,124.61,37.4,Unknown,0,middle_aged,prediabetes,obese,5732.06,0
+Male,2.0,0,0,No,children,Rural,75.69,17.7,Unknown,0,child,normal,underweight,151.38,0
+Male,78.0,1,1,Yes,Self-employed,Rural,199.88,29.6,formerly smoked,2,senior,high,overweight,15590.64,0
+Female,52.0,0,0,Yes,Private,Urban,97.32,21.8,smokes,0,middle_aged,normal,normal,5060.639999999999,0
+Female,0.56,0,0,No,children,Urban,80.92,18.3,Unknown,0,child,normal,underweight,45.315200000000004,0
+Female,32.0,0,0,Yes,Private,Rural,76.13,29.9,smokes,0,young_adult,normal,overweight,2436.16,1
+Male,59.0,0,0,Yes,Private,Urban,200.62,35.8,formerly smoked,0,middle_aged,very_high,obese,11836.58,1
+Female,79.0,1,0,Yes,Private,Rural,64.44,26.9,formerly smoked,1,senior,normal,overweight,5090.76,0
+Female,62.0,0,0,Yes,Private,Urban,88.32,36.3,Unknown,0,senior,normal,obese,5475.839999999999,0
+Female,61.0,0,0,Yes,Private,Rural,99.35,26.1,smokes,0,senior,normal,overweight,6060.349999999999,0
+Female,38.0,0,0,No,Govt_job,Urban,160.76,30.2,smokes,0,young_adult,high,obese,6108.879999999999,0
+Female,33.0,0,0,Yes,Private,Rural,73.2,28.9,Unknown,0,young_adult,normal,overweight,2415.6,0
+Male,64.0,1,0,Yes,Private,Urban,57.42,28.0,smokes,1,senior,normal,overweight,3674.88,0
+Female,74.0,0,0,Yes,Self-employed,Rural,82.27,23.6,formerly smoked,0,senior,normal,normal,6087.98,0
+Female,0.88,0,0,No,children,Rural,88.11,15.5,Unknown,0,child,normal,underweight,77.5368,0
+Male,78.0,1,0,Yes,Self-employed,Urban,90.19,28.1,Unknown,1,senior,normal,overweight,7034.82,0
+Female,41.0,0,0,Yes,Govt_job,Rural,106.35,26.1,never smoked,0,middle_aged,prediabetes,overweight,4360.349999999999,0
+Female,20.0,0,0,No,Private,Urban,96.69,24.6,Unknown,0,young_adult,normal,normal,1933.8,0
+Male,47.0,0,0,Yes,Private,Urban,86.94,41.1,formerly smoked,0,middle_aged,normal,obese,4086.18,1
+Male,52.0,0,0,Yes,Private,Urban,95.85,29.6,smokes,0,middle_aged,normal,overweight,4984.2,0
+Male,16.0,0,0,No,Never_worked,Urban,59.99,28.2,never smoked,0,child,normal,overweight,959.84,0
+Female,39.0,0,0,Yes,Private,Urban,80.63,36.0,smokes,0,young_adult,normal,obese,3144.5699999999997,0
+Male,25.0,0,0,No,Govt_job,Urban,75.5,24.6,never smoked,0,young_adult,normal,normal,1887.5,0
+Female,78.0,1,0,Yes,Self-employed,Rural,201.07,21.8,Unknown,1,senior,very_high,normal,15683.46,0
+Male,39.0,0,0,Yes,Govt_job,Rural,73.07,26.8,smokes,0,young_adult,normal,overweight,2849.7299999999996,0
+Male,44.0,1,0,Yes,Self-employed,Rural,83.59,24.1,never smoked,1,middle_aged,normal,normal,3677.96,0
+Female,48.0,0,0,Yes,Private,Urban,86.06,36.2,never smoked,0,middle_aged,normal,obese,4130.88,0
+Female,68.0,0,0,Yes,Private,Rural,95.36,21.5,smokes,0,senior,normal,normal,6484.48,0
+Female,19.0,0,0,No,Private,Urban,131.23,21.1,Unknown,0,young_adult,high,normal,2493.37,0
+Male,25.0,0,0,No,Private,Rural,65.77,23.7,smokes,0,young_adult,normal,normal,1644.25,0
+Male,82.0,0,0,Yes,Private,Urban,89.83,24.7,smokes,0,senior,normal,normal,7366.0599999999995,0
+Female,25.0,0,0,No,Private,Rural,81.54,43.1,Unknown,0,young_adult,normal,obese,2038.5000000000002,0
+Male,74.0,0,0,Yes,Private,Rural,65.28,28.2,never smoked,0,senior,normal,overweight,4830.72,0
+Female,18.0,0,0,No,Private,Rural,101.12,28.1,smokes,0,young_adult,prediabetes,overweight,1820.16,0
+Male,0.16,0,0,No,children,Urban,114.71,17.4,Unknown,0,child,prediabetes,underweight,18.3536,0
+Male,70.0,1,0,Yes,Self-employed,Urban,251.6,27.1,never smoked,1,senior,very_high,overweight,17612.0,0
+Female,14.0,0,0,No,children,Rural,92.22,22.8,Unknown,0,child,normal,normal,1291.08,0
+Male,8.0,0,0,No,children,Urban,84.68,14.5,Unknown,0,child,normal,underweight,677.44,0
+Male,1.08,0,0,No,children,Urban,167.66,18.7,Unknown,0,child,high,normal,181.0728,0
+Female,29.0,0,0,Yes,Private,Urban,65.36,28.8,formerly smoked,0,young_adult,normal,overweight,1895.44,0
+Female,68.0,0,0,No,Private,Urban,82.85,28.1,smokes,0,senior,normal,overweight,5633.799999999999,0
+Male,20.0,0,0,No,Private,Rural,117.98,30.9,smokes,0,young_adult,prediabetes,obese,2359.6,0
+Female,49.0,0,0,Yes,Govt_job,Urban,90.58,23.2,Unknown,0,middle_aged,normal,normal,4438.42,0
+Male,14.0,0,0,No,Private,Urban,126.57,25.9,formerly smoked,0,child,high,overweight,1771.98,0
+Female,81.0,1,0,Yes,Self-employed,Urban,181.23,36.7,never smoked,1,senior,high,obese,14679.63,0
+Male,56.0,0,0,No,Private,Rural,62.6,33.9,never smoked,0,middle_aged,normal,obese,3505.6,0
+Female,3.0,0,0,No,children,Urban,92.62,15.4,Unknown,0,child,normal,underweight,277.86,0
+Male,5.0,0,0,No,children,Rural,79.33,15.0,Unknown,0,child,normal,underweight,396.65,0
+Female,51.0,0,0,Yes,Private,Urban,102.11,23.1,never smoked,0,middle_aged,prediabetes,normal,5207.61,0
+Male,68.0,1,0,Yes,Private,Urban,96.06,37.6,never smoked,1,senior,normal,obese,6532.08,0
+Male,59.0,0,0,Yes,Private,Rural,96.16,44.1,Unknown,0,middle_aged,normal,obese,5673.44,1
+Female,68.0,0,0,Yes,Self-employed,Rural,80.63,20.2,never smoked,0,senior,normal,normal,5482.84,0
+Male,42.0,0,0,Yes,Private,Rural,107.83,35.3,smokes,0,middle_aged,prediabetes,obese,4528.86,0
+Male,18.0,0,0,No,Private,Rural,103.94,23.3,never smoked,0,young_adult,prediabetes,normal,1870.92,0
+Female,33.0,0,0,Yes,Private,Urban,89.98,18.7,smokes,0,young_adult,normal,normal,2969.34,0
+Male,61.0,0,0,Yes,Private,Rural,140.96,34.0,smokes,0,senior,high,obese,8598.560000000001,0
+Female,43.0,0,0,No,Private,Urban,71.77,26.9,never smoked,0,middle_aged,normal,overweight,3086.1099999999997,0
+Male,26.0,0,0,Yes,Govt_job,Urban,94.24,29.2,formerly smoked,0,young_adult,normal,overweight,2450.24,0
+Male,61.0,1,1,Yes,Govt_job,Rural,86.06,34.8,never smoked,2,senior,normal,obese,5249.66,0
+Female,3.0,0,0,No,children,Rural,79.76,15.6,Unknown,0,child,normal,underweight,239.28000000000003,0
+Female,53.0,1,0,Yes,Private,Urban,151.56,28.5,Unknown,1,middle_aged,high,overweight,8032.68,0
+Female,58.0,0,0,Yes,Private,Urban,149.75,27.0,Unknown,0,middle_aged,high,overweight,8685.5,0
+Female,28.0,1,0,No,Private,Rural,80.4,57.5,never smoked,1,young_adult,normal,obese,2251.2000000000003,0
+Female,77.0,0,0,Yes,Self-employed,Rural,104.23,23.8,smokes,0,senior,prediabetes,normal,8025.71,0
+Female,71.0,0,0,Yes,Private,Urban,80.34,29.2,never smoked,0,senior,normal,overweight,5704.14,0
+Female,31.0,0,0,No,Self-employed,Rural,70.65,29.9,Unknown,0,young_adult,normal,overweight,2190.15,0
+Female,43.0,0,0,Yes,Private,Urban,110.42,32.6,smokes,0,middle_aged,prediabetes,obese,4748.06,0
+Female,65.0,0,0,Yes,Private,Rural,220.47,48.7,never smoked,0,senior,very_high,obese,14330.55,0
+Male,12.0,0,0,No,children,Urban,116.25,16.4,formerly smoked,0,child,prediabetes,underweight,1395.0,0
+Male,55.0,1,0,Yes,Self-employed,Rural,82.81,44.3,never smoked,1,middle_aged,normal,obese,4554.55,0
+Male,65.0,0,1,Yes,Self-employed,Urban,58.37,28.0,smokes,1,senior,normal,overweight,3794.0499999999997,0
+Female,76.0,0,0,Yes,Govt_job,Urban,204.05,23.5,never smoked,0,senior,very_high,normal,15507.800000000001,0
+Male,75.0,0,0,Yes,Govt_job,Urban,223.14,27.8,never smoked,0,senior,very_high,overweight,16735.5,0
+Female,60.0,0,0,No,Private,Rural,91.82,28.3,formerly smoked,0,senior,normal,overweight,5509.2,0
+Female,72.0,1,1,Yes,Private,Urban,217.79,26.1,formerly smoked,2,senior,very_high,overweight,15680.88,0
+Female,50.0,0,0,Yes,Self-employed,Rural,87.15,32.1,never smoked,0,middle_aged,normal,obese,4357.5,0
+Female,25.0,0,0,No,Private,Rural,108.82,41.3,smokes,0,young_adult,prediabetes,obese,2720.5,0
+Male,60.0,0,0,Yes,Private,Rural,80.98,29.7,formerly smoked,0,senior,normal,overweight,4858.8,0
+Female,63.0,0,0,Yes,Self-employed,Rural,85.6,25.9,Unknown,0,senior,normal,overweight,5392.799999999999,0
+Male,45.0,1,0,Yes,Self-employed,Rural,239.19,52.5,Unknown,1,middle_aged,very_high,obese,10763.55,0
+Female,57.0,1,0,Yes,Self-employed,Rural,63.72,35.8,smokes,1,middle_aged,normal,obese,3632.04,0
+Male,41.0,0,0,Yes,Private,Rural,82.32,27.9,Unknown,0,middle_aged,normal,overweight,3375.12,0
+Male,5.0,0,0,No,children,Urban,69.24,16.7,Unknown,0,child,normal,underweight,346.2,0
+Male,45.0,0,0,Yes,Private,Urban,76.72,29.1,Unknown,0,middle_aged,normal,overweight,3452.4,0
+Female,70.0,0,1,Yes,Private,Rural,239.07,26.1,never smoked,1,senior,very_high,overweight,16734.899999999998,1
+Female,79.0,0,0,Yes,Self-employed,Rural,97.81,26.6,formerly smoked,0,senior,normal,overweight,7726.99,0
+Female,20.0,0,0,No,Private,Urban,84.62,19.7,smokes,0,young_adult,normal,normal,1692.4,0
+Female,45.0,0,0,Yes,Govt_job,Urban,103.22,20.5,never smoked,0,middle_aged,prediabetes,normal,4644.9,0
+Male,35.0,0,0,Yes,Private,Rural,77.48,28.1,formerly smoked,0,young_adult,normal,overweight,2711.8,0
+Female,55.0,0,0,Yes,Private,Rural,76.7,39.7,formerly smoked,0,middle_aged,normal,obese,4218.5,0
+Male,42.0,0,0,Yes,Govt_job,Urban,68.19,31.0,never smoked,0,middle_aged,normal,obese,2863.98,0
+Female,8.0,0,0,No,children,Urban,67.33,16.7,Unknown,0,child,normal,underweight,538.64,0
+Male,14.0,0,0,No,Private,Rural,110.72,28.1,never smoked,0,child,prediabetes,overweight,1550.08,0
+Female,43.0,0,0,Yes,Govt_job,Rural,70.08,26.6,never smoked,0,middle_aged,normal,overweight,3013.44,0
+Male,40.0,0,0,No,Private,Urban,88.27,28.1,formerly smoked,0,middle_aged,normal,overweight,3530.7999999999997,0
+Male,67.0,0,0,Yes,Private,Urban,260.85,28.1,Unknown,0,senior,very_high,overweight,17476.95,0
+Female,69.0,0,0,Yes,Private,Urban,91.65,25.7,formerly smoked,0,senior,normal,overweight,6323.85,0
+Male,52.0,0,0,Yes,Private,Rural,107.45,42.1,formerly smoked,0,middle_aged,prediabetes,obese,5587.400000000001,0
+Male,70.0,1,1,Yes,Private,Rural,93.62,35.8,never smoked,2,senior,normal,obese,6553.400000000001,0
+Male,81.0,0,0,Yes,Private,Urban,186.21,29.0,formerly smoked,0,senior,high,overweight,15083.01,1
+Male,6.0,0,0,No,children,Urban,90.6,16.6,Unknown,0,child,normal,underweight,543.5999999999999,0
+Male,67.0,0,0,Yes,Private,Urban,238.78,35.7,formerly smoked,0,senior,very_high,obese,15998.26,0
+Female,39.0,0,0,Yes,Private,Urban,243.52,37.2,smokes,0,young_adult,very_high,obese,9497.28,0
+Male,62.0,0,0,Yes,Private,Urban,124.26,33.4,never smoked,0,senior,prediabetes,obese,7704.12,0
+Female,81.0,0,0,No,Govt_job,Urban,70.3,25.8,smokes,0,senior,normal,overweight,5694.3,1
+Female,18.0,0,0,No,Private,Rural,92.71,24.1,Unknown,0,young_adult,normal,normal,1668.78,0
+Female,60.0,0,0,Yes,Govt_job,Rural,61.94,27.9,formerly smoked,0,senior,normal,overweight,3716.3999999999996,0
+Male,8.0,0,0,No,children,Urban,89.57,18.8,Unknown,0,child,normal,normal,716.56,0
+Male,53.0,0,0,Yes,Govt_job,Rural,83.68,26.7,Unknown,0,middle_aged,normal,overweight,4435.04,0
+Male,10.0,0,0,No,children,Rural,95.8,17.3,Unknown,0,child,normal,underweight,958.0,0
+Male,20.0,0,0,No,Private,Urban,87.2,28.9,smokes,0,young_adult,normal,overweight,1744.0,0
+Female,54.0,0,0,No,Private,Urban,85.07,21.9,Unknown,0,middle_aged,normal,normal,4593.78,0
+Male,19.0,0,0,No,Private,Urban,73.33,23.0,never smoked,0,young_adult,normal,normal,1393.27,0
+Female,27.0,0,0,Yes,Private,Urban,79.21,19.5,Unknown,0,young_adult,normal,normal,2138.6699999999996,0
+Female,43.0,0,0,Yes,Private,Urban,96.3,28.1,smokes,0,middle_aged,normal,overweight,4140.9,0
+Male,20.0,0,0,No,Private,Urban,84.49,20.5,never smoked,0,young_adult,normal,normal,1689.8,0
+Female,43.0,0,0,Yes,Private,Rural,68.94,26.8,never smoked,0,middle_aged,normal,overweight,2964.42,0
+Male,63.0,0,0,Yes,Private,Rural,98.46,30.6,never smoked,0,senior,normal,obese,6202.98,0
+Male,31.0,0,0,No,Private,Urban,215.07,28.1,smokes,0,young_adult,very_high,overweight,6667.17,0
+Female,74.0,1,0,Yes,Self-employed,Urban,205.84,54.6,never smoked,1,senior,very_high,obese,15232.16,0
+Female,32.0,0,0,No,Self-employed,Urban,65.3,40.4,never smoked,0,young_adult,normal,obese,2089.6,0
+Female,55.0,0,0,Yes,Govt_job,Urban,118.82,29.0,formerly smoked,0,middle_aged,prediabetes,overweight,6535.099999999999,0
+Male,55.0,0,0,Yes,Private,Rural,118.69,26.4,Unknown,0,middle_aged,prediabetes,overweight,6527.95,0
+Male,4.0,0,0,No,children,Urban,97.51,22.0,Unknown,0,child,normal,normal,390.04,0
+Female,74.0,0,0,Yes,Private,Rural,83.58,18.2,never smoked,0,senior,normal,underweight,6184.92,0
+Female,54.0,1,0,No,Private,Urban,97.06,28.5,formerly smoked,1,middle_aged,normal,overweight,5241.24,0
+Female,57.0,0,0,Yes,Private,Rural,189.44,35.8,never smoked,0,middle_aged,high,obese,10798.08,0
+Female,38.0,0,0,Yes,Private,Urban,77.2,23.4,Unknown,0,young_adult,normal,normal,2933.6,0
+Male,34.0,0,0,Yes,Private,Rural,86.51,28.1,formerly smoked,0,young_adult,normal,overweight,2941.34,0
+Male,54.0,0,0,Yes,Private,Urban,247.97,36.1,formerly smoked,0,middle_aged,very_high,obese,13390.38,0
+Female,43.0,0,0,Yes,Private,Urban,57.79,24.8,smokes,0,middle_aged,normal,normal,2484.97,0
+Female,6.0,0,0,No,children,Urban,107.4,17.7,Unknown,0,child,prediabetes,underweight,644.4000000000001,0
+Female,30.0,0,0,Yes,Private,Urban,67.78,29.2,smokes,0,young_adult,normal,overweight,2033.4,0
+Male,52.0,1,0,Yes,Private,Rural,116.21,32.8,smokes,1,middle_aged,prediabetes,obese,6042.92,0
+Female,7.0,0,0,No,children,Urban,128.17,18.9,Unknown,0,child,high,normal,897.1899999999999,0
+Male,38.0,0,0,Yes,Private,Urban,92.22,40.8,never smoked,0,young_adult,normal,obese,3504.36,0
+Male,41.0,0,0,Yes,Self-employed,Rural,93.52,31.5,Unknown,0,middle_aged,normal,obese,3834.3199999999997,0
+Female,46.0,0,0,Yes,Private,Rural,106.47,27.2,Unknown,0,middle_aged,prediabetes,overweight,4897.62,0
+Male,39.0,0,0,Yes,Self-employed,Urban,74.29,29.3,smokes,0,young_adult,normal,overweight,2897.3100000000004,0
+Male,51.0,1,0,Yes,Private,Rural,163.56,28.1,formerly smoked,1,middle_aged,high,overweight,8341.56,0
+Male,50.0,0,0,Yes,Govt_job,Urban,227.89,38.8,formerly smoked,0,middle_aged,very_high,obese,11394.5,0
+Male,67.0,0,0,Yes,Private,Rural,86.96,31.4,formerly smoked,0,senior,normal,obese,5826.32,0
+Female,49.0,0,0,Yes,Self-employed,Urban,75.15,25.0,Unknown,0,middle_aged,normal,overweight,3682.3500000000004,0
+Female,44.0,0,0,No,Private,Urban,127.21,29.8,smokes,0,middle_aged,high,overweight,5597.24,0
+Male,57.0,0,0,Yes,Private,Rural,89.81,35.6,never smoked,0,middle_aged,normal,obese,5119.17,0
+Female,34.0,0,0,Yes,Self-employed,Urban,79.77,33.6,never smoked,0,young_adult,normal,obese,2712.18,0
+Female,53.0,1,0,Yes,Private,Urban,240.86,31.9,never smoked,1,middle_aged,very_high,obese,12765.58,0
+Female,43.0,0,0,Yes,Self-employed,Urban,89.73,23.5,formerly smoked,0,middle_aged,normal,normal,3858.3900000000003,0
+Male,32.0,0,0,Yes,Private,Urban,64.02,23.8,smokes,0,young_adult,normal,normal,2048.64,0
+Male,57.0,0,0,Yes,Private,Urban,93.04,29.2,never smoked,0,middle_aged,normal,overweight,5303.280000000001,0
+Male,34.0,0,0,No,Private,Urban,108.47,30.4,smokes,0,young_adult,prediabetes,obese,3687.98,0
+Female,34.0,0,0,No,Govt_job,Rural,120.06,33.0,never smoked,0,young_adult,prediabetes,obese,4082.04,0
+Male,45.0,1,0,Yes,Private,Rural,136.2,23.8,Unknown,1,middle_aged,high,normal,6128.999999999999,0
+Female,65.0,0,0,Yes,Private,Rural,185.28,32.0,smokes,0,senior,high,obese,12043.2,0
+Female,19.0,0,0,No,Private,Rural,72.52,32.0,Unknown,0,young_adult,normal,obese,1377.8799999999999,0
+Female,13.0,0,0,No,Never_worked,Urban,70.93,22.9,never smoked,0,child,normal,normal,922.0900000000001,0
+Male,27.0,0,0,No,Private,Urban,72.61,38.5,never smoked,0,young_adult,normal,obese,1960.47,0
+Female,4.0,0,0,No,children,Urban,71.25,18.8,Unknown,0,child,normal,normal,285.0,0
+Female,24.0,0,0,No,Private,Urban,85.07,22.5,Unknown,0,young_adult,normal,normal,2041.6799999999998,0
+Female,46.0,0,0,Yes,Private,Rural,124.92,28.8,Unknown,0,middle_aged,prediabetes,overweight,5746.32,0
+Male,23.0,0,0,No,Private,Urban,77.75,38.8,smokes,0,young_adult,normal,obese,1788.25,0
+Male,19.0,0,0,No,Private,Urban,123.61,25.2,Unknown,0,young_adult,prediabetes,overweight,2348.59,0
+Male,13.0,0,0,No,children,Urban,122.31,15.3,never smoked,0,child,prediabetes,underweight,1590.03,0
+Female,68.0,0,0,No,Govt_job,Urban,121.66,29.1,smokes,0,senior,prediabetes,overweight,8272.88,0
+Female,43.0,0,0,Yes,Private,Rural,102.5,50.2,never smoked,0,middle_aged,prediabetes,obese,4407.5,0
+Female,61.0,0,0,Yes,Private,Urban,98.35,26.6,never smoked,0,senior,normal,overweight,5999.349999999999,0
+Male,53.0,0,0,No,Private,Rural,65.24,28.9,Unknown,0,middle_aged,normal,overweight,3457.72,0
+Female,20.0,0,0,No,Private,Urban,98.55,21.3,never smoked,0,young_adult,normal,normal,1971.0,0
+Male,21.0,0,0,No,Private,Rural,89.29,23.4,never smoked,0,young_adult,normal,normal,1875.0900000000001,0
+Female,15.0,0,0,No,children,Urban,80.51,21.5,Unknown,0,child,normal,normal,1207.65,0
+Female,38.0,0,0,Yes,Private,Urban,69.34,43.7,never smoked,0,young_adult,normal,obese,2634.92,0
+Female,51.0,0,1,Yes,Self-employed,Urban,100.96,33.4,never smoked,1,middle_aged,prediabetes,obese,5148.96,0
+Male,2.0,0,0,No,children,Urban,94.75,18.0,Unknown,0,child,normal,underweight,189.5,0
+Female,65.0,0,0,Yes,Private,Urban,72.49,28.9,smokes,0,senior,normal,overweight,4711.849999999999,0
+Female,40.0,0,0,Yes,Private,Urban,75.87,30.3,never smoked,0,middle_aged,normal,obese,3034.8,0
+Male,56.0,0,0,Yes,Private,Rural,82.44,34.5,never smoked,0,middle_aged,normal,obese,4616.639999999999,0
+Female,40.0,0,0,No,Govt_job,Rural,70.56,32.3,never smoked,0,middle_aged,normal,obese,2822.4,0
+Female,26.0,0,0,No,Private,Rural,154.08,20.2,formerly smoked,0,young_adult,high,normal,4006.0800000000004,0
+Male,54.0,0,0,Yes,Private,Rural,106.53,30.4,formerly smoked,0,middle_aged,prediabetes,obese,5752.62,0
+Female,8.0,0,0,No,children,Rural,98.9,18.8,Unknown,0,child,normal,normal,791.2,0
+Female,73.0,1,0,Yes,Private,Rural,190.14,36.5,never smoked,1,senior,high,obese,13880.22,1
+Male,56.0,0,0,Yes,Private,Urban,84.3,22.1,Unknown,0,middle_aged,normal,normal,4720.8,0
+Female,79.0,0,0,Yes,Private,Urban,97.73,21.5,smokes,0,senior,normal,normal,7720.67,1
+Female,80.0,0,1,Yes,Self-employed,Rural,66.72,21.7,formerly smoked,1,senior,normal,normal,5337.6,1
+Female,77.0,0,1,Yes,Private,Rural,231.56,36.9,never smoked,1,senior,very_high,obese,17830.12,1
+Male,30.0,0,0,No,Private,Rural,61.87,23.9,Unknown,0,young_adult,normal,normal,1856.1,0
+Male,39.0,0,0,Yes,Private,Urban,217.75,39.5,never smoked,0,young_adult,very_high,obese,8492.25,0
+Female,42.0,0,0,Yes,Private,Rural,108.96,27.5,never smoked,0,middle_aged,prediabetes,overweight,4576.32,0
+Female,2.0,0,0,No,children,Rural,126.12,24.8,Unknown,0,child,high,normal,252.24,0
+Female,51.0,0,0,Yes,Govt_job,Urban,95.33,27.9,never smoked,0,middle_aged,normal,overweight,4861.83,0
+Male,80.0,0,1,Yes,Govt_job,Rural,181.23,32.2,formerly smoked,1,senior,high,obese,14498.4,0
+Female,43.0,0,0,Yes,Self-employed,Urban,98.09,17.3,never smoked,0,middle_aged,normal,underweight,4217.87,0
+Female,76.0,0,0,Yes,Govt_job,Urban,96.29,25.4,smokes,0,senior,normal,overweight,7318.040000000001,0
+Female,48.0,0,0,Yes,Self-employed,Urban,212.19,46.9,never smoked,0,middle_aged,very_high,obese,10185.119999999999,0
+Male,2.0,0,0,No,children,Urban,70.93,20.3,Unknown,0,child,normal,normal,141.86,0
+Male,41.0,0,0,No,Private,Rural,70.15,28.1,formerly smoked,0,middle_aged,normal,overweight,2876.15,0
+Male,81.0,0,0,Yes,Private,Rural,92.96,22.2,never smoked,0,senior,normal,normal,7529.759999999999,0
+Female,35.0,0,0,Yes,Govt_job,Rural,56.12,24.2,smokes,0,young_adult,normal,normal,1964.1999999999998,0
+Female,51.0,0,0,Yes,Private,Rural,93.67,19.2,never smoked,0,middle_aged,normal,normal,4777.17,0
+Male,40.0,1,0,Yes,Self-employed,Urban,93.2,24.8,smokes,1,middle_aged,normal,normal,3728.0,0
+Female,56.0,0,0,Yes,Govt_job,Urban,112.62,24.8,never smoked,0,middle_aged,prediabetes,normal,6306.72,0
+Male,76.0,1,0,Yes,Self-employed,Rural,69.61,35.3,never smoked,1,senior,normal,obese,5290.36,0
+Male,25.0,0,0,Yes,Private,Rural,66.51,29.2,Unknown,0,young_adult,normal,overweight,1662.7500000000002,0
+Male,55.0,0,0,Yes,Self-employed,Urban,76.47,30.6,Unknown,0,middle_aged,normal,obese,4205.85,0
+Male,60.0,0,0,Yes,Govt_job,Rural,200.25,33.1,never smoked,0,senior,very_high,obese,12015.0,0
+Male,41.0,0,0,No,Self-employed,Rural,60.73,28.0,never smoked,0,middle_aged,normal,overweight,2489.93,0
+Female,46.0,0,0,Yes,Private,Rural,109.22,20.1,never smoked,0,middle_aged,prediabetes,normal,5024.12,0
+Female,13.0,0,0,No,children,Rural,77.55,21.3,Unknown,0,child,normal,normal,1008.15,0
+Female,51.0,0,0,Yes,Govt_job,Rural,92.95,23.9,never smoked,0,middle_aged,normal,normal,4740.45,0
+Female,36.0,0,0,Yes,Govt_job,Rural,82.47,33.1,smokes,0,young_adult,normal,obese,2968.92,0
+Male,15.0,0,0,No,Private,Urban,75.77,38.0,never smoked,0,child,normal,obese,1136.55,0
+Female,66.0,0,0,Yes,Self-employed,Urban,142.12,28.3,never smoked,0,senior,high,overweight,9379.92,0
+Female,56.0,0,0,Yes,Self-employed,Rural,110.92,25.9,Unknown,0,middle_aged,prediabetes,overweight,6211.52,0
+Male,2.0,0,0,No,children,Rural,93.74,18.4,Unknown,0,child,normal,underweight,187.48,0
+Male,71.0,0,0,Yes,Private,Urban,102.87,27.2,formerly smoked,0,senior,prediabetes,overweight,7303.77,1
+Male,5.0,0,0,No,children,Urban,84.5,15.8,Unknown,0,child,normal,underweight,422.5,0
+Male,7.0,0,0,No,Self-employed,Rural,64.06,18.9,Unknown,0,child,normal,normal,448.42,0
+Female,13.0,0,0,No,children,Urban,94.12,20.1,never smoked,0,child,normal,normal,1223.56,0
+Female,10.0,0,0,No,children,Rural,84.86,28.6,never smoked,0,child,normal,overweight,848.6,0
+Male,23.0,0,0,No,Private,Urban,86.7,24.6,Unknown,0,young_adult,normal,normal,1994.1000000000001,0
+Male,14.0,0,0,No,Private,Rural,84.41,33.9,never smoked,0,child,normal,obese,1181.74,0
+Female,44.0,0,0,Yes,Private,Rural,97.27,26.0,never smoked,0,middle_aged,normal,overweight,4279.88,0
+Female,53.0,0,0,Yes,Self-employed,Rural,96.88,31.4,Unknown,0,middle_aged,normal,obese,5134.639999999999,0
+Female,37.0,0,0,Yes,Self-employed,Urban,95.08,34.1,never smoked,0,young_adult,normal,obese,3517.96,0
+Male,32.0,0,0,Yes,Private,Urban,93.52,31.9,Unknown,0,young_adult,normal,obese,2992.64,0
+Female,20.0,0,0,No,Govt_job,Rural,73.0,20.8,never smoked,0,young_adult,normal,normal,1460.0,0
+Female,35.0,0,0,Yes,Private,Urban,86.97,25.7,Unknown,0,young_adult,normal,overweight,3043.95,0
+Male,31.0,0,0,Yes,Private,Rural,114.32,27.7,smokes,0,young_adult,prediabetes,overweight,3543.9199999999996,0
+Male,79.0,0,0,Yes,Private,Urban,198.79,24.9,never smoked,0,senior,high,normal,15704.41,0
+Female,72.0,0,0,Yes,Self-employed,Urban,103.78,32.7,formerly smoked,0,senior,prediabetes,obese,7472.16,0
+Female,60.0,0,0,Yes,Private,Rural,99.0,26.1,never smoked,0,senior,normal,overweight,5940.0,0
+Female,33.0,0,0,Yes,Self-employed,Rural,112.94,43.0,never smoked,0,young_adult,prediabetes,obese,3727.02,0
+Female,16.0,0,0,No,Private,Rural,92.77,24.9,Unknown,0,child,normal,normal,1484.32,0
+Female,78.0,1,0,No,Private,Urban,130.54,20.1,never smoked,1,senior,high,normal,10182.119999999999,1
+Female,35.0,0,0,Yes,Self-employed,Urban,70.87,22.1,formerly smoked,0,young_adult,normal,normal,2480.4500000000003,0
+Male,62.0,0,0,Yes,Private,Urban,81.64,38.2,never smoked,0,senior,normal,obese,5061.68,0
+Female,13.0,0,0,No,Private,Rural,60.69,24.0,smokes,0,child,normal,normal,788.97,0
+Female,42.0,0,0,No,Private,Urban,80.24,28.9,never smoked,0,middle_aged,normal,overweight,3370.08,0
+Male,55.0,0,0,Yes,Self-employed,Urban,93.67,29.3,Unknown,0,middle_aged,normal,overweight,5151.85,0
+Male,74.0,0,0,Yes,Private,Urban,98.55,25.6,Unknown,0,senior,normal,overweight,7292.7,1
+Female,39.0,0,0,Yes,Private,Rural,83.51,26.4,never smoked,0,young_adult,normal,overweight,3256.8900000000003,0
+Female,13.0,0,0,No,children,Rural,103.08,18.6,Unknown,0,child,prediabetes,normal,1340.04,0
+Female,35.0,0,0,Yes,Private,Urban,65.48,50.5,never smoked,0,young_adult,normal,obese,2291.8,0
+Male,54.0,0,0,Yes,Private,Urban,86.26,35.1,formerly smoked,0,middle_aged,normal,obese,4658.04,0
+Female,60.0,0,0,Yes,Govt_job,Rural,111.79,23.6,smokes,0,senior,prediabetes,normal,6707.400000000001,0
+Male,57.0,0,0,Yes,Private,Rural,76.28,31.4,formerly smoked,0,middle_aged,normal,obese,4347.96,0
+Female,27.0,0,0,Yes,Private,Urban,70.56,28.6,smokes,0,young_adult,normal,overweight,1905.1200000000001,0
+Female,1.08,0,0,No,children,Urban,109.33,18.2,Unknown,0,child,prediabetes,underweight,118.0764,0
+Male,8.0,0,0,No,children,Urban,105.63,19.2,Unknown,0,child,prediabetes,normal,845.04,0
+Male,49.0,0,0,No,Private,Urban,95.79,24.0,Unknown,0,middle_aged,normal,normal,4693.71,0
+Female,32.0,0,0,No,Private,Urban,74.2,23.0,smokes,0,young_adult,normal,normal,2374.4,0
+Female,51.0,1,0,Yes,Self-employed,Rural,176.34,28.4,never smoked,1,middle_aged,high,overweight,8993.34,0
+Male,43.0,0,0,Yes,Private,Rural,62.99,27.0,formerly smoked,0,middle_aged,normal,overweight,2708.57,0
+Male,37.0,0,0,Yes,Private,Urban,120.07,33.9,smokes,0,young_adult,prediabetes,obese,4442.59,0
+Female,27.0,0,0,Yes,Private,Urban,95.12,27.0,never smoked,0,young_adult,normal,overweight,2568.2400000000002,0
+Male,62.0,0,0,Yes,Private,Rural,60.39,26.9,Unknown,0,senior,normal,overweight,3744.18,0
+Male,37.0,0,0,Yes,Govt_job,Rural,74.29,36.1,never smoked,0,young_adult,normal,obese,2748.73,0
+Female,11.0,0,0,No,children,Rural,93.51,20.8,Unknown,0,child,normal,normal,1028.6100000000001,0
+Female,58.0,1,0,Yes,Private,Urban,194.53,39.5,never smoked,1,middle_aged,high,obese,11282.74,0
+Male,51.0,0,1,Yes,Self-employed,Urban,187.47,34.2,never smoked,1,middle_aged,high,obese,9560.97,0
+Female,44.0,0,0,Yes,Private,Rural,98.3,25.0,never smoked,0,middle_aged,normal,overweight,4325.2,0
+Female,63.0,1,0,Yes,Private,Urban,105.95,23.5,smokes,1,senior,prediabetes,normal,6674.85,0
+Male,9.0,0,0,No,children,Urban,131.89,25.5,Unknown,0,child,high,overweight,1187.0099999999998,0
+Female,27.0,0,0,No,Private,Rural,55.93,20.3,smokes,0,young_adult,normal,normal,1510.11,0
+Female,38.0,0,0,Yes,Private,Rural,83.8,24.2,smokes,0,young_adult,normal,normal,3184.4,0
+Male,62.0,0,0,Yes,Private,Rural,121.27,29.7,smokes,0,senior,prediabetes,overweight,7518.74,0
+Female,82.0,1,0,Yes,Self-employed,Urban,107.21,27.0,formerly smoked,1,senior,prediabetes,overweight,8791.22,0
+Female,78.0,0,0,Yes,Private,Urban,89.42,24.1,never smoked,0,senior,normal,normal,6974.76,0
+Male,38.0,0,0,Yes,Private,Rural,79.22,34.8,smokes,0,young_adult,normal,obese,3010.36,0
+Female,67.0,0,0,Yes,Self-employed,Urban,68.61,31.9,never smoked,0,senior,normal,obese,4596.87,0
+Male,8.0,0,0,No,children,Rural,89.24,16.7,Unknown,0,child,normal,underweight,713.92,0
+Female,77.0,1,0,Yes,Self-employed,Rural,238.53,30.6,never smoked,1,senior,very_high,obese,18366.81,0
+Male,44.0,0,0,Yes,Private,Urban,83.51,31.2,never smoked,0,middle_aged,normal,obese,3674.44,0
+Male,60.0,0,0,Yes,Private,Urban,80.67,33.5,Unknown,0,senior,normal,obese,4840.2,0
+Female,47.0,0,0,Yes,Private,Urban,210.95,50.1,Unknown,0,middle_aged,very_high,obese,9914.65,0
+Male,46.0,0,0,Yes,Private,Rural,59.05,28.3,formerly smoked,0,middle_aged,normal,overweight,2716.2999999999997,0
+Male,52.0,0,0,Yes,Private,Urban,87.51,30.5,formerly smoked,0,middle_aged,normal,obese,4550.52,0
+Female,4.0,0,0,No,children,Urban,61.54,13.2,Unknown,0,child,normal,underweight,246.16,0
+Male,42.0,0,0,Yes,Govt_job,Urban,93.79,27.2,never smoked,0,middle_aged,normal,overweight,3939.1800000000003,0
+Female,63.0,0,0,Yes,Govt_job,Rural,205.35,42.2,formerly smoked,0,senior,very_high,obese,12937.05,1
+Male,30.0,0,0,No,Private,Urban,113.08,41.8,Unknown,0,young_adult,prediabetes,obese,3392.4,0
+Male,10.0,0,0,No,children,Rural,58.03,35.2,Unknown,0,child,normal,obese,580.3,0
+Female,50.0,0,0,Yes,Private,Rural,93.47,28.7,never smoked,0,middle_aged,normal,overweight,4673.5,0
+Male,76.0,1,0,Yes,Private,Rural,80.15,34.9,formerly smoked,1,senior,normal,obese,6091.400000000001,0
+Female,27.0,0,0,Yes,Private,Urban,76.74,53.9,Unknown,0,young_adult,normal,obese,2071.98,0
+Female,23.0,0,0,No,Private,Urban,126.67,28.7,smokes,0,young_adult,high,overweight,2913.41,0
+Female,39.0,0,0,Yes,Private,Urban,83.24,26.3,never smoked,0,young_adult,normal,overweight,3246.3599999999997,1
+Female,59.0,0,0,Yes,Private,Rural,237.15,27.7,never smoked,0,middle_aged,very_high,overweight,13991.85,0
+Female,1.24,0,0,No,children,Urban,84.2,19.2,Unknown,0,child,normal,normal,104.408,0
+Female,57.0,1,0,Yes,Private,Rural,235.85,40.1,never smoked,1,middle_aged,very_high,obese,13443.449999999999,0
+Female,44.0,0,0,Yes,Private,Rural,72.03,37.5,smokes,0,middle_aged,normal,obese,3169.32,0
+Female,53.0,0,0,Yes,Private,Rural,97.89,38.7,formerly smoked,0,middle_aged,normal,obese,5188.17,0
+Female,31.0,0,0,Yes,Private,Rural,80.79,28.7,Unknown,0,young_adult,normal,overweight,2504.4900000000002,0
+Female,29.0,0,0,Yes,Private,Rural,108.14,25.1,formerly smoked,0,young_adult,prediabetes,overweight,3136.06,0
+Male,78.0,0,0,Yes,Self-employed,Urban,218.46,26.8,Unknown,0,senior,very_high,overweight,17039.88,1
+Female,28.0,0,0,No,Private,Rural,75.53,34.9,never smoked,0,young_adult,normal,obese,2114.84,0
+Female,24.0,0,0,No,Private,Urban,86.35,32.7,never smoked,0,young_adult,normal,obese,2072.3999999999996,0
+Male,59.0,1,1,Yes,Govt_job,Rural,81.51,32.6,never smoked,2,middle_aged,normal,obese,4809.09,0
+Female,50.0,0,0,Yes,Govt_job,Urban,89.95,48.9,formerly smoked,0,middle_aged,normal,obese,4497.5,0
+Female,21.0,0,0,No,Private,Rural,55.12,21.8,never smoked,0,young_adult,normal,normal,1157.52,0
+Male,58.0,0,0,No,Self-employed,Rural,170.93,30.7,Unknown,0,middle_aged,high,obese,9913.94,0
+Female,78.0,0,0,Yes,Private,Urban,79.94,26.7,never smoked,0,senior,normal,overweight,6235.32,0
+Male,60.0,0,0,Yes,Private,Rural,101.34,32.8,never smoked,0,senior,prediabetes,obese,6080.400000000001,0
+Male,64.0,0,0,Yes,Self-employed,Rural,210.0,30.7,formerly smoked,0,senior,very_high,obese,13440.0,0
+Male,14.0,0,0,No,Self-employed,Urban,187.22,29.7,Unknown,0,child,high,overweight,2621.08,0
+Male,82.0,0,1,Yes,Self-employed,Urban,228.92,27.9,formerly smoked,1,senior,very_high,overweight,18771.44,0
+Male,53.0,0,0,Yes,Private,Rural,116.66,28.5,formerly smoked,0,middle_aged,prediabetes,overweight,6182.98,0
+Female,23.0,0,0,No,Private,Rural,112.3,26.6,Unknown,0,young_adult,prediabetes,overweight,2582.9,0
+Male,34.0,0,0,Yes,Private,Rural,134.61,23.4,never smoked,0,young_adult,high,normal,4576.740000000001,0
+Male,62.0,0,0,Yes,Private,Urban,72.5,22.5,formerly smoked,0,senior,normal,normal,4495.0,0
+Female,43.0,0,0,Yes,Self-employed,Rural,118.89,43.6,never smoked,0,middle_aged,prediabetes,obese,5112.27,0
+Female,33.0,0,0,Yes,Private,Urban,84.48,44.5,never smoked,0,young_adult,normal,obese,2787.84,0
+Female,21.0,0,0,Yes,Private,Rural,149.9,23.4,Unknown,0,young_adult,high,normal,3147.9,0
+Female,58.0,0,0,Yes,Govt_job,Rural,69.12,28.3,Unknown,0,middle_aged,normal,overweight,4008.96,0
+Female,60.0,0,0,Yes,Private,Urban,85.13,24.6,Unknown,0,senior,normal,normal,5107.799999999999,0
+Male,15.0,0,0,No,Self-employed,Urban,68.4,23.0,never smoked,0,child,normal,normal,1026.0,0
+Female,23.0,0,0,No,Private,Urban,86.11,22.3,never smoked,0,young_adult,normal,normal,1980.53,0
+Male,64.0,1,0,Yes,Private,Rural,228.42,42.3,formerly smoked,1,senior,very_high,obese,14618.88,0
+Female,14.0,0,0,No,children,Rural,57.93,30.9,Unknown,0,child,normal,obese,811.02,1
+Female,52.0,0,0,Yes,Govt_job,Urban,80.88,23.8,smokes,0,middle_aged,normal,normal,4205.76,0
+Female,42.0,0,0,Yes,Self-employed,Urban,98.76,26.4,smokes,0,middle_aged,normal,overweight,4147.92,0
+Female,36.0,0,0,No,Private,Urban,216.96,34.5,Unknown,0,young_adult,very_high,obese,7810.56,0
+Female,36.0,0,0,Yes,Private,Rural,100.33,23.2,never smoked,0,young_adult,prediabetes,normal,3611.88,0
+Female,40.0,0,0,Yes,Private,Urban,72.12,38.0,never smoked,0,middle_aged,normal,obese,2884.8,0
+Female,33.0,0,0,No,Private,Urban,83.16,20.2,Unknown,0,young_adult,normal,normal,2744.2799999999997,0
+Female,78.0,0,0,Yes,Self-employed,Urban,56.95,26.0,Unknown,0,senior,normal,overweight,4442.1,0
+Male,6.0,0,0,No,children,Urban,55.61,19.6,Unknown,0,child,normal,normal,333.65999999999997,0
+Female,61.0,0,0,Yes,Private,Urban,74.82,30.6,never smoked,0,senior,normal,obese,4564.0199999999995,0
+Female,25.0,0,0,No,Private,Urban,78.59,37.2,never smoked,0,young_adult,normal,obese,1964.75,0
+Male,2.0,0,0,No,children,Rural,111.32,18.2,Unknown,0,child,prediabetes,underweight,222.64,0
+Female,45.0,0,0,Yes,Private,Urban,106.83,32.1,formerly smoked,0,middle_aged,prediabetes,obese,4807.35,0
+Male,52.0,1,0,Yes,Govt_job,Urban,235.06,39.9,formerly smoked,1,middle_aged,very_high,obese,12223.12,0
+Male,55.0,0,0,Yes,Self-employed,Urban,69.97,25.8,formerly smoked,0,middle_aged,normal,overweight,3848.35,0
+Female,54.0,0,0,Yes,Private,Urban,75.16,38.0,never smoked,0,middle_aged,normal,obese,4058.64,0
+Male,21.0,0,0,No,Private,Urban,82.71,20.1,formerly smoked,0,young_adult,normal,normal,1736.9099999999999,0
+Female,33.0,0,0,Yes,Private,Urban,84.48,23.2,formerly smoked,0,young_adult,normal,normal,2787.84,0
+Female,0.48,0,0,No,children,Rural,94.06,14.8,Unknown,0,child,normal,underweight,45.1488,0
+Female,17.0,0,0,No,Private,Urban,87.72,25.9,smokes,0,child,normal,overweight,1491.24,0
+Male,53.0,0,0,Yes,Private,Urban,86.25,29.3,never smoked,0,middle_aged,normal,overweight,4571.25,0
+Female,26.0,0,0,No,Govt_job,Urban,59.67,24.5,smokes,0,young_adult,normal,normal,1551.42,0
+Male,24.0,0,0,No,Private,Urban,97.47,24.2,formerly smoked,0,young_adult,normal,normal,2339.2799999999997,0
+Male,16.0,0,0,No,children,Urban,135.82,35.1,never smoked,0,child,high,obese,2173.12,0
+Male,46.0,0,0,Yes,Private,Urban,59.74,29.5,smokes,0,middle_aged,normal,overweight,2748.04,0
+Female,35.0,0,0,Yes,Private,Rural,74.55,22.4,never smoked,0,young_adult,normal,normal,2609.25,0
+Male,59.0,0,0,Yes,Govt_job,Rural,231.95,33.2,never smoked,0,middle_aged,very_high,obese,13685.05,0
+Male,75.0,0,0,Yes,Private,Rural,97.22,28.4,never smoked,0,senior,normal,overweight,7291.5,0
+Female,50.0,0,0,No,Private,Urban,85.77,21.1,never smoked,0,middle_aged,normal,normal,4288.5,0
+Male,62.0,0,0,Yes,Private,Rural,115.13,30.0,smokes,0,senior,prediabetes,obese,7138.0599999999995,0
+Female,23.0,0,0,No,Private,Urban,100.54,22.1,smokes,0,young_adult,prediabetes,normal,2312.42,0
+Female,65.0,0,0,Yes,Private,Rural,205.78,41.7,never smoked,0,senior,very_high,obese,13375.7,0
+Female,55.0,0,1,Yes,Private,Urban,199.38,39.0,Unknown,1,middle_aged,high,obese,10965.9,0
+Female,55.0,0,0,Yes,Govt_job,Urban,198.36,29.1,smokes,0,middle_aged,high,overweight,10909.800000000001,0
+Female,24.0,0,0,No,Private,Urban,73.49,23.5,never smoked,0,young_adult,normal,normal,1763.7599999999998,0
+Male,7.0,0,0,No,children,Urban,86.6,17.1,Unknown,0,child,normal,underweight,606.1999999999999,0
+Male,5.0,0,0,No,children,Rural,67.28,17.7,Unknown,0,child,normal,underweight,336.4,0
+Male,48.0,0,0,Yes,Private,Rural,113.84,21.9,never smoked,0,middle_aged,prediabetes,normal,5464.32,0
+Male,27.0,0,0,No,Private,Urban,119.67,36.9,Unknown,0,young_adult,prediabetes,obese,3231.09,0
+Male,5.0,0,0,No,children,Rural,104.55,16.3,Unknown,0,child,prediabetes,underweight,522.75,0
+Male,53.0,1,0,Yes,Self-employed,Urban,78.68,29.5,never smoked,1,middle_aged,normal,overweight,4170.04,0
+Female,30.0,0,0,Yes,Private,Urban,88.56,45.3,never smoked,0,young_adult,normal,obese,2656.8,0
+Male,65.0,1,0,Yes,Private,Urban,112.09,29.5,never smoked,1,senior,prediabetes,overweight,7285.85,0
+Female,78.0,0,0,Yes,Private,Rural,95.37,17.3,Unknown,0,senior,normal,underweight,7438.860000000001,0
+Female,65.0,0,0,Yes,Govt_job,Rural,84.66,22.4,never smoked,0,senior,normal,normal,5502.9,0
+Male,62.0,0,0,Yes,Govt_job,Rural,66.2,30.0,Unknown,0,senior,normal,obese,4104.400000000001,0
+Male,28.0,0,0,No,Private,Urban,256.74,23.4,formerly smoked,0,young_adult,very_high,normal,7188.72,0
+Male,20.0,0,0,No,Private,Rural,87.08,27.1,never smoked,0,young_adult,normal,overweight,1741.6,0
+Female,27.0,0,0,Yes,Private,Urban,139.2,36.2,never smoked,0,young_adult,high,obese,3758.3999999999996,0
+Male,19.0,0,0,No,Private,Urban,103.92,24.1,Unknown,0,young_adult,prediabetes,normal,1974.48,0
+Male,39.0,0,0,Yes,Private,Urban,95.44,38.4,never smoked,0,young_adult,normal,obese,3722.16,0
+Male,5.0,0,0,No,children,Urban,70.0,18.6,Unknown,0,child,normal,normal,350.0,0
+Male,69.0,1,0,Yes,Private,Rural,73.29,29.4,never smoked,1,senior,normal,overweight,5057.01,0
+Male,8.0,0,0,No,children,Urban,107.69,20.3,Unknown,0,child,prediabetes,normal,861.52,0
+Female,27.0,0,0,No,Private,Urban,126.09,25.1,Unknown,0,young_adult,high,overweight,3404.4300000000003,0
+Male,57.0,0,0,Yes,Govt_job,Rural,76.62,28.2,never smoked,0,middle_aged,normal,overweight,4367.34,0
+Male,0.8,0,0,No,children,Rural,114.54,15.1,Unknown,0,child,prediabetes,underweight,91.632,0
+Male,47.0,0,0,Yes,Private,Rural,142.02,30.0,Unknown,0,middle_aged,high,obese,6674.9400000000005,0
+Female,55.0,0,0,No,Self-employed,Rural,67.1,31.4,never smoked,0,middle_aged,normal,obese,3690.4999999999995,0
+Female,59.0,1,0,Yes,Private,Rural,92.04,24.2,never smoked,1,middle_aged,normal,normal,5430.360000000001,0
+Female,56.0,0,0,Yes,Private,Rural,227.04,23.0,smokes,0,middle_aged,very_high,normal,12714.24,0
+Female,15.0,0,0,No,children,Rural,114.53,29.1,Unknown,0,child,prediabetes,overweight,1717.95,0
+Female,1.24,0,0,No,children,Rural,61.94,20.3,Unknown,0,child,normal,normal,76.8056,0
+Female,79.0,0,1,No,Private,Urban,205.33,31.0,smokes,1,senior,very_high,obese,16221.070000000002,1
+Female,27.0,0,0,Yes,Private,Urban,98.71,26.1,formerly smoked,0,young_adult,normal,overweight,2665.1699999999996,0
+Male,3.0,0,0,No,children,Urban,93.21,27.3,Unknown,0,child,normal,overweight,279.63,0
+Female,22.0,0,0,No,Private,Urban,135.64,19.5,never smoked,0,young_adult,high,normal,2984.08,0
+Female,37.0,0,0,Yes,Govt_job,Urban,76.98,34.7,never smoked,0,young_adult,normal,obese,2848.26,0
+Female,51.0,0,0,Yes,Private,Rural,83.3,34.0,formerly smoked,0,middle_aged,normal,obese,4248.3,0
+Male,64.0,0,0,Yes,Govt_job,Urban,239.64,34.6,formerly smoked,0,senior,very_high,obese,15336.96,0
+Female,21.0,0,0,No,Private,Rural,74.24,32.7,never smoked,0,young_adult,normal,obese,1559.04,0
+Male,49.0,0,0,No,Private,Urban,144.1,30.7,smokes,0,middle_aged,high,obese,7060.9,0
+Female,60.0,0,0,Yes,Govt_job,Urban,73.04,25.3,never smoked,0,senior,normal,overweight,4382.400000000001,0
+Female,32.0,0,0,Yes,Self-employed,Urban,110.33,24.0,smokes,0,young_adult,prediabetes,normal,3530.56,0
+Female,0.08,0,0,No,children,Urban,139.67,14.1,Unknown,0,child,high,underweight,11.173599999999999,0
+Male,47.0,0,0,No,Private,Rural,237.17,28.1,Unknown,0,middle_aged,very_high,overweight,11146.99,0
+Male,1.8,0,0,No,children,Urban,68.8,28.1,Unknown,0,child,normal,overweight,123.84,0
+Female,30.0,0,0,Yes,Private,Rural,124.37,21.4,never smoked,0,young_adult,prediabetes,normal,3731.1000000000004,0
+Female,14.0,0,0,No,Private,Rural,118.81,24.7,Unknown,0,child,prediabetes,normal,1663.3400000000001,0
+Male,24.0,0,0,No,Private,Urban,72.29,22.2,Unknown,0,young_adult,normal,normal,1734.96,0
+Female,18.0,0,0,No,Govt_job,Rural,112.33,23.2,formerly smoked,0,young_adult,prediabetes,normal,2021.94,0
+Male,29.0,0,0,No,Private,Rural,94.69,28.4,smokes,0,young_adult,normal,overweight,2746.0099999999998,0
+Female,57.0,0,0,Yes,Private,Rural,77.93,21.7,never smoked,0,middle_aged,normal,normal,4442.01,0
+Male,68.0,0,0,Yes,Private,Rural,233.94,42.4,never smoked,0,senior,very_high,obese,15907.92,1
+Female,79.0,0,0,Yes,Govt_job,Urban,77.08,35.0,Unknown,0,senior,normal,obese,6089.32,0
+Female,42.0,0,0,Yes,Govt_job,Urban,83.7,20.6,never smoked,0,middle_aged,normal,normal,3515.4,0
+Female,65.0,0,0,Yes,Govt_job,Urban,84.47,52.7,smokes,0,senior,normal,obese,5490.55,0
+Female,70.0,0,0,Yes,Private,Urban,90.49,28.9,formerly smoked,0,senior,normal,overweight,6334.299999999999,0
+Male,71.0,1,0,Yes,Govt_job,Urban,153.08,21.5,Unknown,1,senior,high,normal,10868.68,0
+Male,78.0,0,0,Yes,Self-employed,Urban,201.58,30.6,Unknown,0,senior,very_high,obese,15723.240000000002,0
+Male,58.0,0,0,Yes,Private,Urban,69.24,27.6,never smoked,0,middle_aged,normal,overweight,4015.9199999999996,0
+Male,44.0,0,0,Yes,Private,Rural,60.32,25.0,never smoked,0,middle_aged,normal,overweight,2654.08,0
+Female,33.0,0,0,Yes,Govt_job,Rural,73.54,36.6,smokes,0,young_adult,normal,obese,2426.82,0
+Male,60.0,1,0,Yes,Private,Urban,197.09,34.3,Unknown,1,senior,high,obese,11825.4,0
+Female,17.0,0,0,No,Private,Urban,87.52,39.2,never smoked,0,child,normal,obese,1487.84,0
+Male,36.0,0,0,Yes,Private,Urban,56.42,29.6,never smoked,0,young_adult,normal,overweight,2031.1200000000001,0
+Female,45.0,0,0,Yes,Private,Rural,112.55,32.1,never smoked,0,middle_aged,prediabetes,obese,5064.75,0
+Male,13.0,0,0,No,children,Urban,58.86,16.9,never smoked,0,child,normal,underweight,765.18,0
+Female,61.0,0,0,Yes,Private,Urban,108.18,19.1,never smoked,0,senior,prediabetes,normal,6598.9800000000005,0
+Female,45.0,0,0,Yes,Private,Urban,108.03,37.3,never smoked,0,middle_aged,prediabetes,obese,4861.35,0
+Female,26.0,0,0,No,Private,Urban,100.31,38.6,never smoked,0,young_adult,prediabetes,obese,2608.06,0
+Female,42.0,0,1,Yes,Govt_job,Urban,226.93,34.2,smokes,1,middle_aged,very_high,obese,9531.06,0
+Female,14.0,0,0,No,children,Urban,91.85,27.8,never smoked,0,child,normal,overweight,1285.8999999999999,0
+Male,55.0,1,1,Yes,Private,Rural,64.92,32.1,smokes,2,middle_aged,normal,obese,3570.6,0
+Female,31.0,0,0,Yes,Private,Urban,90.0,38.6,never smoked,0,young_adult,normal,obese,2790.0,0
+Female,58.0,0,0,Yes,Private,Rural,196.5,37.7,never smoked,0,middle_aged,high,obese,11397.0,0
+Female,23.0,0,0,No,Private,Rural,165.36,21.9,smokes,0,young_adult,high,normal,3803.28,0
+Female,64.0,1,0,Yes,Private,Rural,99.4,29.1,never smoked,1,senior,normal,overweight,6361.6,0
+Male,50.0,0,0,Yes,Private,Urban,57.93,27.6,Unknown,0,middle_aged,normal,overweight,2896.5,0
+Male,0.64,0,0,No,children,Urban,60.4,17.3,Unknown,0,child,normal,underweight,38.656,0
+Female,36.0,0,0,Yes,Private,Rural,146.61,39.6,never smoked,0,young_adult,high,obese,5277.960000000001,0
+Female,44.0,0,0,No,Private,Rural,65.3,22.1,smokes,0,middle_aged,normal,normal,2873.2,0
+Male,5.0,0,0,No,children,Rural,84.3,16.0,Unknown,0,child,normal,underweight,421.5,0
+Female,48.0,0,0,Yes,Govt_job,Rural,75.91,27.8,Unknown,0,middle_aged,normal,overweight,3643.68,0
+Male,63.0,0,0,Yes,Private,Urban,105.52,37.9,formerly smoked,0,senior,prediabetes,obese,6647.759999999999,0
+Female,45.0,0,0,Yes,Private,Urban,72.65,25.6,Unknown,0,middle_aged,normal,overweight,3269.2500000000005,0
+Female,32.0,0,0,Yes,Private,Urban,91.34,25.5,formerly smoked,0,young_adult,normal,overweight,2922.88,0
+Male,31.0,0,0,Yes,Self-employed,Rural,61.1,26.5,never smoked,0,young_adult,normal,overweight,1894.1000000000001,0
+Male,27.0,0,0,No,Private,Rural,69.7,27.3,never smoked,0,young_adult,normal,overweight,1881.9,0
+Male,1.0,0,0,No,children,Rural,89.3,21.4,Unknown,0,child,normal,normal,89.3,0
+Male,27.0,0,0,Yes,Private,Rural,102.64,26.4,smokes,0,young_adult,prediabetes,overweight,2771.28,0
+Male,56.0,0,0,Yes,Private,Urban,197.1,43.6,formerly smoked,0,middle_aged,high,obese,11037.6,0
+Male,5.0,0,0,No,children,Rural,163.7,18.4,Unknown,0,child,high,underweight,818.5,0
+Female,51.0,0,0,Yes,Govt_job,Urban,90.67,37.8,Unknown,0,middle_aged,normal,obese,4624.17,0
+Female,31.0,0,0,Yes,Private,Urban,56.48,26.2,formerly smoked,0,young_adult,normal,overweight,1750.8799999999999,0
+Female,74.0,0,0,Yes,Private,Urban,87.11,24.8,never smoked,0,senior,normal,normal,6446.14,0
+Male,41.0,0,0,Yes,Private,Rural,119.32,30.6,Unknown,0,middle_aged,prediabetes,obese,4892.12,0
+Female,80.0,1,0,Yes,Self-employed,Urban,218.0,33.5,Unknown,1,senior,very_high,obese,17440.0,0
+Female,24.0,0,0,No,Self-employed,Urban,79.42,21.4,never smoked,0,young_adult,normal,normal,1906.08,0
+Female,41.0,0,0,Yes,Private,Urban,80.72,34.1,smokes,0,middle_aged,normal,obese,3309.52,0
+Female,31.0,0,0,Yes,Private,Rural,69.26,21.8,formerly smoked,0,young_adult,normal,normal,2147.06,0
+Male,10.0,0,0,No,children,Rural,69.2,23.5,formerly smoked,0,child,normal,normal,692.0,0
+Female,58.0,0,0,No,Private,Urban,83.93,25.6,formerly smoked,0,middle_aged,normal,overweight,4867.9400000000005,0
+Male,42.0,0,0,Yes,Private,Rural,83.41,25.4,Unknown,0,middle_aged,normal,overweight,3503.22,1
+Male,16.0,0,0,No,Private,Rural,90.39,26.5,never smoked,0,child,normal,overweight,1446.24,0
+Male,78.0,0,1,Yes,Private,Urban,145.03,26.8,formerly smoked,1,senior,high,overweight,11312.34,0
+Female,32.0,0,0,No,Private,Rural,199.18,27.9,never smoked,0,young_adult,high,overweight,6373.76,0
+Male,14.0,0,0,No,children,Rural,149.42,20.6,Unknown,0,child,high,normal,2091.8799999999997,0
+Female,66.0,0,0,Yes,Self-employed,Rural,212.92,21.4,never smoked,0,senior,very_high,normal,14052.72,0
+Female,63.0,0,0,Yes,Self-employed,Urban,65.71,29.2,smokes,0,senior,normal,overweight,4139.73,0
+Male,13.0,0,0,No,Private,Urban,92.14,23.2,never smoked,0,child,normal,normal,1197.82,0
+Female,44.0,0,0,Yes,Govt_job,Urban,67.06,35.5,never smoked,0,middle_aged,normal,obese,2950.6400000000003,0
+Male,15.0,0,0,No,Private,Urban,77.55,24.8,Unknown,0,child,normal,normal,1163.25,0
+Female,8.0,0,0,No,children,Urban,96.62,16.4,Unknown,0,child,normal,underweight,772.96,0
+Female,18.0,0,0,No,Private,Urban,123.66,22.2,never smoked,0,young_adult,prediabetes,normal,2225.88,0
+Male,23.0,0,0,No,Private,Rural,82.39,31.8,Unknown,0,young_adult,normal,obese,1894.97,0
+Male,33.0,0,0,Yes,Private,Urban,98.74,44.4,never smoked,0,young_adult,normal,obese,3258.4199999999996,0
+Male,80.0,1,0,Yes,Private,Urban,240.09,27.0,never smoked,1,senior,very_high,overweight,19207.2,1
+Female,1.16,0,0,No,children,Urban,60.98,17.2,Unknown,0,child,normal,underweight,70.73679999999999,0
+Female,66.0,1,0,Yes,Govt_job,Urban,205.01,52.7,formerly smoked,1,senior,very_high,obese,13530.66,0
+Male,14.0,0,0,No,Private,Rural,164.7,26.3,Unknown,0,child,high,overweight,2305.7999999999997,0
+Male,42.0,0,0,Yes,Private,Urban,78.49,31.8,smokes,0,middle_aged,normal,obese,3296.58,0
+Male,63.0,0,0,Yes,Private,Rural,196.81,35.9,never smoked,0,senior,high,obese,12399.03,0
+Male,73.0,1,0,Yes,Private,Urban,88.34,27.5,never smoked,1,senior,normal,overweight,6448.820000000001,0
+Female,58.0,0,0,Yes,Private,Rural,127.32,33.1,smokes,0,middle_aged,high,obese,7384.5599999999995,0
+Male,78.0,0,0,Yes,Self-employed,Urban,133.19,23.6,formerly smoked,0,senior,high,normal,10388.82,1
+Male,34.0,0,0,No,Self-employed,Rural,81.54,31.8,formerly smoked,0,young_adult,normal,obese,2772.36,0
+Female,26.0,0,0,Yes,Govt_job,Urban,84.69,25.0,never smoked,0,young_adult,normal,overweight,2201.94,0
+Female,40.0,0,0,Yes,Govt_job,Urban,122.74,23.3,Unknown,0,middle_aged,prediabetes,normal,4909.599999999999,0
+Female,53.0,0,0,Yes,Private,Rural,68.76,35.6,formerly smoked,0,middle_aged,normal,obese,3644.28,0
+Male,65.0,0,0,Yes,Private,Urban,59.87,28.5,smokes,0,senior,normal,overweight,3891.5499999999997,0
+Female,19.0,0,0,No,Private,Rural,66.7,24.7,never smoked,0,young_adult,normal,normal,1267.3,0
+Male,35.0,0,0,Yes,Private,Rural,145.18,32.6,smokes,0,young_adult,high,obese,5081.3,0
+Female,45.0,0,0,Yes,Private,Rural,218.1,55.0,smokes,0,middle_aged,very_high,obese,9814.5,0
+Female,54.0,0,0,Yes,Self-employed,Urban,56.75,26.9,never smoked,0,middle_aged,normal,overweight,3064.5,0
+Female,35.0,0,0,Yes,Private,Rural,104.4,24.4,never smoked,0,young_adult,prediabetes,normal,3654.0,0
+Male,52.0,0,0,Yes,Private,Urban,97.37,26.5,smokes,0,middle_aged,normal,overweight,5063.24,0
+Male,65.0,0,0,Yes,Private,Urban,58.87,36.6,never smoked,0,senior,normal,obese,3826.5499999999997,0
+Male,43.0,0,0,Yes,Self-employed,Rural,99.15,30.5,formerly smoked,0,middle_aged,normal,obese,4263.45,0
+Female,51.0,0,0,Yes,Private,Urban,107.72,60.0,Unknown,0,middle_aged,prediabetes,obese,5493.72,0
+Female,78.0,1,0,Yes,Private,Rural,91.63,33.5,smokes,1,senior,normal,obese,7147.139999999999,0
+Female,53.0,0,0,Yes,Private,Urban,207.71,32.4,Unknown,0,middle_aged,very_high,obese,11008.630000000001,0
+Female,23.0,0,0,No,Private,Rural,58.01,35.3,never smoked,0,young_adult,normal,obese,1334.23,0
+Male,49.0,0,0,Yes,Govt_job,Urban,72.2,30.3,formerly smoked,0,middle_aged,normal,obese,3537.8,0
+Male,71.0,0,0,No,Private,Urban,86.96,32.6,never smoked,0,senior,normal,obese,6174.16,0
+Male,51.0,0,0,Yes,Private,Rural,112.79,27.2,never smoked,0,middle_aged,prediabetes,overweight,5752.29,0
+Male,70.0,0,0,Yes,Self-employed,Rural,193.88,24.3,Unknown,0,senior,high,normal,13571.6,0
+Female,40.0,0,0,Yes,Self-employed,Urban,106.76,24.1,formerly smoked,0,middle_aged,prediabetes,normal,4270.400000000001,0
+Male,37.0,0,0,Yes,Govt_job,Urban,82.09,35.7,smokes,0,young_adult,normal,obese,3037.33,0
+Female,66.0,0,0,Yes,Private,Rural,87.84,52.8,Unknown,0,senior,normal,obese,5797.4400000000005,0
+Female,69.0,0,0,Yes,Self-employed,Urban,113.1,22.7,never smoked,0,senior,prediabetes,normal,7803.9,0
+Male,57.0,0,0,No,Private,Urban,107.74,28.4,Unknown,0,middle_aged,prediabetes,overweight,6141.179999999999,0
+Female,17.0,0,0,No,Never_worked,Rural,88.57,31.1,never smoked,0,child,normal,obese,1505.6899999999998,0
+Male,30.0,0,0,Yes,Private,Urban,79.55,33.7,never smoked,0,young_adult,normal,obese,2386.5,0
+Female,71.0,1,0,Yes,Govt_job,Urban,219.8,34.2,formerly smoked,1,senior,very_high,obese,15605.800000000001,0
+Female,18.0,0,0,No,Private,Urban,99.01,25.5,formerly smoked,0,young_adult,normal,overweight,1782.18,0
+Female,7.0,0,0,No,children,Rural,63.98,23.0,Unknown,0,child,normal,normal,447.85999999999996,0
+Female,63.0,0,0,Yes,Private,Rural,60.22,29.2,never smoked,0,senior,normal,overweight,3793.86,0
+Male,81.0,0,0,Yes,Private,Urban,165.47,28.1,Unknown,0,senior,high,overweight,13403.07,0
+Male,30.0,0,0,Yes,Private,Urban,81.25,27.3,smokes,0,young_adult,normal,overweight,2437.5,0
+Female,20.0,0,0,No,Private,Rural,147.42,26.6,Unknown,0,young_adult,high,overweight,2948.3999999999996,0
+Female,17.0,0,0,No,Private,Rural,70.03,23.1,smokes,0,child,normal,normal,1190.51,0
+Male,76.0,1,0,Yes,Private,Rural,225.6,29.0,never smoked,1,senior,very_high,overweight,17145.6,0
+Female,32.0,0,0,Yes,Private,Urban,85.18,22.2,smokes,0,young_adult,normal,normal,2725.76,0
+Female,1.24,0,0,No,children,Urban,62.4,22.1,Unknown,0,child,normal,normal,77.376,0
+Female,37.0,0,0,No,Govt_job,Rural,76.21,20.4,Unknown,0,young_adult,normal,normal,2819.77,0
+Male,50.0,0,1,No,Private,Urban,85.82,31.9,never smoked,1,middle_aged,normal,obese,4291.0,0
+Male,77.0,1,1,Yes,Self-employed,Urban,80.92,28.9,smokes,2,senior,normal,overweight,6230.84,0
+Male,49.0,0,0,Yes,Self-employed,Rural,215.81,58.1,never smoked,0,middle_aged,very_high,obese,10574.69,0
+Male,7.0,0,0,No,children,Rural,103.5,19.0,Unknown,0,child,prediabetes,normal,724.5,0
+Female,77.0,1,0,Yes,Self-employed,Urban,124.13,31.4,never smoked,1,senior,prediabetes,obese,9558.01,1
+Female,15.0,0,0,No,Private,Urban,113.57,27.5,formerly smoked,0,child,prediabetes,overweight,1703.55,0
+Female,48.0,0,0,Yes,Govt_job,Rural,255.17,38.1,formerly smoked,0,middle_aged,very_high,obese,12248.16,0
+Female,59.0,0,0,Yes,Self-employed,Urban,90.06,28.9,smokes,0,middle_aged,normal,overweight,5313.54,0
+Female,67.0,1,0,Yes,Private,Rural,85.48,28.1,smokes,1,senior,normal,overweight,5727.16,0
+Male,62.0,0,0,Yes,Private,Rural,145.46,40.1,never smoked,0,senior,high,obese,9018.52,0
+Male,38.0,0,0,Yes,Govt_job,Urban,70.53,40.9,smokes,0,young_adult,normal,obese,2680.14,0
+Female,1.24,0,0,No,children,Rural,113.96,21.5,Unknown,0,child,prediabetes,normal,141.3104,0
+Female,72.0,0,0,Yes,Self-employed,Rural,104.04,34.7,formerly smoked,0,senior,prediabetes,obese,7490.88,0
+Female,54.0,0,0,Yes,Govt_job,Urban,231.54,29.9,never smoked,0,middle_aged,very_high,overweight,12503.16,0
+Male,41.0,0,0,Yes,Private,Urban,104.34,30.3,Unknown,0,middle_aged,prediabetes,obese,4277.9400000000005,0
+Male,61.0,1,1,Yes,Private,Urban,112.24,37.4,smokes,2,senior,prediabetes,obese,6846.639999999999,1
+Male,12.0,0,0,No,children,Urban,70.07,24.5,formerly smoked,0,child,normal,normal,840.8399999999999,0
+Female,33.0,0,0,Yes,Private,Rural,80.82,40.3,never smoked,0,young_adult,normal,obese,2667.06,0
+Male,77.0,0,0,Yes,Self-employed,Urban,83.06,27.0,Unknown,0,senior,normal,overweight,6395.62,0
+Male,3.0,0,0,No,children,Rural,194.75,28.1,Unknown,0,child,high,overweight,584.25,0
+Female,57.0,1,0,Yes,Private,Urban,108.61,38.1,smokes,1,middle_aged,prediabetes,obese,6190.7699999999995,0
+Female,53.0,0,0,Yes,Govt_job,Urban,83.79,44.0,Unknown,0,middle_aged,normal,obese,4440.87,0
+Male,36.0,0,0,Yes,Private,Urban,77.26,30.9,never smoked,0,young_adult,normal,obese,2781.36,0
+Female,41.0,0,0,Yes,Self-employed,Urban,98.85,24.6,never smoked,0,middle_aged,normal,normal,4052.85,0
+Male,54.0,0,0,Yes,Private,Rural,150.27,38.2,smokes,0,middle_aged,high,obese,8114.580000000001,0
+Male,52.0,1,0,Yes,Govt_job,Rural,116.62,28.1,smokes,1,middle_aged,prediabetes,overweight,6064.24,0
+Male,61.0,0,0,Yes,Govt_job,Urban,107.33,26.4,formerly smoked,0,senior,prediabetes,overweight,6547.13,0
+Female,75.0,0,0,Yes,Govt_job,Urban,89.68,38.7,never smoked,0,senior,normal,obese,6726.000000000001,0
+Male,15.0,0,0,No,children,Rural,62.57,32.3,never smoked,0,child,normal,obese,938.55,0
+Female,50.0,0,0,Yes,Private,Urban,103.72,35.4,formerly smoked,0,middle_aged,prediabetes,obese,5186.0,0
+Female,59.0,0,0,Yes,Private,Rural,82.42,28.8,never smoked,0,middle_aged,normal,overweight,4862.78,0
+Female,78.0,0,0,Yes,Private,Urban,78.29,30.1,formerly smoked,0,senior,normal,obese,6106.620000000001,0
+Female,47.0,0,0,Yes,Govt_job,Urban,95.07,38.8,formerly smoked,0,middle_aged,normal,obese,4468.29,0
+Male,7.0,0,0,No,children,Urban,56.32,15.9,Unknown,0,child,normal,underweight,394.24,0
+Male,56.0,0,0,Yes,Private,Urban,78.93,31.1,Unknown,0,middle_aged,normal,obese,4420.08,0
+Female,45.0,0,0,Yes,Private,Urban,90.35,22.3,never smoked,0,middle_aged,normal,normal,4065.7499999999995,0
+Male,61.0,0,0,Yes,Self-employed,Rural,152.84,28.6,Unknown,0,senior,high,overweight,9323.24,0
+Female,1.48,0,0,No,children,Rural,118.55,20.7,Unknown,0,child,prediabetes,normal,175.454,0
+Female,8.0,0,0,No,children,Urban,104.03,18.4,Unknown,0,child,prediabetes,underweight,832.24,0
+Female,81.0,1,0,Yes,Self-employed,Urban,174.54,26.4,never smoked,1,senior,high,overweight,14137.74,0
+Female,42.0,0,0,Yes,Govt_job,Urban,97.78,29.8,Unknown,0,middle_aged,normal,overweight,4106.76,0
+Male,55.0,0,0,Yes,Private,Urban,63.56,29.9,Unknown,0,middle_aged,normal,overweight,3495.8,0
+Female,7.0,0,0,No,children,Urban,86.75,22.3,Unknown,0,child,normal,normal,607.25,0
+Male,33.0,0,0,Yes,Self-employed,Urban,90.68,31.7,smokes,0,young_adult,normal,obese,2992.44,0
+Female,22.0,0,0,No,Private,Urban,87.4,34.8,never smoked,0,young_adult,normal,obese,1922.8000000000002,0
+Female,10.0,0,0,No,children,Urban,93.64,23.4,Unknown,0,child,normal,normal,936.4,0
+Male,31.0,0,0,Yes,Private,Urban,79.81,26.4,never smoked,0,young_adult,normal,overweight,2474.11,0
+Female,79.0,0,0,No,Self-employed,Urban,77.59,33.0,never smoked,0,senior,normal,obese,6129.610000000001,0
+Female,79.0,0,0,Yes,Private,Rural,93.05,24.2,never smoked,0,senior,normal,normal,7350.95,1
+Female,42.0,0,0,No,Private,Rural,139.77,27.7,Unknown,0,middle_aged,high,overweight,5870.34,0
+Male,81.0,0,1,No,Self-employed,Rural,95.49,29.4,Unknown,1,senior,normal,overweight,7734.69,0
+Female,34.0,0,0,Yes,Self-employed,Rural,96.26,27.6,Unknown,0,young_adult,normal,overweight,3272.84,0
+Male,67.0,0,0,Yes,Private,Rural,65.51,33.2,formerly smoked,0,senior,normal,obese,4389.17,0
+Female,61.0,0,0,Yes,Private,Urban,125.74,32.6,Unknown,0,senior,prediabetes,obese,7670.139999999999,0
+Female,77.0,0,0,Yes,Self-employed,Urban,151.23,24.9,never smoked,0,senior,high,normal,11644.71,0
+Female,45.0,0,0,Yes,Private,Urban,202.66,28.1,never smoked,0,middle_aged,very_high,overweight,9119.7,0
+Female,17.0,0,0,No,Private,Urban,127.42,22.4,Unknown,0,child,high,normal,2166.14,0
+Female,12.0,0,0,No,children,Urban,86.55,26.5,Unknown,0,child,normal,overweight,1038.6,0
+Female,40.0,0,0,Yes,Private,Urban,65.42,17.4,formerly smoked,0,middle_aged,normal,underweight,2616.8,0
+Male,41.0,0,0,Yes,Private,Rural,108.71,24.0,never smoked,0,middle_aged,prediabetes,normal,4457.11,0
+Female,53.0,1,0,Yes,Govt_job,Urban,83.73,32.5,never smoked,1,middle_aged,normal,obese,4437.6900000000005,0
+Male,8.0,0,0,No,children,Rural,104.3,18.5,Unknown,0,child,prediabetes,normal,834.4,0
+Male,57.0,1,0,Yes,Govt_job,Urban,78.92,27.7,formerly smoked,1,middle_aged,normal,overweight,4498.4400000000005,1
+Female,60.0,0,0,Yes,Self-employed,Rural,83.57,24.5,never smoked,0,senior,normal,normal,5014.2,0
+Male,30.0,0,0,Yes,Private,Urban,104.62,33.5,smokes,0,young_adult,prediabetes,obese,3138.6000000000004,0
+Male,78.0,0,0,Yes,Private,Rural,80.09,21.8,never smoked,0,senior,normal,normal,6247.02,0
+Male,33.0,0,0,Yes,Private,Rural,93.8,23.9,never smoked,0,young_adult,normal,normal,3095.4,0
+Female,53.0,0,0,No,Private,Rural,235.45,28.1,formerly smoked,0,middle_aged,very_high,overweight,12478.849999999999,0
+Male,42.0,0,0,Yes,Private,Rural,89.22,53.8,Unknown,0,middle_aged,normal,obese,3747.24,0
+Female,21.0,0,0,No,Govt_job,Urban,111.61,36.9,smokes,0,young_adult,prediabetes,obese,2343.81,0
+Female,15.0,0,0,No,Private,Urban,76.77,21.7,Unknown,0,child,normal,normal,1151.55,0
+Female,60.0,0,0,No,Private,Urban,105.48,28.4,Unknown,0,senior,prediabetes,overweight,6328.8,0
+Female,81.0,0,0,Yes,Self-employed,Rural,86.05,20.1,formerly smoked,0,senior,normal,normal,6970.05,0
+Female,49.0,1,0,Yes,Private,Rural,65.34,39.4,never smoked,1,middle_aged,normal,obese,3201.6600000000003,0
+Male,69.0,0,0,Yes,Private,Urban,65.08,27.3,formerly smoked,0,senior,normal,overweight,4490.5199999999995,0
+Male,63.0,0,1,Yes,Self-employed,Urban,116.69,34.5,formerly smoked,1,senior,prediabetes,obese,7351.47,1
+Female,17.0,0,0,No,Private,Urban,78.46,23.5,Unknown,0,child,normal,normal,1333.82,0
+Male,35.0,0,0,Yes,Private,Rural,108.08,30.6,formerly smoked,0,young_adult,prediabetes,obese,3782.7999999999997,0
+Male,50.0,1,0,No,Private,Urban,81.96,28.1,formerly smoked,1,middle_aged,normal,overweight,4098.0,0
+Female,56.0,1,0,Yes,Private,Rural,97.37,34.1,smokes,1,middle_aged,normal,obese,5452.72,0
+Female,62.0,0,0,Yes,Private,Rural,83.85,24.5,never smoked,0,senior,normal,normal,5198.7,0
+Female,69.0,1,0,Yes,Self-employed,Urban,111.81,26.1,formerly smoked,1,senior,prediabetes,overweight,7714.89,0
+Female,31.0,0,0,Yes,Self-employed,Rural,139.81,39.6,never smoked,0,young_adult,high,obese,4334.11,0
+Female,19.0,0,0,No,Private,Rural,91.69,39.5,Unknown,0,young_adult,normal,obese,1742.11,0
+Female,44.0,0,0,Yes,Private,Rural,70.58,25.1,never smoked,0,middle_aged,normal,overweight,3105.52,0
+Female,19.0,0,0,No,Private,Urban,89.3,22.1,never smoked,0,young_adult,normal,normal,1696.7,0
+Female,78.0,0,0,Yes,Govt_job,Rural,61.38,24.3,Unknown,0,senior,normal,normal,4787.64,0
+Female,25.0,0,0,No,Private,Urban,76.44,48.3,Unknown,0,young_adult,normal,obese,1911.0,0
+Male,10.0,0,0,No,children,Urban,88.69,30.4,Unknown,0,child,normal,obese,886.9,0
+Male,15.0,0,0,No,Never_worked,Rural,79.59,28.4,Unknown,0,child,normal,overweight,1193.8500000000001,0
+Female,81.0,0,0,Yes,Private,Rural,184.4,27.5,never smoked,0,senior,high,overweight,14936.4,1
+Male,13.0,0,0,No,Self-employed,Urban,74.19,31.1,formerly smoked,0,child,normal,obese,964.47,0
+Female,78.0,0,0,No,Private,Urban,67.96,26.8,Unknown,0,senior,normal,overweight,5300.879999999999,0
+Female,20.0,0,0,No,Private,Urban,115.69,29.2,never smoked,0,young_adult,prediabetes,overweight,2313.8,0
+Male,78.0,0,0,No,Self-employed,Urban,90.19,26.9,never smoked,0,senior,normal,overweight,7034.82,1
+Female,59.0,0,0,Yes,Govt_job,Urban,101.19,29.9,formerly smoked,0,middle_aged,prediabetes,overweight,5970.21,0
+Male,81.0,0,0,Yes,Private,Rural,59.93,28.9,formerly smoked,0,senior,normal,overweight,4854.33,0
+Male,23.0,0,0,No,Private,Urban,115.98,22.3,never smoked,0,young_adult,prediabetes,normal,2667.54,0
+Female,1.08,0,0,No,children,Urban,159.39,12.8,Unknown,0,child,high,underweight,172.1412,0
+Male,53.0,0,1,Yes,Govt_job,Urban,77.3,33.4,never smoked,1,middle_aged,normal,obese,4096.9,0
+Male,25.0,0,0,Yes,Private,Rural,119.96,27.7,never smoked,0,young_adult,prediabetes,overweight,2999.0,0
+Male,45.0,0,0,Yes,Private,Rural,65.42,39.7,never smoked,0,middle_aged,normal,obese,2943.9,0
+Female,53.0,0,0,Yes,Self-employed,Rural,81.76,34.3,formerly smoked,0,middle_aged,normal,obese,4333.280000000001,0
+Female,76.0,0,0,Yes,Self-employed,Urban,267.61,27.9,smokes,0,senior,very_high,overweight,20338.36,0
+Female,80.0,0,1,Yes,Self-employed,Rural,103.06,28.8,never smoked,1,senior,prediabetes,overweight,8244.8,0
+Female,75.0,0,0,Yes,Self-employed,Rural,207.62,31.8,never smoked,0,senior,very_high,obese,15571.5,0
+Female,56.0,0,0,Yes,Private,Rural,114.21,21.3,never smoked,0,middle_aged,prediabetes,normal,6395.759999999999,0
+Male,49.0,0,0,Yes,Private,Urban,58.19,29.6,smokes,0,middle_aged,normal,overweight,2851.31,0
+Female,16.0,0,0,No,Private,Rural,106.8,20.8,never smoked,0,child,prediabetes,normal,1708.8,0
+Female,79.0,0,0,Yes,Private,Urban,70.35,23.0,formerly smoked,0,senior,normal,normal,5557.65,0
+Female,69.0,1,0,Yes,Govt_job,Urban,112.2,28.1,never smoked,1,senior,prediabetes,overweight,7741.8,0
+Female,76.0,0,0,Yes,Private,Urban,183.34,39.5,formerly smoked,0,senior,high,obese,13933.84,0
+Female,38.0,0,0,Yes,Govt_job,Rural,64.27,27.3,never smoked,0,young_adult,normal,overweight,2442.2599999999998,0
+Female,54.0,0,0,Yes,Private,Rural,81.26,26.5,Unknown,0,middle_aged,normal,overweight,4388.04,0
+Female,64.0,1,0,Yes,Private,Rural,93.99,37.8,formerly smoked,1,senior,normal,obese,6015.36,0
+Female,36.0,0,0,Yes,Private,Rural,103.76,27.1,never smoked,0,young_adult,prediabetes,overweight,3735.36,0
+Male,73.0,0,0,Yes,Private,Urban,101.58,35.9,never smoked,0,senior,prediabetes,obese,7415.34,0
+Female,82.0,1,1,Yes,Govt_job,Urban,215.94,27.9,formerly smoked,2,senior,very_high,overweight,17707.079999999998,1
+Female,12.0,0,0,No,children,Rural,132.85,16.2,never smoked,0,child,high,underweight,1594.1999999999998,0
+Female,78.0,0,0,Yes,Private,Urban,106.74,33.0,formerly smoked,0,senior,prediabetes,obese,8325.72,1
+Female,80.0,1,0,Yes,Private,Rural,74.9,22.2,never smoked,1,senior,normal,normal,5992.0,1
+Female,71.0,1,0,Yes,Private,Urban,129.97,44.2,smokes,1,senior,high,obese,9227.87,0
+Female,48.0,0,0,Yes,Self-employed,Rural,132.08,31.6,smokes,0,middle_aged,high,obese,6339.84,0
+Male,58.0,0,0,No,Govt_job,Rural,95.75,38.5,smokes,0,middle_aged,normal,obese,5553.5,0
+Female,53.0,0,0,Yes,Self-employed,Urban,63.78,25.9,never smoked,0,middle_aged,normal,overweight,3380.34,0
+Male,63.0,0,0,Yes,Private,Rural,57.82,28.8,formerly smoked,0,senior,normal,overweight,3642.66,0
+Male,54.0,0,1,Yes,Govt_job,Urban,90.3,30.8,smokes,1,middle_aged,normal,obese,4876.2,0
+Male,17.0,0,0,No,Private,Rural,81.77,44.7,never smoked,0,child,normal,obese,1390.09,0
+Female,39.0,0,0,Yes,Private,Rural,83.83,30.3,never smoked,0,young_adult,normal,obese,3269.37,0
+Male,52.0,0,0,Yes,Private,Urban,226.7,28.1,smokes,0,middle_aged,very_high,overweight,11788.4,0
+Female,62.0,0,0,Yes,Govt_job,Rural,73.44,23.4,Unknown,0,senior,normal,normal,4553.28,0
+Male,71.0,1,0,Yes,Self-employed,Rural,87.8,28.1,Unknown,1,senior,normal,overweight,6233.8,1
+Male,7.0,0,0,No,children,Urban,77.76,18.1,Unknown,0,child,normal,underweight,544.32,0
+Male,47.0,0,0,Yes,Govt_job,Urban,73.48,34.9,smokes,0,middle_aged,normal,obese,3453.5600000000004,0
+Female,26.0,0,0,No,Private,Urban,81.94,26.0,smokes,0,young_adult,normal,overweight,2130.44,0
+Male,78.0,0,0,Yes,Private,Rural,100.09,30.5,Unknown,0,senior,prediabetes,obese,7807.02,0
+Male,56.0,0,0,Yes,Govt_job,Rural,73.02,31.1,never smoked,0,middle_aged,normal,obese,4089.12,0
+Male,63.0,1,0,Yes,Private,Rural,60.17,23.5,smokes,1,senior,normal,normal,3790.71,0
+Female,55.0,0,0,Yes,Govt_job,Urban,71.79,43.0,formerly smoked,0,middle_aged,normal,obese,3948.4500000000003,0
+Female,51.0,0,0,Yes,Self-employed,Urban,232.89,34.0,smokes,0,middle_aged,very_high,obese,11877.39,0
+Male,34.0,0,0,Yes,Private,Rural,112.72,19.4,Unknown,0,young_adult,prediabetes,normal,3832.48,0
+Male,65.0,0,0,Yes,Self-employed,Rural,94.64,28.6,never smoked,0,senior,normal,overweight,6151.6,0
+Female,61.0,0,0,Yes,Private,Urban,87.52,23.7,Unknown,0,senior,normal,normal,5338.719999999999,0
+Female,27.0,0,0,No,Private,Urban,93.55,41.6,never smoked,0,young_adult,normal,obese,2525.85,0
+Female,13.0,0,0,No,children,Urban,76.55,29.1,Unknown,0,child,normal,overweight,995.15,0
+Female,15.0,0,0,No,children,Urban,81.11,20.2,Unknown,0,child,normal,normal,1216.65,0
+Male,13.0,0,0,No,children,Rural,137.45,18.2,Unknown,0,child,high,underweight,1786.85,0
+Male,41.0,0,0,No,Self-employed,Urban,87.44,33.5,Unknown,0,middle_aged,normal,obese,3585.04,0
+Female,57.0,0,0,Yes,Private,Urban,94.18,27.1,never smoked,0,middle_aged,normal,overweight,5368.26,0
+Male,80.0,0,0,No,Self-employed,Rural,235.54,37.4,formerly smoked,0,senior,very_high,obese,18843.2,0
+Male,60.0,0,0,Yes,Self-employed,Rural,212.02,28.1,Unknown,0,senior,very_high,overweight,12721.2,0
+Male,62.0,0,0,Yes,Private,Rural,80.72,26.0,formerly smoked,0,senior,normal,overweight,5004.64,0
+Female,36.0,0,0,No,Private,Urban,228.5,34.5,never smoked,0,young_adult,very_high,obese,8226.0,0
+Male,42.0,0,0,Yes,Govt_job,Urban,58.35,24.3,never smoked,0,middle_aged,normal,normal,2450.7000000000003,0
+Female,74.0,0,0,Yes,Self-employed,Urban,74.96,26.6,never smoked,0,senior,normal,overweight,5547.04,1
+Female,41.0,0,0,Yes,Private,Rural,107.18,22.8,never smoked,0,middle_aged,prediabetes,normal,4394.38,0
+Female,13.0,0,0,No,children,Rural,78.38,38.7,Unknown,0,child,normal,obese,1018.9399999999999,0
+Female,12.0,0,0,No,children,Rural,116.04,23.8,Unknown,0,child,prediabetes,normal,1392.48,0
+Female,30.0,0,0,Yes,Govt_job,Urban,83.91,23.9,Unknown,0,young_adult,normal,normal,2517.2999999999997,0
+Male,5.0,0,0,No,children,Urban,71.92,18.2,Unknown,0,child,normal,underweight,359.6,0
+Male,25.0,0,0,Yes,Private,Urban,89.87,26.5,never smoked,0,young_adult,normal,overweight,2246.75,0
+Female,34.0,0,0,No,Private,Urban,67.66,22.4,never smoked,0,young_adult,normal,normal,2300.44,0
+Female,81.0,1,0,Yes,Private,Rural,164.77,34.5,never smoked,1,senior,high,obese,13346.37,0
+Female,66.0,0,0,Yes,Govt_job,Rural,93.34,27.7,never smoked,0,senior,normal,overweight,6160.4400000000005,0
+Female,77.0,0,0,Yes,Private,Urban,105.22,31.0,never smoked,0,senior,prediabetes,obese,8101.94,1
+Male,53.0,0,0,Yes,Self-employed,Urban,109.09,26.3,smokes,0,middle_aged,prediabetes,overweight,5781.77,0
+Female,1.32,0,0,No,children,Urban,81.05,18.7,Unknown,0,child,normal,normal,106.986,0
+Female,45.0,0,0,Yes,Private,Rural,77.19,37.2,smokes,0,middle_aged,normal,obese,3473.5499999999997,0
+Female,63.0,0,0,Yes,Govt_job,Rural,55.57,26.8,formerly smoked,0,senior,normal,overweight,3500.91,0
+Male,16.0,0,0,No,Private,Rural,94.96,21.5,never smoked,0,child,normal,normal,1519.36,0
+Female,59.0,1,0,No,Private,Rural,57.26,23.5,never smoked,1,middle_aged,normal,normal,3378.3399999999997,0
+Female,49.0,0,0,Yes,Govt_job,Urban,69.92,47.6,never smoked,0,middle_aged,normal,obese,3426.08,0
+Female,12.0,0,0,No,children,Urban,58.14,21.3,never smoked,0,child,normal,normal,697.6800000000001,0
+Male,18.0,0,0,No,Private,Rural,108.87,21.5,Unknown,0,young_adult,prediabetes,normal,1959.66,0
+Male,48.0,0,0,No,Private,Urban,80.86,27.5,Unknown,0,middle_aged,normal,overweight,3881.2799999999997,0
+Female,1.16,0,0,No,children,Urban,65.01,17.0,Unknown,0,child,normal,underweight,75.4116,0
+Male,30.0,0,0,Yes,Private,Rural,58.89,26.1,formerly smoked,0,young_adult,normal,overweight,1766.7,0
+Female,1.64,0,0,No,children,Urban,90.74,19.9,Unknown,0,child,normal,normal,148.81359999999998,0
+Male,59.0,1,0,Yes,Govt_job,Rural,253.93,28.1,formerly smoked,1,middle_aged,very_high,overweight,14981.87,0
+Female,27.0,0,0,No,Private,Rural,104.21,35.7,never smoked,0,young_adult,prediabetes,obese,2813.6699999999996,0
+Female,56.0,1,0,No,Self-employed,Urban,87.5,20.2,formerly smoked,1,middle_aged,normal,normal,4900.0,0
+Female,76.0,0,0,Yes,Private,Rural,96.24,25.4,never smoked,0,senior,normal,overweight,7314.24,0
+Female,26.0,0,0,Yes,Private,Urban,91.35,23.8,never smoked,0,young_adult,normal,normal,2375.1,0
+Male,17.0,0,0,No,Private,Rural,69.45,27.6,Unknown,0,child,normal,overweight,1180.65,0
+Male,48.0,0,0,Yes,Private,Rural,98.24,34.6,never smoked,0,middle_aged,normal,obese,4715.5199999999995,0
+Female,50.0,0,0,Yes,Private,Rural,65.25,25.4,smokes,0,middle_aged,normal,overweight,3262.5,0
+Female,52.0,1,0,Yes,Private,Urban,155.86,27.2,smokes,1,middle_aged,high,overweight,8104.720000000001,0
+Female,73.0,0,0,Yes,Private,Urban,90.01,32.4,formerly smoked,0,senior,normal,obese,6570.7300000000005,0
+Female,52.0,0,0,Yes,Private,Urban,126.68,28.1,never smoked,0,middle_aged,high,overweight,6587.360000000001,0
+Male,32.0,0,0,Yes,Private,Urban,90.28,39.6,never smoked,0,young_adult,normal,obese,2888.96,0
+Female,57.0,0,0,Yes,Private,Rural,64.37,32.8,never smoked,0,middle_aged,normal,obese,3669.09,0
+Male,40.0,1,0,Yes,Private,Urban,90.91,39.1,Unknown,1,middle_aged,normal,obese,3636.3999999999996,0
+Female,75.0,0,0,Yes,Govt_job,Rural,132.46,26.2,Unknown,0,senior,high,overweight,9934.5,0
+Female,67.0,1,0,Yes,Private,Rural,179.12,28.1,formerly smoked,1,senior,high,overweight,12001.04,1
+Male,5.0,0,0,No,children,Urban,82.41,18.4,Unknown,0,child,normal,underweight,412.04999999999995,0
+Female,12.0,0,0,No,children,Urban,126.32,21.6,Unknown,0,child,high,normal,1515.84,0
+Female,61.0,0,0,Yes,Self-employed,Urban,203.76,33.8,never smoked,0,senior,very_high,obese,12429.359999999999,0
+Female,41.0,0,0,Yes,Private,Urban,71.06,23.4,never smoked,0,middle_aged,normal,normal,2913.46,0
+Female,42.0,0,0,Yes,Govt_job,Urban,59.43,25.4,never smoked,0,middle_aged,normal,overweight,2496.06,0
+Female,31.0,0,0,Yes,Private,Rural,75.82,29.1,never smoked,0,young_adult,normal,overweight,2350.4199999999996,0
+Male,58.0,0,0,No,Private,Rural,92.62,32.0,Unknown,0,middle_aged,normal,obese,5371.96,1
+Female,43.0,0,0,Yes,Self-employed,Urban,87.41,39.7,formerly smoked,0,middle_aged,normal,obese,3758.6299999999997,0
+Female,29.0,0,0,No,Private,Urban,72.02,34.0,formerly smoked,0,young_adult,normal,obese,2088.58,0
+Female,34.0,0,0,Yes,Private,Rural,70.53,39.2,never smoked,0,young_adult,normal,obese,2398.02,0
+Female,26.0,0,0,No,Govt_job,Urban,123.81,39.0,never smoked,0,young_adult,prediabetes,obese,3219.06,0
+Male,40.0,0,0,Yes,Private,Urban,191.15,28.1,smokes,0,middle_aged,high,overweight,7646.0,0
+Male,64.0,0,0,Yes,Private,Urban,62.21,28.3,Unknown,0,senior,normal,overweight,3981.44,0
+Male,8.0,0,0,No,children,Rural,108.06,14.6,Unknown,0,child,prediabetes,underweight,864.48,0
+Female,41.0,0,0,Yes,Govt_job,Rural,229.86,35.2,smokes,0,middle_aged,very_high,obese,9424.26,0
+Female,42.0,0,0,Yes,Govt_job,Urban,56.71,25.2,Unknown,0,middle_aged,normal,overweight,2381.82,0
+Female,47.0,0,0,Yes,Private,Urban,68.48,21.3,never smoked,0,middle_aged,normal,normal,3218.5600000000004,0
+Female,2.0,0,0,No,children,Rural,100.66,18.5,Unknown,0,child,prediabetes,normal,201.32,0
+Male,37.0,0,0,Yes,Private,Urban,64.07,28.0,Unknown,0,young_adult,normal,overweight,2370.5899999999997,0
+Female,72.0,0,0,Yes,Private,Rural,210.78,32.3,formerly smoked,0,senior,very_high,obese,15176.16,0
+Female,37.0,0,0,No,Private,Rural,92.78,54.2,never smoked,0,young_adult,normal,obese,3432.86,0
+Male,42.0,0,0,Yes,Private,Urban,177.91,28.1,Unknown,0,middle_aged,high,overweight,7472.22,0
+Male,49.0,0,0,Yes,Private,Urban,175.74,45.4,Unknown,0,middle_aged,high,obese,8611.26,0
+Male,14.0,0,0,No,children,Rural,91.25,23.8,Unknown,0,child,normal,normal,1277.5,0
+Female,56.0,0,0,Yes,Private,Rural,163.02,29.6,never smoked,0,middle_aged,high,overweight,9129.12,0
+Male,61.0,0,0,Yes,Private,Rural,55.26,33.2,Unknown,0,senior,normal,obese,3370.8599999999997,0
+Female,54.0,0,0,Yes,Private,Urban,76.04,29.5,smokes,0,middle_aged,normal,overweight,4106.160000000001,0
+Female,59.0,0,0,Yes,Private,Rural,224.71,42.9,never smoked,0,middle_aged,very_high,obese,13257.890000000001,0
+Female,15.0,0,0,No,Private,Rural,87.1,18.3,never smoked,0,child,normal,underweight,1306.5,0
+Female,17.0,0,0,No,Private,Rural,83.23,28.1,never smoked,0,child,normal,overweight,1414.91,0
+Female,25.0,0,0,Yes,Private,Urban,84.25,24.5,Unknown,0,young_adult,normal,normal,2106.25,0
+Female,28.0,0,0,Yes,Private,Rural,95.52,28.9,never smoked,0,young_adult,normal,overweight,2674.56,0
+Male,31.0,0,0,No,Private,Urban,78.8,28.7,smokes,0,young_adult,normal,overweight,2442.7999999999997,0
+Female,32.0,0,0,Yes,Private,Rural,91.98,27.6,smokes,0,young_adult,normal,overweight,2943.36,0
+Female,66.0,0,0,Yes,Govt_job,Rural,152.02,44.2,formerly smoked,0,senior,high,obese,10033.320000000002,0
+Female,39.0,0,0,Yes,Self-employed,Urban,97.76,29.6,smokes,0,young_adult,normal,overweight,3812.6400000000003,1
+Female,51.0,0,0,Yes,Private,Rural,216.92,31.2,Unknown,0,middle_aged,very_high,obese,11062.92,0
+Male,8.0,0,0,No,children,Urban,91.53,18.0,Unknown,0,child,normal,underweight,732.24,0
+Female,51.0,0,0,Yes,Self-employed,Rural,67.97,29.4,smokes,0,middle_aged,normal,overweight,3466.47,0
+Female,8.0,0,0,No,children,Rural,67.84,24.0,Unknown,0,child,normal,normal,542.72,0
+Male,60.0,0,0,Yes,Private,Urban,96.02,28.7,Unknown,0,senior,normal,overweight,5761.2,0
+Male,12.0,0,0,No,children,Urban,97.35,37.3,Unknown,0,child,normal,obese,1168.1999999999998,0
+Female,66.0,0,0,Yes,Govt_job,Rural,59.62,32.4,never smoked,0,senior,normal,obese,3934.9199999999996,0
+Female,21.0,0,0,No,Private,Urban,90.16,28.9,smokes,0,young_adult,normal,overweight,1893.36,0
+Female,7.0,0,0,No,children,Urban,103.11,18.3,Unknown,0,child,prediabetes,underweight,721.77,0
+Male,24.0,0,0,No,Private,Rural,91.21,28.1,formerly smoked,0,young_adult,normal,overweight,2189.04,0
+Female,78.0,0,1,No,Self-employed,Urban,110.78,22.9,never smoked,1,senior,prediabetes,normal,8640.84,0
+Male,21.0,0,0,No,Govt_job,Urban,66.07,27.9,Unknown,0,young_adult,normal,overweight,1387.4699999999998,0
+Female,80.0,0,1,Yes,Private,Rural,100.8,29.4,never smoked,1,senior,prediabetes,overweight,8064.0,0
+Female,40.0,0,0,Yes,Private,Urban,58.64,33.0,never smoked,0,middle_aged,normal,obese,2345.6,0
+Male,70.0,0,0,Yes,Govt_job,Urban,81.59,27.2,never smoked,0,senior,normal,overweight,5711.3,0
+Female,81.0,1,0,Yes,Self-employed,Rural,210.23,30.7,never smoked,1,senior,very_high,obese,17028.629999999997,0
+Male,8.0,0,0,No,children,Urban,106.4,18.3,Unknown,0,child,prediabetes,underweight,851.2,0
+Female,29.0,0,0,No,Govt_job,Rural,118.61,26.5,never smoked,0,young_adult,prediabetes,overweight,3439.69,0
+Female,31.0,0,0,No,Private,Rural,87.81,26.4,smokes,0,young_adult,normal,overweight,2722.11,0
+Female,2.0,0,0,No,children,Urban,125.03,19.8,Unknown,0,child,prediabetes,normal,250.06,0
+Female,70.0,1,0,Yes,Self-employed,Urban,99.6,34.3,formerly smoked,1,senior,normal,obese,6972.0,0
+Female,14.0,0,0,No,Private,Rural,83.56,33.1,Unknown,0,child,normal,obese,1169.8400000000001,0
+Male,50.0,0,0,Yes,Private,Rural,77.65,24.4,smokes,0,middle_aged,normal,normal,3882.5000000000005,0
+Female,80.0,0,0,No,Self-employed,Urban,57.57,22.8,never smoked,0,senior,normal,normal,4605.6,0
+Male,40.0,0,0,No,Govt_job,Urban,197.11,23.9,never smoked,0,middle_aged,high,normal,7884.400000000001,0
+Female,43.0,0,0,Yes,Private,Rural,97.55,28.3,formerly smoked,0,middle_aged,normal,overweight,4194.65,0
+Female,53.0,0,0,Yes,Private,Urban,70.51,54.1,never smoked,0,middle_aged,normal,obese,3737.03,0
+Female,58.0,0,0,Yes,Govt_job,Rural,195.74,32.7,Unknown,0,middle_aged,high,obese,11352.92,0
+Female,32.0,0,0,Yes,Private,Rural,106.02,24.9,smokes,0,young_adult,prediabetes,normal,3392.64,0
+Male,81.0,1,0,Yes,Self-employed,Urban,231.19,31.6,formerly smoked,1,senior,very_high,obese,18726.39,0
+Female,51.0,0,0,Yes,Govt_job,Rural,85.59,30.5,never smoked,0,middle_aged,normal,obese,4365.09,0
+Male,20.0,0,0,No,Private,Rural,100.8,45.9,never smoked,0,young_adult,prediabetes,obese,2016.0,0
+Female,58.0,1,0,Yes,Private,Urban,85.83,44.0,formerly smoked,1,middle_aged,normal,obese,4978.14,0
+Male,8.0,0,0,No,children,Rural,121.99,19.6,Unknown,0,child,prediabetes,normal,975.92,0
+Male,1.08,0,0,No,children,Rural,79.15,17.4,Unknown,0,child,normal,underweight,85.48200000000001,0
+Female,69.0,0,1,No,Private,Urban,193.45,34.5,never smoked,1,senior,high,obese,13348.05,0
+Female,28.0,0,0,No,Private,Urban,73.2,26.5,smokes,0,young_adult,normal,overweight,2049.6,0
+Female,44.0,0,0,Yes,Private,Rural,58.19,37.1,Unknown,0,middle_aged,normal,obese,2560.3599999999997,0
+Female,24.0,1,0,No,Private,Urban,107.22,35.3,smokes,1,young_adult,prediabetes,obese,2573.2799999999997,0
+Female,48.0,1,0,No,Private,Rural,118.14,28.1,formerly smoked,1,middle_aged,prediabetes,overweight,5670.72,0
+Female,37.0,0,0,No,Self-employed,Urban,90.71,45.8,Unknown,0,young_adult,normal,obese,3356.27,0
+Male,18.0,0,0,No,Private,Urban,79.35,23.6,Unknown,0,young_adult,normal,normal,1428.3,0
+Male,46.0,0,0,Yes,Private,Urban,58.42,24.7,formerly smoked,0,middle_aged,normal,normal,2687.32,0
