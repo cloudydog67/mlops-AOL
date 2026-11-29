@@ -25,10 +25,14 @@ mlops-AOL/
 ├── tests/
 │   └── test_preprocess.py                      # Pytest unit & integration tests (CI Step 4)
 ├── artifacts/
-│   └── preprocessor.joblib                     # Fitted sklearn Pipeline for Training & FastAPI
+│   └── preprocessor.joblib                     # Fitted sklearn Pipeline (DVC-tracked)
 ├── reports/
+│   ├── validation_report.json                  # Pandera raw validation report
 │   └── figures/                                # Generated EDA & preprocessing charts (PNG)
+├── dvc.yaml                                    # Reproducible DVC pipeline (validate -> preprocess)
+├── dvc.lock                                    # Exact MD5 hashes tying Git commits to data versions
 ├── requirements.txt
+├── .dvc/                                       # DVC config (remote storage setup)
 ├── .gitattributes
 └── .gitignore
 ```
@@ -43,17 +47,36 @@ python -m venv .venv
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Validate raw dataset with Pandera
-python -m src.validate
+# 3. Pull versioned datasets from DVC remote (if not present locally)
+dvc pull
 
-# 4. Run full preprocessing & feature engineering pipeline
-python -m src.preprocess
+# 4. Reproduce the full DVC pipeline (Pandera validation -> preprocessing)
+dvc repro
 
-# 5. Generate EDA & preprocessing charts
+# 5. Inspect DVC pipeline graph, status, and metrics
+dvc dag
+dvc status
+dvc metrics show
+
+# 6. Generate EDA & preprocessing charts
 python -m src.generate_insights
 
-# 6. Run automated tests
+# 7. Run automated tests
 pytest -v
+```
+
+## Dataset Versioning (DVC)
+
+Raw and processed datasets are versioned with **DVC** so every Git commit links to an exact MD5 fingerprint of the data (`data/raw/healthcare-dataset-stroke-data.csv.dvc` and `dvc.lock`), while large binary/data files stay out of Git history.
+
+```powershell
+# Track updated raw data and reproduce downstream artifacts
+dvc add data/raw/healthcare-dataset-stroke-data.csv
+dvc repro
+dvc push
+
+# Optional: switch default remote to a shared team remote (e.g., Google Drive / DagsHub / S3)
+# dvc remote add -d team_storage gdrive://<FOLDER_ID>
 ```
 
 ## Preprocessing Overview

@@ -170,8 +170,22 @@ def validate_cleaned_data(df: pd.DataFrame) -> pd.DataFrame:
 
 
 if __name__ == "__main__":
+    import json
+
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
     raw_path = Path("data/raw/healthcare-dataset-stroke-data.csv")
     raw_df = pd.read_csv(raw_path, na_values=["N/A", "NA", ""])
-    validate_raw_data(raw_df)
-    print(f"Pandera raw validation succeeded on {len(raw_df)} rows!")
+    validated_df = validate_raw_data(raw_df)
+
+    report_path = Path("reports/validation_report.json")
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report = {
+        "schema": RAW_STROKE_SCHEMA.name,
+        "status": "PASSED",
+        "rows": int(len(validated_df)),
+        "columns": int(validated_df.shape[1]),
+        "missing_bmi_rows": int(validated_df["bmi"].isna().sum()),
+        "duplicate_ids": int(validated_df["id"].duplicated().sum()),
+    }
+    report_path.write_text(json.dumps(report, indent=2), encoding="utf-8")
+    print(f"Pandera raw validation succeeded on {len(validated_df)} rows!")

@@ -1,0 +1,27 @@
+stages:
+  validate:
+    cmd: python -m src.validate
+    deps:
+      - data/raw/healthcare-dataset-stroke-data.csv
+      - src/validate.py
+    outs:
+      - reports/validation_report.json:
+          cache: false
+
+  preprocess:
+    cmd: python -m src.preprocess
+    deps:
+      - data/raw/healthcare-dataset-stroke-data.csv
+      - reports/validation_report.json
+      - src/features.py
+      - src/preprocess.py
+      - src/validate.py
+    outs:
+      - data/processed/train_cleaned.csv
+      - data/processed/test_cleaned.csv
+      - data/processed/train_transformed.csv
+      - data/processed/test_transformed.csv
+      - artifacts/preprocessor.joblib
+    metrics:
+      - data/processed/preprocessing_summary.json:
+          cache: false

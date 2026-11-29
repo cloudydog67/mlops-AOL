@@ -1,0 +1,66 @@
+schema: '2.0'
+stages:
+  validate:
+    cmd: python -m src.validate
+    deps:
+    - path: data/raw/healthcare-dataset-stroke-data.csv
+      hash: md5
+      md5: 3f25a4c2f2963d969e1a156c08968577
+      size: 316971
+    - path: src/validate.py
+      hash: md5
+      md5: d4503cc89d02e3266ca3247510c61a12
+      size: 6718
+    outs:
+    - path: reports/validation_report.json
+      hash: md5
+      md5: de6e57335dec52a71c8e0593cd25fc3a
+      size: 151
+  preprocess:
+    cmd: python -m src.preprocess
+    deps:
+    - path: data/raw/healthcare-dataset-stroke-data.csv
+      hash: md5
+      md5: 3f25a4c2f2963d969e1a156c08968577
+      size: 316971
+    - path: reports/validation_report.json
+      hash: md5
+      md5: de6e57335dec52a71c8e0593cd25fc3a
+      size: 151
+    - path: src/features.py
+      hash: md5
+      md5: 42d176cc07c0033d05f05c3c10adc7d6
+      size: 4004
+    - path: src/preprocess.py
+      hash: md5
+      md5: 41780ef0afbf4e305fec24fb6587ffeb
+      size: 8088
+    - path: src/validate.py
+      hash: md5
+      md5: d4503cc89d02e3266ca3247510c61a12
+      size: 6718
+    outs:
+    - path: artifacts/preprocessor.joblib
+      hash: md5
+      md5: e0dbf5ba067bad03604f587cedf929b8
+      size: 5822
+    - path: data/processed/preprocessing_summary.json
+      hash: md5
+      md5: 69f5bf6b667a553f33273b905d7a3aa9
+      size: 1249
+    - path: data/processed/test_cleaned.csv
+      hash: md5
+      md5: 579b1e47e9442a2a64f2d5d0a53e0aa4
+      size: 99797
+    - path: data/processed/test_transformed.csv
+      hash: md5
+      md5: 124be28d028a1e97b518f4914dc7dcff
+      size: 192303
+    - path: data/processed/train_cleaned.csv
+      hash: md5
+      md5: 4284823b6ad1b2dd7224b973f75fb579
+      size: 400099
+    - path: data/processed/train_transformed.csv
+      hash: md5
+      md5: 2a9c7f6c64233ff902c7396263ba61d7
+      size: 767233

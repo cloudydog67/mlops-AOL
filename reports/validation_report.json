@@ -1,0 +1,8 @@
+{
+  "schema": "RawStrokeDatasetSchema",
+  "status": "PASSED",
+  "rows": 5110,
+  "columns": 12,
+  "missing_bmi_rows": 201,
+  "duplicate_ids": 0
+}
