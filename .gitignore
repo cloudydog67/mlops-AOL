@@ -25,3 +25,9 @@ Thumbs.db
 #ML Flow local tracking
 mlflow.db
 mlruns/
+predictions/
+monitoring/
+data/incoming/
+reports/drift/
+mlflow.db
+mlruns/

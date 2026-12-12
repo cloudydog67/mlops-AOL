@@ -1,0 +1,15 @@
+# Dependensi minimal untuk image Docker API.
+# PENTING: versi scikit-learn/pandas/numpy/xgboost/lightgbm HARUS sama dengan yang dipakai saat training
+# (model .joblib adalah pickle). Cek:  pip freeze | findstr /i "scikit-learn pandas numpy joblib xgboost lightgbm"
+# lalu ganti ">=" di bawah menjadi "==" dengan versi tersebut.
+fastapi>=0.110.0
+uvicorn>=0.29.0
+pydantic>=2.0
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+scipy>=1.11.0
+xgboost>=2.0.0
+lightgbm>=4.3.0
+pyyaml>=6.0

@@ -1,0 +1,97 @@
+// Monitoring drift + retraining terjadwal dengan Jenkins lokal (langkah 22-24 diagram).
+//
+// Kegunaan
+//   Tiap Senin 01:00 (atau manual): skor batch data baru, cek data drift, dan JIKA drift terdeteksi
+//   serta ada data berlabel -> retraining -> quality gate -> daftarkan model baru (challenger).
+//   Model baru DIPERIKSA manusia lalu dideploy lewat job CD ("stroke-cd"): retraining tidak langsung
+//   mengubah produksi (pengaman).
+//
+// Input yang dibutuhkan
+//   - Model referensi sudah ada (job stroke-cd pernah sukses atau `dvc repro` di workspace ini)
+//   - Parameter BATCH_FILE : CSV pasien baru tanpa label (mis. data/incoming/batch_older.csv)
+//   - Parameter LABELED_FILE : CSV data baru BERLABEL untuk retraining (boleh kosong)
+//   - DVC_STORAGE_PATH seperti pada Jenkinsfile
+//
+// Output yang dihasilkan
+//   predictions/*.csv, reports/drift/* (drift_summary.json, drift_report.html, history.csv) sebagai artifact;
+//   bila retraining: dataset versi baru + challenger baru di registry.
+//
+// Cara pakai
+//   Jenkins -> job "stroke-monitor" (Pipeline script from SCM, Script Path = Jenkinsfile.monitor) -> Build with Parameters.
+//
+// Signifikansi / manfaat ke depan
+//   Menutup loop MLOps: sistem memeriksa dirinya sendiri secara berkala dan menyiapkan model pengganti.
+
+def ml(String cmd) {
+    def bin = isUnix() ? "${env.WORKSPACE}/.venv/bin" : "${env.WORKSPACE}\\.venv\\Scripts"
+    withEnv(["PATH+VENV=${bin}", 'PYTHONIOENCODING=utf-8', 'PYTHONUTF8=1', 'MLFLOW_DISABLE_AGENT_HINT=1']) {
+        if (isUnix()) { sh cmd } else { bat cmd }
+    }
+}
+
+pipeline {
+    agent any
+    options { timestamps(); disableConcurrentBuilds(); timeout(time: 40, unit: 'MINUTES') }
+    triggers { cron('H 1 * * 1') }
+
+    parameters {
+        string(name: 'BATCH_FILE', defaultValue: 'data/incoming/batch_older.csv', description: 'CSV pasien baru tanpa label')
+        string(name: 'LABELED_FILE', defaultValue: '', description: 'CSV data baru berlabel untuk retraining (opsional)')
+        string(name: 'DVC_STORAGE_PATH', defaultValue: '', description: 'Path ABSOLUT dvc-storage (opsional)')
+        string(name: 'PYTHON_BIN', defaultValue: 'python', description: 'Perintah Python 3.11')
+    }
+
+    stages {
+        stage('Setup') {
+            steps {
+                script {
+                    if (isUnix()) { sh "${params.PYTHON_BIN} -m venv .venv" } else { bat "${params.PYTHON_BIN} -m venv .venv" }
+                }
+                ml('python -m pip install -r requirements.txt')
+            }
+        }
+
+        stage('Reference data and model') {
+            steps {
+                script {
+                    if (params.DVC_STORAGE_PATH?.trim()) {
+                        ml("dvc remote modify --local local_storage url \"${params.DVC_STORAGE_PATH}\"")
+                    }
+                }
+                ml('dvc pull data/raw/healthcare-dataset-stroke-data.csv.dvc')
+                ml('dvc repro')
+            }
+        }
+
+        stage('Batch inference and drift check') {
+            steps {
+                ml("python -m src.batch_inference --input \"${params.BATCH_FILE}\" --monitor")
+            }
+        }
+
+        stage('Retrain if drift') {
+            when {
+                expression {
+                    fileExists('reports/drift/retrain_recommended.txt') &&
+                        readFile('reports/drift/retrain_recommended.txt').trim() == 'true' &&
+                        params.LABELED_FILE?.trim()
+                }
+            }
+            steps {
+                ml("python -m src.retrain --labeled \"${params.LABELED_FILE}\" --no-dvc")
+            }
+        }
+    }
+
+    post {
+        always {
+            archiveArtifacts artifacts: 'reports/**, predictions/**', allowEmptyArchive: true
+        }
+        success {
+            script {
+                def flag = fileExists('reports/drift/retrain_recommended.txt') ? readFile('reports/drift/retrain_recommended.txt').trim() : 'unknown'
+                echo "Monitoring selesai. retrain_recommended=${flag}. Jika true dan model baru lolos gate, jalankan job stroke-cd untuk deploy."
+            }
+        }
+    }
+}

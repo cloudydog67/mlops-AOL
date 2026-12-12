@@ -1,0 +1,29 @@
+# CI (langkah 1-4 diagram): setiap push / pull request -> lint + pytest.
+# Kegunaan : mencegah kode rusak masuk ke main. Test memakai data SIMULASI sehingga tidak butuh DVC remote.
+# Input    : kode di repo. Output: status centang hijau/merah + laporan test (artifact).
+# Cara pakai: otomatis; lihat tab Actions di GitHub.
+# Signifikansi: Continuous Integration untuk ML = menguji preprocessing, validasi, training, API, gate, monitor.
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  lint-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Lint (error sintaks & nama tak terdefinisi)
+        run: ruff check src app tests scripts --select E9,F --ignore F841
+      - name: Unit & integration test
+        run: pytest -v --junitxml=pytest-report.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pytest-report
+          path: pytest-report.xml

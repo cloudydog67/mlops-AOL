@@ -1,0 +1,14 @@
+# Ambang Quality Gate (langkah 11 pada diagram CI/CD).
+# Model BARU hanya boleh lanjut ke Model Registry jika SEMUA syarat terpenuhi.
+# Angka disetel dari hasil kelompok: test recall 0.84, ROC-AUC 0.826, PR-AUC 0.185,
+# precision 0.149, CV PR-AUC 0.187. Sesuaikan jika hasil dataset asli Anda berbeda.
+absolute:
+  test_recall: 0.70        # skrining: kasus stroke yang terlewat paling mahal
+  test_precision: 0.10     # mencegah model "tandai semua orang berisiko" (baseline precision = 0.049)
+  test_roc_auc: 0.75
+  test_pr_auc: 0.10        # baseline acak = 0.049
+  cv_pr_auc: 0.12          # metrik pemilihan model (cross-validation)
+# Model baru tidak boleh lebih buruk dari champion saat ini melebihi toleransi ini
+regression:
+  metric: cv_pr_auc
+  tolerance: 0.02

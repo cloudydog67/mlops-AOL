@@ -1,0 +1,36 @@
+# Orkestrasi deployment LOKAL (tanpa cloud): produksi (port 8000) + staging (8001) + UI (8501).
+#
+# Kegunaan  : menjalankan seluruh sistem dengan satu perintah; staging dipakai untuk
+#             integration test sebelum model dipromosikan ke produksi (langkah 15-19).
+# Input     : image stroke-api:current / stroke-api:candidate (dibuat scripts/deploy_local.py)
+# Output    : API prod http://localhost:8000, staging :8001, UI http://localhost:8501
+# Cara pakai: docker compose up -d            # prod + UI
+#             docker compose --profile staging up -d api-staging
+#             docker compose down
+# Signifikansi: Infrastructure as Code ringan (Sesi 5) - lingkungan didefinisikan di file, bisa diulang.
+services:
+  api:
+    image: stroke-api:current
+    ports: ["8000:8000"]
+    volumes:
+      - ./monitoring:/app/monitoring       # log prediksi dibaca oleh monitoring drift
+    restart: unless-stopped
+
+  api-staging:
+    image: stroke-api:candidate
+    profiles: ["staging"]
+    ports: ["8001:8000"]
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    image: stroke-ui:latest
+    ports: ["8501:8501"]
+    environment:
+      API_URL: http://api:8000
+    volumes:
+      - ./reports:/data/reports:ro
+      - ./monitoring:/data/monitoring:ro
+    depends_on: [api]
+    restart: unless-stopped

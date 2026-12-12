@@ -1,0 +1,36 @@
+{
+  "status": "PASSED",
+  "checks": [
+    {
+      "check": "test_recall",
+      "value": 0.84,
+      "rule": ">= 0.7",
+      "passed": true
+    },
+    {
+      "check": "test_precision",
+      "value": 0.1489,
+      "rule": ">= 0.1",
+      "passed": true
+    },
+    {
+      "check": "test_roc_auc",
+      "value": 0.826,
+      "rule": ">= 0.75",
+      "passed": true
+    },
+    {
+      "check": "test_pr_auc",
+      "value": 0.1846,
+      "rule": ">= 0.1",
+      "passed": true
+    },
+    {
+      "check": "cv_pr_auc",
+      "value": 0.187,
+      "rule": ">= 0.12",
+      "passed": true
+    }
+  ],
+  "model": "gradient_boosting"
+}

@@ -1,0 +1,9 @@
+# Image UI Streamlit (skrining + dashboard drift). Tidak memuat model: ia memanggil API.
+# Cara pakai: docker build -f Dockerfile.ui -t stroke-ui:latest .
+FROM python:3.11-slim
+WORKDIR /app
+RUN pip install --no-cache-dir streamlit==1.68.0 httpx pandas altair
+COPY app/ui.py ./app/ui.py
+ENV API_URL=http://api:8000 REPORTS_DIR=/data/reports MONITORING_DIR=/data/monitoring
+EXPOSE 8501
+CMD ["streamlit", "run", "app/ui.py", "--server.port=8501", "--server.address=0.0.0.0", "--browser.gatherUsageStats=false"]
