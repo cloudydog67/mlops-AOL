@@ -60,7 +60,7 @@ pipeline {
                         ml("dvc remote modify --local local_storage url \"${params.DVC_STORAGE_PATH}\"")
                     }
                 }
-                ml('dvc pull data/raw/healthcare-dataset-stroke-data.csv.dvc')
+                ml('dvc pull --force data/raw/healthcare-dataset-stroke-data.csv.dvc')
                 ml('dvc repro')
             }
         }
