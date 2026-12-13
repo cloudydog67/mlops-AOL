@@ -6,7 +6,9 @@
 # Cara pakai: docker build -t stroke-api:candidate .
 #             docker run --rm -p 8000:8000 stroke-api:candidate
 # Signifikansi: lingkungan identik di mana pun -> menghilangkan "it works on my machine".
-FROM python:3.11-slim
+
+# Python 3.10 = sama dengan venv training, agar pickle model kompatibel
+FROM python:3.10-slim
 
 # libgomp dibutuhkan LightGBM/XGBoost bila model terpilih salah satunya
 RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 curl \

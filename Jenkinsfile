@@ -49,7 +49,7 @@ pipeline {
 
     parameters {
         string(name: 'DVC_STORAGE_PATH', defaultValue: '', description: 'Path ABSOLUT folder dvc-storage (remote DVC lokal). Kosongkan bila sudah di-set.')
-        string(name: 'PYTHON_BIN', defaultValue: 'python', description: 'Perintah Python 3.11 untuk membuat venv (Windows bisa: py -3.11)')
+        string(name: 'PYTHON_BIN', defaultValue: 'python', description: 'Perintah Python 3.10 untuk membuat venv (Windows bisa: py -3.10)')
         booleanParam(name: 'SKIP_DOCKER', defaultValue: false, description: 'Lewati stage Docker/staging bila Docker tidak tersedia (model tetap dipromosikan).')
     }
 
