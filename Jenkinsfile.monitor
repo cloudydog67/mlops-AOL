@@ -35,7 +35,9 @@ pipeline {
     triggers { cron('H 1 * * 1') }
 
     parameters {
-        string(name: 'BATCH_FILE', defaultValue: 'data/incoming/batch_older.csv', description: 'CSV pasien baru tanpa label')
+        choice(name: 'SIMULATE_SHIFT', choices: ['older', 'none', 'high_glucose', 'off'], description: 'Buat batch demo dari dataset asli di workspace (older/high_glucose = populasi bergeser, none = normal). Pilih off untuk memakai BATCH_FILE.')
+        string(name: 'BATCH_FILE', defaultValue: '', description: 'CSV pasien baru tanpa label (dipakai bila SIMULATE_SHIFT = off)')
+        string(name: 'DASHBOARD_REPORTS_DIR', defaultValue: '', description: 'Opsional: path ABSOLUT folder reports milik stroke-cd (mis. C:\\Users\\<nama>\\.jenkins\\workspace\\stroke-cd\\reports) agar dashboard Docker menampilkan hasil drift')
         string(name: 'LABELED_FILE', defaultValue: '', description: 'CSV data baru berlabel untuk retraining (opsional)')
         string(name: 'DVC_STORAGE_PATH', defaultValue: '', description: 'Path ABSOLUT dvc-storage (opsional)')
         string(name: 'PYTHON_BIN', defaultValue: 'python', description: 'Perintah Python 3.11')
@@ -65,7 +67,26 @@ pipeline {
 
         stage('Batch inference and drift check') {
             steps {
-                ml("python -m src.batch_inference --input \"${params.BATCH_FILE}\" --monitor")
+                script {
+                    def batch = params.BATCH_FILE
+                    if (params.SIMULATE_SHIFT != 'off') {
+                        batch = "data/incoming/batch_${params.SIMULATE_SHIFT}.csv"
+                        ml("python -m src.simulate_data --real data/raw/healthcare-dataset-stroke-data.csv --shift ${params.SIMULATE_SHIFT} --n 600 --no-labels --out ${batch}")
+                    }
+                    if (!batch?.trim()) { error('Isi BATCH_FILE atau pilih SIMULATE_SHIFT.') }
+                    ml("python -m src.batch_inference --input \"${batch}\" --monitor")
+                }
+            }
+        }
+
+        stage('Publish drift to dashboard') {
+            when { expression { params.DASHBOARD_REPORTS_DIR?.trim() } }
+            steps {
+                script {
+                    def dest = params.DASHBOARD_REPORTS_DIR.trim()
+                    if (isUnix()) { sh "mkdir -p \"${dest}/drift\" && cp -r reports/drift/. \"${dest}/drift/\"" }
+                    else { bat "xcopy /E /I /Y reports\\drift \"${dest}\\drift\"" }
+                }
             }
         }
 
