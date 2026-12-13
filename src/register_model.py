@@ -144,53 +144,72 @@ def register(promote: bool, tracking_uri: str, artifacts_dir: Path, reports_dir:
     return entry
 
 
-def promote_challenger(tracking_uri: str, reports_dir: Path) -> dict:
-    """Jadikan versi challenger terbaru sebagai champion (champion lama -> previous)."""
+def _alias_version(client, alias: str):
+    """Nomor versi yang memegang alias di MLflow (sumber kebenaran), atau None."""
+    try:
+        return int(client.get_model_version_by_alias(MODEL_NAME, alias).version)
+    except MlflowException:
+        return None
+
+
+def _entry_for(reg: dict, version: int) -> dict:
+    """Entri registry.json untuk versi itu (yang terbaru); jika belum ada, entri minimal."""
+    found = [v for v in reg["versions"] if v.get("version") == version]
+    if found:
+        return found[-1]
+    entry = {"version": version, "alias": "champion"}
+    reg["versions"].append(entry)
+    return entry
+
+
+def activate(tracking_uri: str, reports_dir: Path, version: int | None, source_alias: str | None) -> dict:
+    """Jadikan `version` (atau versi yang memegang `source_alias`) sebagai champion.
+
+    Champion lama otomatis menjadi `previous` (jadi rollback bisa dibalik). Alias di MLflow adalah
+    sumber kebenaran; registry.json (dibaca API/UI) diselaraskan darinya.
+    """
     mlflow.set_tracking_uri(tracking_uri)
     client = MlflowClient()
+    if version is None:
+        version = _alias_version(client, source_alias)
+        if version is None:
+            raise SystemExit(f"Tidak ada versi dengan alias '{source_alias}'.")
+    old = _alias_version(client, "champion")
+    client.set_registered_model_alias(MODEL_NAME, "champion", str(version))
+    if old is not None and old != version:
+        client.set_registered_model_alias(MODEL_NAME, "previous", str(old))
+
     reg_path = reports_dir / "registry.json"
     reg = _load_registry_file(reg_path)
-    cand = next((v for v in reversed(reg["versions"]) if v["alias"] == "challenger"), None)
-    if not cand:
-        raise SystemExit("Tidak ada versi 'challenger' untuk dipromosikan.")
-    old = reg.get("champion")
-    if old:
-        _set_alias_safe(client, "previous", old["version"])
-        for v in reg["versions"]:
-            if v["version"] == old["version"]:
-                v["alias"] = "previous"
-    client.set_registered_model_alias(MODEL_NAME, "champion", str(cand["version"]))
-    cand["alias"] = "champion"
-    reg["champion"] = cand
+    entry = _entry_for(reg, version)
+    for v in reg["versions"]:
+        if v.get("alias") in ("champion", "rolled_back"):
+            v["alias"] = "previous" if v.get("version") == old else "retired"
+    entry["alias"] = "champion"
+    if old is not None and old != version:
+        _entry_for(reg, old)["alias"] = "previous"
+    reg["champion"] = entry
+    reg_path.parent.mkdir(parents=True, exist_ok=True)
     reg_path.write_text(json.dumps(reg, indent=2), encoding="utf-8")
-    return cand
+    return entry
+
+
+def promote_challenger(tracking_uri: str, reports_dir: Path) -> dict:
+    """Jadikan versi challenger (alias MLflow) sebagai champion (champion lama -> previous)."""
+    return activate(tracking_uri, reports_dir, None, "challenger")
 
 
 def rollback(tracking_uri: str, reports_dir: Path) -> dict:
-    """Champion <- versi `previous` (jika ada)."""
-    mlflow.set_tracking_uri(tracking_uri)
-    client = MlflowClient()
-    reg_path = reports_dir / "registry.json"
-    reg = _load_registry_file(reg_path)
-    prev = next((v for v in reg["versions"] if v["alias"] == "previous"), None)
-    if not prev:
-        raise SystemExit("Tidak ada versi 'previous' untuk rollback.")
-    client.set_registered_model_alias(MODEL_NAME, "champion", str(prev["version"]))
-    for v in reg["versions"]:
-        if v["alias"] == "champion":
-            v["alias"] = "rolled_back"
-        if v["version"] == prev["version"]:
-            v["alias"] = "champion"
-    reg["champion"] = prev
-    reg_path.write_text(json.dumps(reg, indent=2), encoding="utf-8")
-    return prev
+    """Champion <- versi `previous` (MLflow); champion lama menjadi `previous`, jadi bisa dibalik."""
+    return activate(tracking_uri, reports_dir, None, "previous")
 
 
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="Registrasi model ke MLflow Model Registry.")
     p.add_argument("--promote", action="store_true", help="Jadikan champion (produksi).")
     p.add_argument("--promote-challenger", action="store_true", help="Promosikan challenger terbaru ke champion.")
-    p.add_argument("--rollback", action="store_true", help="Kembalikan champion ke versi previous.")
+    p.add_argument("--rollback", action="store_true", help="Kembalikan champion ke versi previous (bisa dibalik).")
+    p.add_argument("--set-champion", type=int, metavar="N", help="Jadikan versi N sebagai champion.")
     p.add_argument("--tracking-uri", default=os.getenv("MLFLOW_TRACKING_URI", "sqlite:///mlflow.db"))
     p.add_argument("--artifacts", type=Path, default=Path("artifacts"))
     p.add_argument("--reports", type=Path, default=Path("reports"))
@@ -199,6 +218,10 @@ def main(argv: list[str] | None = None) -> int:
     if a.promote_challenger:
         c = promote_challenger(a.tracking_uri, a.reports)
         print(f"PROMOSI: champion sekarang v{c['version']}")
+        return 0
+    if a.set_champion is not None:
+        c = activate(a.tracking_uri, a.reports, a.set_champion, None)
+        print(f"CHAMPION: sekarang v{c['version']}")
         return 0
     if a.rollback:
         prev = rollback(a.tracking_uri, a.reports)
