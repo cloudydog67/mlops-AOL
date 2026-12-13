@@ -39,6 +39,7 @@ from pathlib import Path
 import joblib
 import mlflow
 from mlflow import MlflowClient
+from mlflow.exceptions import MlflowException
 from sklearn.pipeline import Pipeline
 
 import src.features  # noqa: F401
@@ -68,6 +69,17 @@ def _dataset_md5(lock_path: Path = Path("dvc.lock")) -> str:
     except Exception:
         pass
     return "unknown"
+
+
+def _set_alias_safe(client, alias: str, version) -> bool:
+    """Pasang alias; jika versi tidak ada di database MLflow ini (mis. registry.json berasal
+    dari mesin lain), lewati dengan peringatan alih-alih menggagalkan seluruh pipeline."""
+    try:
+        client.set_registered_model_alias(MODEL_NAME, alias, str(version))
+        return True
+    except MlflowException as e:
+        print(f"PERINGATAN: alias '{alias}' untuk v{version} dilewati ({e.message})")
+        return False
 
 
 def _load_registry_file(path: Path) -> dict:
@@ -119,7 +131,7 @@ def register(promote: bool, tracking_uri: str, artifacts_dir: Path, reports_dir:
     if promote:
         old = reg.get("champion")
         if old:
-            client.set_registered_model_alias(MODEL_NAME, "previous", str(old["version"]))
+            _set_alias_safe(client, "previous", old["version"])
             for v in reg["versions"]:
                 if v["version"] == old["version"]:
                     v["alias"] = "previous"
@@ -143,7 +155,7 @@ def promote_challenger(tracking_uri: str, reports_dir: Path) -> dict:
         raise SystemExit("Tidak ada versi 'challenger' untuk dipromosikan.")
     old = reg.get("champion")
     if old:
-        client.set_registered_model_alias(MODEL_NAME, "previous", str(old["version"]))
+        _set_alias_safe(client, "previous", old["version"])
         for v in reg["versions"]:
             if v["version"] == old["version"]:
                 v["alias"] = "previous"
