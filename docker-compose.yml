@@ -8,6 +8,9 @@
 #             docker compose --profile staging up -d api-staging
 #             docker compose down
 # Signifikansi: Infrastructure as Code ringan (Sesi 5) - lingkungan didefinisikan di file, bisa diulang.
+
+name: mlops-aol
+
 services:
   api:
     image: stroke-api:current
