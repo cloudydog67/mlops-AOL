@@ -5,9 +5,9 @@
 # Signifikansi: Continuous Integration untuk ML = menguji preprocessing, validasi, training, API, gate, monitor.
 name: CI
 on:
-  push:
-    branches: [main]
+  push:            # semua branch, supaya hasilnya terlihat juga di branch kerja
   pull_request:
+  workflow_dispatch:   # tombol "Run workflow" manual di tab Actions
 jobs:
   lint-test:
     runs-on: ubuntu-latest
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.10"   # sama dengan Python yang terbukti lolos di Jenkins
           cache: pip
       - run: pip install -r requirements.txt
       - name: Lint (error sintaks & nama tak terdefinisi)
