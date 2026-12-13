@@ -107,7 +107,12 @@ pipeline {
         always {
             archiveArtifacts artifacts: 'reports/**, artifacts/model_meta.json', allowEmptyArchive: true, fingerprint: true
         }
-        success { echo 'CD selesai: model baru melayani produksi lokal (API :8000, UI :8501).' }
+        success {
+            script {
+                if (params.SKIP_DOCKER) { echo 'CD selesai TANPA deploy: stage Docker dilewati, model hanya dipromosikan di registry.' }
+                else { echo 'CD selesai: model baru melayani produksi lokal (API :8000, UI :8501).' }
+            }
+        }
         failure { echo 'CD GAGAL: produksi lama tidak diubah. Lihat Console Output untuk gerbang yang gagal.' }
     }
 }
