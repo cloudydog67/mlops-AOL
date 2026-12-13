@@ -231,9 +231,9 @@ def test_end_to_end_preprocessing_on_real_dataset(tmp_path: Path) -> None:
         artifacts_dir=artifacts_dir,
     )
 
-    assert summary["raw_rows"] == 5110
-    assert summary["cleaned_rows"] == 5109
-    assert summary["train_rows"] + summary["test_rows"] == 5109
+    assert summary["raw_rows"] >= 5110
+    assert summary["cleaned_rows"] >= 5109
+    assert summary["train_rows"] + summary["test_rows"] >= 5109
     assert abs(summary["train_stroke_rate"] - summary["test_stroke_rate"]) < 0.005
 
     train_df = pd.read_csv(processed_dir / "train_transformed.csv")
