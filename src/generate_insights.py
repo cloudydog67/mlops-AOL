@@ -1,6 +1,4 @@
-"""Generate EDA & preprocessing figures for Report Section III."""
-
-from __future__ import annotations
+"""Generate EDA and preprocessing charts saved under reports/figures/."""
 
 import argparse
 from pathlib import Path
@@ -16,28 +14,22 @@ def generate_figures(
     raw_csv_path: Path = Path("data/raw/healthcare-dataset-stroke-data.csv"),
     output_dir: Path = Path("reports/figures"),
 ) -> list[Path]:
-    """Create and save the 4 report figures from the raw stroke dataset."""
+    """Create the 4 EDA and preprocessing charts from the raw CSV."""
     output_dir.mkdir(parents=True, exist_ok=True)
     sns.set_theme(style="whitegrid")
 
     df = pd.read_csv(raw_csv_path, na_values=["N/A", "NA", ""])
     df["bmi"] = pd.to_numeric(df["bmi"], errors="coerce")
-    saved: list[Path] = []
+    saved = []
 
     n_total = len(df)
     n_stroke = int(df["stroke"].sum())
-    n_no_stroke = n_total - n_stroke
-    imbalance_ratio = n_no_stroke / max(n_stroke, 1)
+    imbalance_ratio = (n_total - n_stroke) / max(n_stroke, 1)
 
-    # 1. Class Imbalance Bar Chart
+    # Chart 1: Target class imbalance
     fig, ax = plt.subplots(figsize=(6.5, 4.2))
     counts = df["stroke"].value_counts().sort_index()
-    bars = ax.bar(
-        ["No Stroke (0)", "Stroke (1)"],
-        counts.values,
-        color=["#4C72B0", "#DD514C"],
-        width=0.45,
-    )
+    bars = ax.bar(["No Stroke (0)", "Stroke (1)"], counts.values, color=["#4C72B0", "#DD514C"], width=0.45)
     for bar, count in zip(bars, counts.values):
         pct = count / n_total * 100
         ax.text(
@@ -47,10 +39,7 @@ def generate_figures(
             ha="center",
             fontweight="bold",
         )
-    ax.set_title(
-        f"Distribusi Target Stroke (Class Imbalance 1 : {imbalance_ratio:.1f})",
-        fontweight="bold",
-    )
+    ax.set_title(f"Distribusi Target Stroke (Class Imbalance 1 : {imbalance_ratio:.1f})", fontweight="bold")
     ax.set_ylabel("Jumlah Pasien")
     ax.set_ylim(0, counts.max() * 1.18)
     p1 = output_dir / "01_class_imbalance.png"
@@ -59,7 +48,7 @@ def generate_figures(
     plt.close(fig)
     saved.append(p1)
 
-    # 2. Stroke Rate by Age Group & Comorbidity Count
+    # Chart 2: Stroke rate by age group and comorbidity count
     fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.5))
 
     age_groups = pd.cut(
@@ -95,21 +84,15 @@ def generate_figures(
     plt.close(fig)
     saved.append(p2)
 
-    # 3. Missing BMI MNAR Insight & Glucose Category Risk
+    # Chart 3: Missing BMI (MNAR) and glucose categories
     fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.5))
 
     n_bmi_na = int(df["bmi"].isna().sum())
-    n_bmi_ok = n_total - n_bmi_na
-    lbl_present = f"BMI Terisi\n(n={n_bmi_ok:,})"
+    lbl_present = f"BMI Terisi\n(n={n_total - n_bmi_na:,})"
     lbl_missing = f"BMI N/A\n(n={n_bmi_na:,})"
 
     bmi_missing = df["bmi"].isna().map({False: lbl_present, True: lbl_missing})
-    bmi_rate = (
-        df.groupby(bmi_missing)["stroke"]
-        .mean()
-        .reindex([lbl_present, lbl_missing])
-        * 100
-    )
+    bmi_rate = df.groupby(bmi_missing)["stroke"].mean().reindex([lbl_present, lbl_missing]) * 100
     bmi_rate.plot(kind="bar", ax=axes[0], color=["#55A868", "#C44E52"], width=0.45, rot=0)
     axes[0].set_title("Temuan MNAR: Stroke Rate pada BMI Terisi vs N/A", fontweight="bold")
     axes[0].set_xlabel("Status Nilai BMI")
@@ -139,13 +122,12 @@ def generate_figures(
     plt.close(fig)
     saved.append(p3)
 
-    # 4. Before vs After BMI Clipping & Imputation Distribution
+    # Chart 4: BMI distribution before vs after cleaning
     fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.2))
-    raw_bmi_max = df["bmi"].max()
     sns.histplot(df["bmi"].dropna(), bins=40, kde=True, ax=axes[0], color="#C44E52")
     axes[0].axvline(BMI_MAX_CLIP, color="black", linestyle="--", label=f"Upper Cap ({int(BMI_MAX_CLIP)})")
     axes[0].set_title(
-        f"Distribusi BMI Sebelum Cleaning (Max = {raw_bmi_max:.1f}, {n_bmi_na} N/A)",
+        f"Distribusi BMI Sebelum Cleaning (Max = {df['bmi'].max():.1f}, {n_bmi_na} N/A)",
         fontweight="bold",
     )
     axes[0].set_xlabel("BMI")
@@ -172,19 +154,9 @@ def generate_figures(
 
 
 def _parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Generate EDA and preprocessing report charts.")
-    parser.add_argument(
-        "--raw",
-        type=Path,
-        default=Path("data/raw/healthcare-dataset-stroke-data.csv"),
-        help="Path to raw stroke dataset CSV.",
-    )
-    parser.add_argument(
-        "--output-dir",
-        type=Path,
-        default=Path("reports/figures"),
-        help="Directory to save generated PNG figures.",
-    )
+    parser = argparse.ArgumentParser(description="Generate EDA and preprocessing charts.")
+    parser.add_argument("--raw", type=Path, default=Path("data/raw/healthcare-dataset-stroke-data.csv"))
+    parser.add_argument("--output-dir", type=Path, default=Path("reports/figures"))
     return parser.parse_args()
 
 

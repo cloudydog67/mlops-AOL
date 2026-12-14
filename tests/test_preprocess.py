@@ -1,9 +1,4 @@
-"""Unit tests for Data Validation (Pandera), Feature Engineering, and Preprocessing (Pytest).
-
-Matches Section II Step 4 (Code Testing with Pytest) of the Group 7 MLOps pipeline.
-"""
-
-from __future__ import annotations
+"""Tests for Pandera validation, feature engineering, and the preprocessing pipeline."""
 
 from pathlib import Path
 
@@ -11,11 +6,7 @@ import joblib
 import numpy as np
 import pandas as pd
 import pytest
-
-try:
-    from pandera.errors import SchemaErrors
-except ImportError:  # pragma: no cover
-    from pandera.errors import SchemaError as SchemaErrors
+from pandera.errors import SchemaErrors
 
 from src.features import StrokeFeatureEngineer
 from src.preprocess import (
@@ -92,33 +83,33 @@ def sample_raw_df() -> pd.DataFrame:
     )
 
 
-def test_raw_schema_accepts_valid_data(sample_raw_df: pd.DataFrame) -> None:
+def test_raw_schema_accepts_valid_data(sample_raw_df):
     validated = validate_raw_data(sample_raw_df)
     assert len(validated) == 4
 
 
-def test_raw_schema_rejects_invalid_stroke_label(sample_raw_df: pd.DataFrame) -> None:
+def test_raw_schema_rejects_invalid_stroke_label(sample_raw_df):
     bad_df = sample_raw_df.copy()
     bad_df.loc[0, "stroke"] = 5
     with pytest.raises(SchemaErrors):
         validate_raw_data(bad_df)
 
 
-def test_raw_schema_rejects_negative_age(sample_raw_df: pd.DataFrame) -> None:
+def test_raw_schema_rejects_negative_age(sample_raw_df):
     bad_df = sample_raw_df.copy()
     bad_df.loc[0, "age"] = -10.0
     with pytest.raises(SchemaErrors):
         validate_raw_data(bad_df)
 
 
-def test_raw_schema_rejects_duplicate_ids(sample_raw_df: pd.DataFrame) -> None:
+def test_raw_schema_rejects_duplicate_ids(sample_raw_df):
     bad_df = sample_raw_df.copy()
     bad_df.loc[1, "id"] = 1
     with pytest.raises(SchemaErrors):
         validate_raw_data(bad_df)
 
 
-def test_cleaned_schema_rejects_null_bmi(sample_raw_df: pd.DataFrame) -> None:
+def test_cleaned_schema_rejects_null_bmi(sample_raw_df):
     cleaned = clean_raw_dataframe(sample_raw_df)
     fe = StrokeFeatureEngineer()
     eng = fe.fit_transform(cleaned.drop(columns=["stroke"]))
@@ -129,14 +120,14 @@ def test_cleaned_schema_rejects_null_bmi(sample_raw_df: pd.DataFrame) -> None:
         validate_cleaned_data(eng)
 
 
-def test_clean_raw_dataframe_drops_id_and_other_gender(sample_raw_df: pd.DataFrame) -> None:
+def test_clean_raw_dataframe_drops_id_and_other_gender(sample_raw_df):
     cleaned = clean_raw_dataframe(sample_raw_df)
     assert "id" not in cleaned.columns
     assert "Other" not in cleaned["gender"].values
     assert len(cleaned) == 3
 
 
-def test_feature_engineer_imputes_bmi_and_creates_features(sample_raw_df: pd.DataFrame) -> None:
+def test_feature_engineer_imputes_bmi_and_creates_features(sample_raw_df):
     cleaned = clean_raw_dataframe(sample_raw_df)
     X = cleaned.drop(columns=["stroke"])
     y = cleaned["stroke"]
@@ -144,7 +135,7 @@ def test_feature_engineer_imputes_bmi_and_creates_features(sample_raw_df: pd.Dat
     fe = StrokeFeatureEngineer()
     eng = fe.fit_transform(X)
 
-    # Median of [36.6, 18.0] = 27.3
+    # median of [36.6, 18.0] = 27.3
     assert pytest.approx(fe.bmi_median_, 0.01) == 27.3
     assert eng["bmi"].isna().sum() == 0
     assert eng.loc[0, "comorbidity_count"] == 2
@@ -156,7 +147,7 @@ def test_feature_engineer_imputes_bmi_and_creates_features(sample_raw_df: pd.Dat
     validate_cleaned_data(eng.assign(stroke=y.values))
 
 
-def test_feature_engineer_handles_extreme_unseen_values(sample_raw_df: pd.DataFrame) -> None:
+def test_feature_engineer_handles_extreme_unseen_values(sample_raw_df):
     cleaned = clean_raw_dataframe(sample_raw_df)
     fe = StrokeFeatureEngineer().fit(cleaned.drop(columns=["stroke"]))
 
@@ -183,7 +174,7 @@ def test_feature_engineer_handles_extreme_unseen_values(sample_raw_df: pd.DataFr
     assert out.loc[0, "bmi_category"] == "obese"
 
 
-def test_pipeline_no_nans_and_unseen_category_safe(sample_raw_df: pd.DataFrame) -> None:
+def test_pipeline_no_nans_and_unseen_category_safe(sample_raw_df):
     cleaned = clean_raw_dataframe(sample_raw_df)
     X = cleaned.drop(columns=["stroke"])
 
@@ -191,7 +182,6 @@ def test_pipeline_no_nans_and_unseen_category_safe(sample_raw_df: pd.DataFrame) 
     X_trans = pipe.fit_transform(X)
     assert not np.isnan(X_trans).any()
 
-    # Known categories -> zero warnings, zero NaNs
     known_patient = pd.DataFrame(
         [
             {
@@ -212,7 +202,7 @@ def test_pipeline_no_nans_and_unseen_category_safe(sample_raw_df: pd.DataFrame) 
     assert known_out.shape == (1, X_trans.shape[1])
     assert not np.isnan(known_out).any()
 
-    # Unseen category -> safely ignored without crashing
+    # unseen category should warn and encode as zeros instead of crashing
     unseen_patient = known_patient.assign(smoking_status="smokes")
     with pytest.warns(UserWarning, match="Found unknown categories"):
         unseen_out = pipe.transform(unseen_patient)
@@ -221,7 +211,7 @@ def test_pipeline_no_nans_and_unseen_category_safe(sample_raw_df: pd.DataFrame) 
 
 
 @pytest.mark.skipif(not RAW_CSV.exists(), reason="Raw dataset CSV not present")
-def test_end_to_end_preprocessing_on_real_dataset(tmp_path: Path) -> None:
+def test_end_to_end_preprocessing_on_real_dataset(tmp_path):
     processed_dir = tmp_path / "processed"
     artifacts_dir = tmp_path / "artifacts"
 
